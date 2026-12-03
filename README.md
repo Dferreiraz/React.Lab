@@ -1,5 +1,3 @@
-# ⚛️ React.Lab
-
 <h1 align="center">
   ⚛️ React.Lab
 </h1>
