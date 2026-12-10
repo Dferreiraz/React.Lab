@@ -7,6 +7,18 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: relative;
+}
+
+.nexcent-app .nav-collapse {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nexcent-app .nav-links {
+  display: flex;
+  align-items: center;
 }
 
 .nexcent-app .nav-links a {
@@ -23,4 +35,83 @@
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.nexcent-app .menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nexcent-app .navbar {
+    padding: 14px 0;
+  }
+
+  .nexcent-app .nav-container {
+    flex-wrap: wrap;
+  }
+
+  .nexcent-app .menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+  }
+
+  .nexcent-app .menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    border-radius: 9999px;
+    background-color: var(--neutral-black);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .nexcent-app .menu-toggle.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nexcent-app .menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nexcent-app .menu-toggle.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .nexcent-app .nav-collapse {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 0 16px;
+  }
+
+  .nexcent-app .nav-collapse.open {
+    display: flex;
+  }
+
+  .nexcent-app .nav-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nexcent-app .nav-links a {
+    display: block;
+    margin: 0;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--neutral-silver);
+  }
+
+  .nexcent-app .nav-actions {
+    justify-content: center;
+    padding-top: 16px;
+  }
 }

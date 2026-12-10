@@ -6,22 +6,26 @@ import Flow from './components/Flow'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import BackToTop from './components/BackToTop'
+import BackToHub from '../../components/BackToHub/BackToHub.jsx'
 import './techsolutions.css'
 
 function TechSolutions() {
   return (
-    <div className="techsolutions-app min-h-screen bg-bg font-body text-text antialiased overflow-x-hidden">
-      <Header />
-      <main>
-        <Hero />
-        <Features />
-        <Services />
-        <Flow />
-        <Contact />
-      </main>
-      <Footer />
-      <BackToTop />
-    </div>
+    <>
+      <div className="techsolutions-app min-h-screen bg-bg font-body text-text antialiased overflow-x-hidden">
+        <Header />
+        <main>
+          <Hero />
+          <Features />
+          <Services />
+          <Flow />
+          <Contact />
+        </main>
+        <Footer />
+        <BackToTop />
+      </div>
+      <BackToHub />
+    </>
   )
 }
 

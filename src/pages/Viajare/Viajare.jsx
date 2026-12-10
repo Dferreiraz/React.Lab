@@ -9,24 +9,28 @@ import TestimonialSlider from './components/TestimonialSlider/TestimonialSlider'
 import FinalCta from './components/FinalCta/FinalCta'
 import ContactForm from './components/ContactForm/ContactForm.jsx'
 import Footer from './components/Footer/Footer.jsx'
+import BackToHub from '../../components/BackToHub/BackToHub.jsx'
 
 function Viajare() {
     return (
-        <div className="viajare-app">
-            <Header />
-            <main>
-                <Hero />
-                <ExperienceGrid />
-                <DestinationGrid />
-                <PackageGrid />
-                <ProcessSection />
-                <BenefitsSection />
-                <TestimonialSlider />
-                <FinalCta />
-                <ContactForm />
-            </main>
-            <Footer />
-        </div>
+        <>
+            <div className="viajare-app">
+                <Header />
+                <main>
+                    <Hero />
+                    <ExperienceGrid />
+                    <DestinationGrid />
+                    <PackageGrid />
+                    <ProcessSection />
+                    <BenefitsSection />
+                    <TestimonialSlider />
+                    <FinalCta />
+                    <ContactForm />
+                </main>
+                <Footer />
+            </div>
+            <BackToHub />
+        </>
     )
 }
 

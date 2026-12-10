@@ -6,49 +6,49 @@ import './Home.css'
 const projects = [
   {
     title: 'Viajare',
-    description: 'Agência de turismo com landing page moderna desenvolvido para adquirir conhecimentos sobre as tecnologias e features.',
+    description: 'Agência de turismo fictícia com landing page completa: destinos, pacotes, experiências, depoimentos e formulário de contato.',
     path: '/viajare',
     accentColor: '#06b6d4'
   },
   {
     title: 'Nexcent',
-    description: 'Landing page SaaS com design limpo desenvolvido durante o curso Desenvolvedor Front-End no SENAI suiço-brasileira.',
+    description: 'Landing page SaaS com seções institucionais, depoimentos e blog, focada em componentização e layout limpo.',
     path: '/nexcent',
     accentColor: '#8b5cf6'
   },
   {
     title: 'AgencyWeb',
-    description: 'Site institucional de agência de tecnologia, desenvolvido durante o curso Desenvolvedor Front-End no SENAI suiço-brasileira.',
+    description: 'Site institucional de uma agência de tecnologia, com apresentação de serviços, diferenciais, clientes e contato.',
     path: '/agency-web',
-    accentColor: '#1090CB' 
+    accentColor: '#1090CB'
   },
   {
     title: 'SenaiLivre',
-    description: 'Projeto de e-commerce desenvolvido durante o curso de Desenvolvedor Front-End no SENAI Suíço-Brasileiro, criado para praticar consumo de APIs, integração de dados e desenvolvimento de interfaces web.',
+    description: 'E-commerce que consome a FakeStoreAPI para exibir produtos em catálogo, com integração de dados e interface responsiva.',
     path: '/senai-livre',
     accentColor: '#f97316'
   },
   {
     title: 'Consulta de CEP',
-    description: 'Aplicação desenvolvida durante o curso de Desenvolvedor Front-End no SENAI Suíço-Brasileiro, com foco no consumo e integração de API para consulta de CEP.',
+    description: 'Aplicação de consulta de endereço por CEP, integrada à API ViaCEP, com validação e tratamento de erros.',
     path: '/consulta-cep',
     accentColor: '#0ea5e9'
   },
   {
     title: 'Sorriso Odonto',
-    description: 'Projeto de portfólio desenvolvido durante o curso de IA Generativa Google Antigravity, com foco na criação de um website moderno, responsivo e intuitivo para uma clínica odontológica.',
+    description: 'Website institucional para clínica odontológica, com especialidades, equipe, indicadores e newsletter.',
     path: '/sorriso-odonto',
     accentColor: '#00b4d8'
   },
   {
     title: 'SaaS Pro',
-    description: 'Projeto de aprendizado criado para explorar a construção de plataformas SaaS modernas, estruturação de dashboards, gerenciamento de layouts administrativos e componentes reutilizáveis.',
+    description: 'Dashboard administrativo completo com sidebar, métricas, gráficos, agenda, relatórios e configurações.',
     path: '/saas-pro',
     accentColor: '#3b82f6'
   },
   {
     title: 'TechSolutions',
-    description: 'Site institucional moderno e responsivo para serviços de assistência técnica.',
+    description: 'Site institucional para serviços de assistência técnica, com serviços, diferenciais e canais de contato.',
     path: '/techsolutions',
     accentColor: '#10b981'
   }
@@ -56,7 +56,7 @@ const projects = [
 
 function Home() {
   return (
-    <>
+    <div className="home-page">
       <Header />
       <main className="main-content">
         <div className="container">
@@ -65,12 +65,12 @@ function Home() {
               React <span className="highlight">.Lab</span>
             </h1>
             <p className="subtitle">
-              Laboratório de desenvolvimento Front-End moderno com React, Vite e CSS Modules.
+              Laboratório de desenvolvimento Front-End moderno com React 19, Vite e Tailwind CSS.
             </p>
             <div className="tech-stack">
-              <span className="tech-badge">React 18</span>
+              <span className="tech-badge">React 19</span>
               <span className="tech-badge">Vite</span>
-              <span className="tech-badge">React Router</span>
+              <span className="tech-badge">Tailwind CSS</span>
             </div>
           </section>
 
@@ -91,7 +91,7 @@ function Home() {
         </div>
       </main>
       <Footer />
-    </>
+    </div>
   )
 }
 

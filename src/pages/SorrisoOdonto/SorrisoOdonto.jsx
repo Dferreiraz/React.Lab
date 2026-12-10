@@ -5,22 +5,25 @@ import { Specialties } from './components/sections/Specialties.jsx'
 import { StatsBanner } from './components/sections/StatsBanner.jsx'
 import { Team } from './components/sections/Team.jsx'
 import { Newsletter } from './components/sections/Newsletter.jsx'
+import BackToHub from '../../components/BackToHub/BackToHub.jsx'
 import './sorrisoodonto-global.css'
 
 function SorrisoOdonto() {
   return (
-    // O WRAPPER MÁGICO QUE ISOLA TUDO
-    <div className="sorrisoodonto-app">
-      <Header />
-      <main>
-        <Hero />
-        <Specialties />
-        <StatsBanner />
-        <Team />
-        <Newsletter />
-      </main>
-      <Footer />
-    </div>
+    <>
+      <div className="sorrisoodonto-app">
+        <Header />
+        <main>
+          <Hero />
+          <Specialties />
+          <StatsBanner />
+          <Team />
+          <Newsletter />
+        </main>
+        <Footer />
+      </div>
+      <BackToHub />
+    </>
   )
 }
 

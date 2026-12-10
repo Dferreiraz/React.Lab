@@ -1,4 +1,3 @@
-import React from 'react';
 import { SectionTitle } from '../common/SectionTitle';
 import { Button } from '../common/Button';
 import { ChevronRight } from 'lucide-react';

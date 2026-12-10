@@ -1,4 +1,3 @@
-import React from 'react';
 import { SectionTitle } from '../common/SectionTitle';
 import { Card } from '../common/Card';
 import { 

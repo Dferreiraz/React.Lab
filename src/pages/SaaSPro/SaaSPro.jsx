@@ -8,6 +8,7 @@ import Reports from './pages/Reports/Reports.jsx'
 import Settings from './pages/Settings/Settings.jsx'
 import Modal from './components/UI/Modal/Modal.jsx'
 import ToastContainer from './components/UI/Toast/ToastContainer.jsx'
+import BackToHub from '../../components/BackToHub/BackToHub.jsx'
 import './saaspro-global.css'
 
 function AppContent() {
@@ -26,38 +27,41 @@ function AppContent() {
   }
 
   return (
-    // O WRAPPER MÁGICO QUE ISOLA TUDO
-    <div className="saaspro-app">
-      <Layout>
-        {renderPage()}
-      </Layout>
-      
-      {isModalOpen('appt') && (
-        <Modal modalId="appt" title="Novo Agendamento" onClose={() => closeModal('appt')}>
-          <div className="modal-appt-content">
-            <p>Formulário de agendamento aqui</p>
-          </div>
-        </Modal>
-      )}
-      
-      {isModalOpen('service') && (
-        <Modal modalId="service" title="Adicionar Serviço" onClose={() => closeModal('service')}>
-          <div className="modal-service-content">
-            <p>Formulário de serviço aqui</p>
-          </div>
-        </Modal>
-      )}
-      
-      {isModalOpen('transacao') && (
-        <Modal modalId="transacao" title="Nova Transação" onClose={() => closeModal('transacao')}>
-          <div className="modal-transacao-content">
-            <p>Formulário de transação aqui</p>
-          </div>
-        </Modal>
-      )}
-      
-      <ToastContainer toasts={toasts} />
-    </div>
+    <>
+      {/* O WRAPPER MÁGICO QUE ISOLA TUDO */}
+      <div className="saaspro-app">
+        <Layout>
+          {renderPage()}
+        </Layout>
+
+        {isModalOpen('appt') && (
+          <Modal modalId="appt" title="Novo Agendamento" onClose={() => closeModal('appt')}>
+            <div className="modal-appt-content">
+              <p>Formulário de agendamento aqui</p>
+            </div>
+          </Modal>
+        )}
+
+        {isModalOpen('service') && (
+          <Modal modalId="service" title="Adicionar Serviço" onClose={() => closeModal('service')}>
+            <div className="modal-service-content">
+              <p>Formulário de serviço aqui</p>
+            </div>
+          </Modal>
+        )}
+
+        {isModalOpen('transacao') && (
+          <Modal modalId="transacao" title="Nova Transação" onClose={() => closeModal('transacao')}>
+            <div className="modal-transacao-content">
+              <p>Formulário de transação aqui</p>
+            </div>
+          </Modal>
+        )}
+
+        <ToastContainer toasts={toasts} />
+      </div>
+      <BackToHub />
+    </>
   )
 }
 

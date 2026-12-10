@@ -23,3 +23,18 @@
 .senailivre-app header nav a img {
   width: 40px;
 }
+
+@media (max-width: 480px) {
+  .senailivre-app header {
+    padding: 10px 16px;
+  }
+
+  .senailivre-app header nav a {
+    gap: 8px;
+    font-size: 16px;
+  }
+
+  .senailivre-app header nav a img {
+    width: 32px;
+  }
+}

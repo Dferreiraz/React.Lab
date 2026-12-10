@@ -6,7 +6,7 @@ import service4 from '../../assets/images/service-4.svg';
 
 export function Services() {
   return (
-    <section className="section-services">
+    <section id="servicos" className="section-services">
       <div className="container-item-services">
         <img src={service1} alt="Imagem sobre página" />
         <div>

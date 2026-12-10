@@ -1,4 +1,3 @@
-import React from 'react';
 import { Button } from '../common/Button';
 import { Send } from 'lucide-react';
 import './Newsletter.css';

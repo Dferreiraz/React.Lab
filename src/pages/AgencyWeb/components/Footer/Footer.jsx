@@ -16,18 +16,18 @@ export function Footer() {
       <div className="footer-informations">
         <h2>About us</h2>
         <ul>
-          <li><a href="">Lorem</a></li>
-          <li><a href="">Portfolio</a></li>
-          <li><a href="">Careers</a></li>
-          <li><a href="">Contact us</a></li>
+          <li><a href="#inicio">Lorem</a></li>
+          <li><a href="#servicos">Portfolio</a></li>
+          <li><a href="#sobre">Careers</a></li>
+          <li><a href="#contato">Contact us</a></li>
         </ul>
       </div>
       <div className="footer-informations">
         <h2>Contact us</h2>
         <ul>
-          <li>(11) 99434-3333</li>
-          <li>(11) 98923-2222</li>
-          <li>+908 89097 890</li>
+          <li>(11) 90000-0000</li>
+          <li>(11) 90000-0000</li>
+          <li>+00 00000 000</li>
         </ul>
       </div>
       <div className="footer-socials">

@@ -4,281 +4,150 @@
 
 <p align="center">
   <strong>Laboratório de Desenvolvimento Front-End com React</strong><br>
-  <em>React • Vite • React Router • Arquitetura Modular • Em evolução</em>
+  <em>React • Vite • React Router • Tailwind CSS • CSS escopado</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black" alt="React 18">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black" alt="React 19">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/React_Router-DOM-CA4245?style=flat&logo=reactrouter&logoColor=white" alt="React Router DOM">
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
 <p align="center">
-  • <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="https://laboratorioreact-chi.vercel.app/">🌐 Deploy</a> •
   <a href="#-projetos">Projetos</a> •
-  <a href="#-como-executar-o-projeto">Como executar</a> •
-  <br>
-  • <a href="#-tecnologias">Tecnologias</a> •
-  <a href="#-arquitetura-do-projeto">Arquitetura</a> •
-  <a href="#-estrutura-do-projeto">Estrutura</a> •
-  <a href="#-autor">Autor</a> •
+  <a href="#-arquitetura">Arquitetura</a> •
+  <a href="#-como-executar">Como executar</a>
 </p>
 
 ---
 
 ## 💻 Sobre o projeto
 
-O **React.Lab** é um laboratório de estudos dedicado ao desenvolvimento Front-End com React, Vite e tecnologias do ecossistema JavaScript.
+O **React.Lab** é um hub que reúne oito mini-projetos de Front-End em uma única SPA. Cada projeto mantém sua própria identidade visual, enquanto o hub centraliza a navegação, a estilização base e o roteamento.
 
-O projeto funciona como um hub centralizado de aplicações web, reunindo diferentes projetos em uma estrutura modular para praticar componentização, reutilização de código, gerenciamento de estado, navegação entre páginas e integração com APIs.
+O laboratório explora componentização, isolamento de estilos, gerenciamento de estado, consumo de APIs e diferentes abordagens de layout dentro do ecossistema React.
 
-A proposta é evoluir os fundamentos do desenvolvimento web por meio de aplicações práticas, explorando diferentes layouts, funcionalidades e abordagens de organização de código.
+## 🚀 Deploy
 
-Além do desenvolvimento individual de cada aplicação, o laboratório busca trabalhar com **isolamento de estilos**, garantindo que projetos com identidades visuais distintas possam coexistir sem interferir uns nos outros.
+- **Vercel:** https://laboratorioreact-chi.vercel.app/
+- A aplicação usa `BrowserRouter`, então o deploy estático precisa de fallback de SPA. Isso é garantido pelo `vercel.json` na raiz:
 
-### 🎯 Objetivos do projeto
+```json
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
+```
 
-- Aprimorar os conhecimentos em React e JavaScript moderno.
-- Praticar a criação e reutilização de componentes.
-- Desenvolver aplicações com Vite.
-- Trabalhar com navegação utilizando React Router DOM.
-- Explorar o gerenciamento de estado e a comunicação entre componentes.
-- Consumir APIs externas e manipular dados dinâmicos.
-- Aplicar conceitos de CSS Scoped, variáveis CSS e organização de estilos.
-- Utilizar Tailwind CSS em projetos específicos.
-- Desenvolver interfaces responsivas e acessíveis.
-- Organizar múltiplas aplicações em uma estrutura modular.
-- Construir uma base sólida para projetos Front-End mais complexos.
+Sem esse rewrite, recarregar rotas internas como `/viajare` ou `/saas-pro` retornaria 404.
 
----
+## 🧩 Projetos
 
-## 🚀 Projetos
-
-O laboratório reúne aplicações com diferentes propósitos, permitindo explorar conceitos e funcionalidades específicas do desenvolvimento Front-End.
-
-| Projeto | Descrição | Conceitos principais |
+| Projeto | Rota | Descrição |
 |---|---|---|
-| **Viajare** ✈️ | Landing page para uma agência de turismo. | Layout responsivo, componentes e identidade visual. |
-| **Nexcent** 💼 | Landing page para uma solução empresarial/SaaS. | Componentização, seções reutilizáveis e CSS. |
-| **AgencyWeb** 🏢 | Site institucional para uma agência de tecnologia. | Estrutura de páginas, navegação e apresentação de serviços. |
-| **SenaiLivre** 🛒 | Projeto de e-commerce. | Interfaces comerciais, organização de produtos e componentes. |
-| **Consulta de CEP** 📍 | Aplicação para consulta de endereços por CEP. | Consumo de API, requisições HTTP e tratamento de dados. |
-| **Sorriso Odonto** 🦷 | Website para uma clínica odontológica. | Design responsivo, componentes e apresentação institucional. |
-| **SaaS Pro** 📊 | Dashboard administrativo. | Organização de interfaces, visualização de informações e estado. |
-| **TechSolutions** 🔧 | Site institucional para uma empresa de assistência técnica. | Componentização, layouts e apresentação de serviços. |
+| **Viajare** | `/viajare` | Landing page de agência de turismo com destinos, pacotes, modal, depoimentos e formulário. |
+| **Nexcent** | `/nexcent` | Landing page SaaS com seções institucionais, depoimentos e blog. |
+| **AgencyWeb** | `/agency-web` | Site institucional de agência de tecnologia com serviços, clientes e contato. |
+| **SenaiLivre** | `/senai-livre` | E-commerce que consome a FakeStoreAPI, com estados de loading e erro. |
+| **Consulta de CEP** | `/consulta-cep` | Consulta de endereço ViaCEP com máscara, sanitização, loading e tratamento de erro. |
+| **Sorriso Odonto** | `/sorriso-odonto` | Website institucional para clínica odontológica. |
+| **SaaS Pro** | `/saas-pro` | Dashboard administrativo com sidebar, gráficos, agenda, relatórios e configurações. |
+| **TechSolutions** | `/techsolutions` | Site institucional de assistência técnica com menu mobile e back-to-top. |
 
-Cada aplicação possui suas próprias necessidades de interface e organização. A integração no laboratório busca preservar essas características sem comprometer a consistência estrutural do projeto principal.
+## 🛠 Stack real
 
----
+- **React 19** + **React DOM 19**
+- **Vite 8** com `@vitejs/plugin-react`
+- **React Router DOM 7** (`BrowserRouter` + `Routes`)
+- **Tailwind CSS 3** usado no projeto TechSolutions (PostCSS + Autoprefixer)
+- **CSS escopado por wrapper** + variáveis CSS nos demais projetos
+- **Axios** para ViaCEP e FakeStoreAPI
+- **Chart.js** + **react-chartjs-2** no SaaS Pro
+- **Lucide React** para ícones
+- **ESLint 10** (flat config)
 
-## 🧠 Conceitos praticados
-
-Ao longo dos projetos, o laboratório aborda diferentes fundamentos do desenvolvimento com React.
-
-**React e componentização**
-
-- Criação e reutilização de componentes.
-- Props e comunicação entre componentes.
-- Renderização dinâmica de elementos.
-- Hooks, como `useState` e `useEffect`, conforme a necessidade.
-- Organização de componentes e páginas.
-
-**Navegação e gerenciamento de estado**
-
-- Configuração de rotas com React Router DOM.
-- Navegação entre páginas e aplicações.
-- Gerenciamento de estado local.
-- Atualização dinâmica da interface.
-- Compartilhamento de dados entre componentes quando necessário.
-
-**Integração com APIs**
-
-- Requisições HTTP.
-- Consumo de APIs externas.
-- Tratamento de respostas e erros.
-- Exibição de dados dinâmicos.
-- Estados de carregamento e atualização da interface.
-
-**Desenvolvimento Front-End**
-
-- Estruturação com HTML5 e JSX.
-- Estilização com CSS3 e Tailwind CSS.
-- Construção de layouts responsivos.
-- Separação entre estrutura, estilos e lógica.
-- Organização de arquivos e recursos.
-- Boas práticas de acessibilidade e experiência do usuário.
-
----
-
-## 🛠 Tecnologias
-
-As tecnologias utilizadas no laboratório permitem desenvolver interfaces modernas e organizar aplicações de forma modular.
-
-### Front-End
-
-- **React 18** — Biblioteca para construção de interfaces baseadas em componentes.
-- **Vite** — Ferramenta de desenvolvimento e build para aplicações web.
-- **React Router DOM** — Gerenciamento de rotas e navegação.
-- **JavaScript ES6+** — Lógica de programação e funcionalidades das aplicações.
-- **HTML5** — Estruturação semântica das páginas.
-- **CSS3** — Estilização, layouts e responsividade.
-- **Tailwind CSS** — Framework utilitário de CSS utilizado em projetos específicos.
-
-### Estilização e arquitetura
-
-- **CSS Scoped** — Organização dos estilos para reduzir conflitos entre aplicações.
-- **Variáveis CSS** — Definição de cores, temas e propriedades visuais reutilizáveis.
-- **Wrappers específicos** — Classes que delimitam os estilos de cada aplicação.
-- **Configuração personalizada do Tailwind CSS** — Ajustes de configuração conforme as necessidades de cada projeto.
-
-### Ferramentas
-
-- **Visual Studio Code** — Ambiente de desenvolvimento.
-- **Node.js** — Ambiente de execução JavaScript necessário para as ferramentas do projeto.
-- **npm** — Gerenciamento de dependências e execução de scripts.
-- **Git** — Controle de versão.
-- **GitHub** — Hospedagem do código e acompanhamento da evolução do laboratório.
-
----
-
-## 🏗 Arquitetura do projeto
-
-Um dos principais desafios do React.Lab é integrar aplicações com diferentes estruturas visuais em um mesmo ambiente, reduzindo conflitos entre estilos e preservando a identidade de cada projeto.
-
-### 🎨 Isolamento de CSS
-
-Para minimizar interferências entre as aplicações, o laboratório adota uma abordagem de isolamento baseada em escopos específicos.
-
-**Estratégias utilizadas:**
-
-- **Wrappers exclusivos:** cada aplicação pode utilizar uma classe raiz, como `.viajare-app` ou `.nexcent-app`, para delimitar seus estilos.
-- **Variáveis CSS escopadas:** cores, tipografia e outros valores visuais podem ser definidos dentro do escopo de cada aplicação.
-- **Organização dos estilos:** os arquivos CSS são estruturados para reduzir a dependência de seletores globais.
-- **Tailwind CSS:** quando utilizado, sua configuração pode ser ajustada para atender às necessidades específicas da aplicação.
-
-O objetivo é permitir que projetos com temas claros, escuros ou identidades visuais diferentes coexistam com menos conflitos.
-
-> O isolamento depende da implementação dos seletores, dos estilos globais, dos componentes compartilhados e da configuração de cada ferramenta. Wrappers e configurações específicas ajudam a reduzir conflitos, mas não garantem isolamento absoluto por si só.
-
-### 🧩 Estrutura modular
-
-A organização modular permite manter cada aplicação relativamente independente, facilitando a manutenção, a evolução e a reutilização de componentes.
-
-Essa abordagem também permite que novos projetos sejam adicionados ao laboratório sem exigir que todas as aplicações compartilhem a mesma identidade visual ou organização interna.
-
----
-
-## 🚀 Como executar o projeto
-
-### 1. Clone o repositório
-
-```bash
-git clone https://github.com/Dferreiraz/React.Lab.git
-```
-
-### 2. Entre na pasta do projeto
-
-```bash
-cd React.Lab
-```
-
-### 3. Instale as dependências
-
-```bash
-npm install
-```
-
-### 4. Inicie o servidor de desenvolvimento
-
-```bash
-npm run dev
-```
-
-### 5. Acesse no navegador
-
-Após iniciar o servidor, o Vite exibirá no terminal o endereço local da aplicação, geralmente:
+## 🏗 Arquitetura
 
 ```text
-http://localhost:5173/
+Hub (Home)
+└── Rotas React Router
+    ├── /viajare
+    ├── /nexcent
+    ├── /agency-web
+    ├── /senai-livre
+    ├── /consulta-cep
+    ├── /sorriso-odonto
+    ├── /saas-pro
+    └── /techsolutions
 ```
 
-Acesse o endereço indicado pelo terminal para visualizar o laboratório e navegar pelas aplicações disponíveis.
+- Cada projeto vive em `src/pages/<Projeto>/` com seus próprios componentes, estilos e assets.
+- O componente compartilhado `src/components/BackToHub/` é renderizado em todos os subprojetos e retorna ao hub via `<Link to="/">`, sem recarregar a página.
+- O isolamento visual é feito por classes wrapper (`.viajare-app`, `.nexcent-app`, `.saaspro-app`, etc.) e seletores escopados. O `.container` global do hub é escopado em `.home-page`.
+- Tailwind está configurado para todo o `src` e o `index.html`, permitindo que novos projetos usem utilitários sem ajuste extra.
 
-### 📌 Observações
-
-- É necessário ter o Node.js e o npm instalados.
-- Execute os comandos no diretório que contém o `package.json`.
-- Os scripts disponíveis dependem da configuração do projeto.
-- Caso uma aplicação utilize dependências ou comandos próprios, consulte sua documentação específica.
-
----
-
-## 📂 Estrutura do projeto
-
-A estrutura abaixo é uma representação conceitual de uma possível organização modular do laboratório. Os diretórios e arquivos reais devem corresponder à implementação atual do repositório.
+## 📂 Estrutura real
 
 ```text
 React.Lab/
-│
 ├── public/
-│
+│   └── favicon.svg
 ├── src/
-│   ├── assets/
-│   │
 │   ├── components/
-│   │
-│   ├── layouts/
-│   │
+│   │   ├── BackToHub/
+│   │   ├── Footer/
+│   │   ├── Header/
+│   │   └── ProjectCard/
 │   ├── pages/
-│   │
-│   ├── projects/
-│   │   ├── viajare/
-│   │   ├── nexcent/
-│   │   ├── agency-web/
-│   │   ├── senai-livre/
-│   │   ├── consulta-cep/
-│   │   ├── sorriso-odonto/
-│   │   ├── saas-pro/
-│   │   └── tech-solutions/
-│   │
-│   ├── routes/
-│   │
+│   │   ├── Home/
+│   │   ├── Viajare/
+│   │   ├── Nexcent/
+│   │   ├── AgencyWeb/
+│   │   ├── SenaiLivre/
+│   │   ├── ConsultaCep/
+│   │   ├── SorrisoOdonto/
+│   │   ├── SaaSPro/
+│   │   └── TechSolutions/
 │   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
+│   ├── index.css
+│   └── main.jsx
 ├── index.html
 ├── package.json
-├── vite.config.js
 ├── tailwind.config.js
-└── README.md
+├── vite.config.js
+└── vercel.json
 ```
 
-> A estrutura é ilustrativa e não pressupõe que todos esses diretórios ou arquivos já existam no repositório. A organização efetiva pode variar de acordo com a arquitetura implementada.
+## 🚀 Como executar
 
----
+Requisitos: Node.js e npm.
 
-## 🔮 Evolução do laboratório
+```bash
+git clone https://github.com/Dferreiraz/React.Lab.git
+cd React.Lab
+npm install
+npm run dev
+```
 
-O React.Lab é um projeto em evolução contínua, com espaço para novos experimentos e aplicações.
+Outros scripts:
 
-Entre as possibilidades de evolução estão:
+```bash
+npm run build   # build de produção
+npm run preview # pré-visualiza o build
+npm run lint    # ESLint
+```
 
-- Aprimoramento da arquitetura de componentes.
-- Expansão das funcionalidades das aplicações existentes.
-- Integração com novas APIs.
-- Melhorias de acessibilidade e responsividade.
-- Implementação de novas estratégias de gerenciamento de estado.
-- Aprimoramento do isolamento de estilos.
-- Exploração de novas bibliotecas e ferramentas do ecossistema React.
+## ✨ Próximos projetos
 
----
+A estrutura está preparada para receber novos projetos (por exemplo, **CosmoTrip** e **LashBeauty**): basta criar `src/pages/<Projeto>/`, registrar a rota em `src/App.jsx` e incluir o card na Home. O Tailwind já cobre todo o `src`.
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Davi Ferreira** como parte da jornada de aprendizado em desenvolvimento Front-End e construção de aplicações web.
+Desenvolvido por **Davi Ferreira**.
 
 <p>
   <a href="https://github.com/Dferreiraz">

@@ -1,6 +1,6 @@
 import './Modal.css';
 
-export default function Modal({ modalId, title, onClose, children }) {
+export default function Modal({ title, onClose, children }) {
   return (
     <div className="modal-overlay" onClick={onClose}>
       <div className="modal-container" onClick={(e) => e.stopPropagation()}>

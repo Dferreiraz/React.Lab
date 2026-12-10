@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import './style.css'
 
 function Header() {
@@ -24,7 +25,7 @@ function Header() {
   return (
     <header className={`main-header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="header-container">
-        <a href="/" className="brand-logo">Viajare</a>
+        <Link to="/" className="brand-logo">Viajare</Link>
         
         <nav>
           <ul className={`navigation-menu ${isMenuOpen ? 'active' : ''}`}>

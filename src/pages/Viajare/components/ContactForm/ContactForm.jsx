@@ -115,6 +115,16 @@ function ContactForm() {
             placeholder="Conte-nos mais sobre sua viagem dos sonhos..."
           />
         </div>
+        {formStatus.error && (
+          <p className="contact-form-feedback contact-form-feedback--error" role="alert">
+            Preencha os campos obrigatórios para enviar.
+          </p>
+        )}
+        {formStatus.submitted && (
+          <p className="contact-form-feedback contact-form-feedback--success" role="status">
+            Mensagem enviada com sucesso!
+          </p>
+        )}
         <button type="submit" className="contact-form-submit">
           Enviar mensagem
         </button>

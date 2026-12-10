@@ -78,3 +78,17 @@
     padding: 4rem 1.5rem;
   }
 }
+.contact-form-feedback {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.contact-form-feedback--error {
+  color: #f87171;
+}
+
+.contact-form-feedback--success {
+  color: #34d399;
+}

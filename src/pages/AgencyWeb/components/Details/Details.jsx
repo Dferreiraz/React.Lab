@@ -8,7 +8,7 @@ import aboutService3 from '../../assets/images/about-service-3.svg';
 
 export function Details() {
   return (
-    <section className="section-details">
+    <section id="sobre" className="section-details">
       <div className="details-presentation">
         <h2>Lorem Ipsum is simply dummy text of the printing.</h2>
         <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>

@@ -2,6 +2,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  position: relative;
   padding: 20px 5%;
   background-color: var(--color-white);
 }
@@ -41,4 +43,78 @@
 
 .agencyweb-app .btn-header:hover {
   background-color: #005e89;
+}
+
+.agencyweb-app .menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .agencyweb-app header {
+    padding: 16px 5%;
+  }
+
+  .agencyweb-app .menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+  }
+
+  .agencyweb-app .menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    border-radius: 9999px;
+    background-color: var(--color-black);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .agencyweb-app .menu-toggle.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .agencyweb-app .menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .agencyweb-app .menu-toggle.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .agencyweb-app .container-nav-header {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding-top: 20px;
+  }
+
+  .agencyweb-app .container-nav-header.open {
+    display: flex;
+  }
+
+  .agencyweb-app .navigation-header ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .agencyweb-app .navigation-header a {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .agencyweb-app .btn-header {
+    display: block;
+    text-align: center;
+  }
 }
