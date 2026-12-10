@@ -1,0 +1,37 @@
+.cosmotrip-app .author-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 20px;
+  background-color: var(--color-black);
+  border-top: 1px solid var(--color-d-gray);
+  margin-top: 40px; 
+}
+
+.cosmotrip-app .author-link {
+  color: var(--color-grey);
+  font-family: var(--font-body);
+  font-size: var(--font-body4); 
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cosmotrip-app .author-link:hover {
+  color: var(--color-pink);
+  transform: translateY(-2px); 
+}
+
+.cosmotrip-app .author-link::before {
+  content: "</>";
+  font-family: var(--font-title);
+  font-size: 12px;
+  color: var(--color-d-gray);
+  transition: color 0.3s ease;
+}
+
+.cosmotrip-app .author-link:hover::before {
+  color: var(--color-pink);
+}

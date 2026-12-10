@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.cosmotrip-app * {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+.cosmotrip-app {
+  --color-white: #FFFFFF;
+  --color-l-black: #0F0F0F;
+  --color-black: #000000;
+  --color-d-gray: #4D4D4D;
+  --color-grey: #999999;
+  --color-pink: #FF3CAC;
+
+  --font-h1: 50px;
+  --font-h2: 45px;
+  --font-h3: 27px;
+  --font-h4: 21px;
+  --font-body1: 20px;
+  --font-body2: 18px;
+  --font-body3: 16px;
+  --font-body4: 14px;
+
+  --font-title: "Alexandria", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+.cosmotrip-app {
+  min-height: 100vh;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-body);
+}
+
+.cosmotrip-app p {
+  color: var(--color-grey);
+  font-family: var(--font-body);
+  font-size: var(--font-body2);
+}
+
+.cosmotrip-app h2 {
+  color: var(--color-white);
+  font-family: var(--font-title);
+  font-size: var(--font-h2);
+}

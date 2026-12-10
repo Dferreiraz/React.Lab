@@ -1,0 +1,289 @@
+/* ============================================================
+   Header — mobile-first (320–430px → tablet → desktop)
+   ============================================================ */
+
+.lashbeauty-app .header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: transparent;
+  transition: background-color var(--t-base) var(--ease), box-shadow var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .header--scrolled {
+  background: rgba(247, 240, 230, 0.96);
+  box-shadow: 0 1px 0 var(--c-line), 0 10px 28px -20px rgba(28, 23, 19, 0.35);
+}
+
+.lashbeauty-app .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--header-h);
+}
+
+/* Marca */
+.lashbeauty-app .brand {
+  display: grid;
+  gap: 0.05rem;
+  text-decoration: none;
+  line-height: 1;
+  transition: color var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .brand-word {
+  font-family: var(--f-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--c-ink);
+}
+
+.lashbeauty-app .brand-dot {
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .brand-sub {
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--c-bronze-deep);
+}
+
+/* Navegação desktop (escondida no mobile) */
+.lashbeauty-app .header-nav {
+  display: none;
+}
+
+.lashbeauty-app .header-link {
+  position: relative;
+  padding: 0.4rem 0.1rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--c-ink);
+  text-decoration: none;
+  transition: color var(--t-fast) var(--ease);
+}
+
+.lashbeauty-app .header-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--c-bronze-deep);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .header-link:hover::after, .lashbeauty-app .header-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.lashbeauty-app .header-link.is-active {
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .header-side {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lashbeauty-app .header-cta {
+  display: none;
+}
+
+/* Hamburger */
+.lashbeauty-app .nav-toggle {
+  position: relative;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+
+.lashbeauty-app .nav-toggle span {
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  background: var(--c-ink);
+  border-radius: 2px;
+  transition: transform var(--t-base) var(--ease), background-color var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .nav-toggle span:first-child {
+  transform: translateY(-4px);
+}
+
+.lashbeauty-app .nav-toggle span:last-child {
+  transform: translateY(4px);
+}
+
+.lashbeauty-app .header--menu-open .nav-toggle span {
+  background: var(--c-cream);
+}
+
+.lashbeauty-app .header--menu-open .nav-toggle span:first-child {
+  transform: rotate(45deg);
+}
+
+.lashbeauty-app .header--menu-open .nav-toggle span:last-child {
+  transform: rotate(-45deg);
+}
+
+/* Quando o menu escuro abre, a marca clareia para permanecer legível */
+.lashbeauty-app .header--menu-open .brand-word, .lashbeauty-app .header--menu-open .brand-sub {
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .header--menu-open .brand-dot {
+  color: var(--c-sand);
+}
+
+.lashbeauty-app .header--menu-open.header--scrolled {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- Menu mobile em tela cheia ---------- */
+
+.lashbeauty-app .mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: calc(var(--header-h) + 1.5rem) var(--pad) calc(1.75rem + env(safe-area-inset-bottom));
+  background: var(--c-ink);
+  color: var(--c-cream);
+  overflow-y: auto;
+  transform: translateY(-102%);
+  visibility: hidden;
+  transition: transform 0.45s var(--ease), visibility 0s linear 0.45s;
+}
+
+.lashbeauty-app .mobile-menu.is-open {
+  transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.45s var(--ease);
+}
+
+.lashbeauty-app .mobile-menu-nav {
+  display: grid;
+}
+
+.lashbeauty-app .mobile-link {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--c-cream-line);
+  font-family: var(--f-display);
+  font-size: clamp(1.65rem, 7vw, 2.1rem);
+  color: var(--c-cream);
+  text-decoration: none;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.4s var(--ease), transform 0.4s var(--ease), color var(--t-fast) var(--ease);
+}
+
+.lashbeauty-app .mobile-menu.is-open .mobile-link {
+  opacity: 1;
+  transform: none;
+}
+
+.lashbeauty-app .mobile-link:hover, .lashbeauty-app .mobile-link:active {
+  color: var(--c-nude);
+}
+
+.lashbeauty-app .mobile-link-num {
+  font-family: var(--f-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .mobile-menu-foot {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .mobile-menu-meta {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.lashbeauty-app .mobile-menu-meta > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-self: start;
+  color: var(--c-nude);
+  text-decoration: none;
+  font-size: 0.92rem;
+  min-height: 44px;
+}
+
+.lashbeauty-app .mobile-menu-meta > a:hover {
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .mobile-menu-hours {
+  display: grid;
+  gap: 0.35rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--c-cream-line);
+}
+
+.lashbeauty-app .mobile-menu-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: rgba(247, 240, 230, 0.72);
+}
+
+.lashbeauty-app .mobile-menu-hours strong {
+  font-weight: 500;
+  color: var(--c-cream);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (min-width: 768px) {
+  .lashbeauty-app .mobile-link {
+    font-size: 2.3rem;
+  }
+}
+
+/* ---------- Desktop ---------- */
+
+@media (min-width: 1024px) {
+  .lashbeauty-app .header-nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.25rem, 2.4vw, 2.1rem);
+  }
+
+  .lashbeauty-app .header-cta {
+    display: inline-flex;
+  }
+
+  .lashbeauty-app .nav-toggle {
+    display: none;
+  }
+
+  .lashbeauty-app .mobile-menu {
+    display: none;
+  }
+}

@@ -51,6 +51,18 @@ const projects = [
     description: 'Site institucional para serviços de assistência técnica, com serviços, diferenciais e canais de contato.',
     path: '/techsolutions',
     accentColor: '#10b981'
+  },
+  {
+    title: 'CosmoTrip',
+    description: 'Agência de turismo espacial com destinos como Marte, Lua e Saturno, pacotes, depoimentos e FAQ.',
+    path: '/cosmo-trip',
+    accentColor: '#ff3cac'
+  },
+  {
+    title: 'Lash Beauty',
+    description: 'Landing page para estúdio de extensão de cílios, com serviços, galeria, depoimentos e agendamento.',
+    path: '/lash-beauty',
+    accentColor: '#c3a17c'
   }
 ]
 

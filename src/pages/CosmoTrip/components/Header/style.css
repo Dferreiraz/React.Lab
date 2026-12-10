@@ -1,0 +1,56 @@
+.cosmotrip-app .header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px 0px;
+}
+
+.cosmotrip-app .nav-header ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.cosmotrip-app .nav-header-item {
+  color: var(--color-grey);
+  text-decoration: none;
+  font-family: var(--font-title);
+  transition: 0.3s;
+}
+
+.cosmotrip-app .nav-header-item:hover {
+  color: #454545;
+}
+
+.cosmotrip-app .active {
+  color: var(--color-pink);
+  font-weight: bold;
+}
+
+.cosmotrip-app .btn-header {
+  background-color: var(--color-pink);
+  padding: 8px 24px;
+  border-radius: 10px;
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: bold;
+  font-family: var(--font-title);
+  transition: 0.3s;
+}
+
+.cosmotrip-app .btn-header:hover {
+  background-color: #a10073;
+}
+
+@media (max-width: 768px) {
+  .cosmotrip-app .header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+  .cosmotrip-app .nav-header ul {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

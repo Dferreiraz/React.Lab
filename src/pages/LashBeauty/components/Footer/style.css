@@ -1,0 +1,210 @@
+/* ============================================================
+   Rodapé + botão flutuante de WhatsApp (chrome fixo do site)
+   ============================================================ */
+
+.lashbeauty-app .footer {
+  margin-top: var(--section);
+  background: var(--c-ink);
+  color: var(--c-cream);
+  padding-top: clamp(3rem, 7vw, 5rem);
+  /* folga extra para o botão flutuante não cobrir conteúdo no mobile */
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.lashbeauty-app .footer-grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.lashbeauty-app .footer-wordmark {
+  font-family: var(--f-display);
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.lashbeauty-app .footer-role {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--c-nude);
+}
+
+.lashbeauty-app .footer-motif {
+  margin-top: 1.5rem;
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .footer-city {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+  color: rgba(247, 240, 230, 0.75);
+}
+
+.lashbeauty-app .footer-social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+
+.lashbeauty-app .footer-social a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--c-cream-line);
+  border-radius: 999px;
+  color: var(--c-cream);
+  transition: background-color var(--t-base) var(--ease), border-color var(--t-base) var(--ease),
+    transform var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .footer-social a:hover {
+  background: var(--c-bronze-deep);
+  border-color: var(--c-bronze-deep);
+  transform: translateY(-2px);
+}
+
+.lashbeauty-app .footer-heading {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--c-sand);
+  margin-bottom: 1rem;
+}
+
+.lashbeauty-app .footer-col ul {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.lashbeauty-app .footer-col a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: rgba(247, 240, 230, 0.82);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color var(--t-fast) var(--ease);
+}
+
+.lashbeauty-app .footer-col a:hover {
+  color: var(--c-nude);
+}
+
+.lashbeauty-app .footer-note {
+  font-size: 0.85rem;
+  color: rgba(247, 240, 230, 0.55);
+}
+
+.lashbeauty-app .footer-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.45rem;
+  border-bottom: 1px solid var(--c-cream-line);
+  font-size: 0.85rem;
+  color: rgba(247, 240, 230, 0.7);
+}
+
+.lashbeauty-app .footer-hours li:last-child {
+  border-bottom: 0;
+}
+
+.lashbeauty-app .footer-hours strong {
+  font-weight: 500;
+  color: var(--c-cream);
+  font-variant-numeric: tabular-nums;
+}
+
+.lashbeauty-app .footer-bottom {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--c-cream-line);
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  color: rgba(247, 240, 230, 0.6);
+}
+
+/* ---------- Botão flutuante de WhatsApp ---------- */
+
+.lashbeauty-app .wa-float {
+  position: fixed;
+  right: var(--pad);
+  bottom: calc(1.1rem + env(safe-area-inset-bottom));
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.lashbeauty-app .wa-float-ic {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: var(--c-ink);
+  color: var(--c-cream);
+  border: 1px solid rgba(247, 240, 230, 0.2);
+  box-shadow: 0 16px 34px -14px rgba(28, 23, 19, 0.55);
+  transition: transform var(--t-base) var(--ease), background-color var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .wa-float:hover .wa-float-ic, .lashbeauty-app .wa-float:focus-visible .wa-float-ic {
+  transform: translateY(-3px);
+  background: var(--c-bronze-deep);
+}
+
+/* Tooltip: escondido no toque, revelado no hover/focus do desktop */
+.lashbeauty-app .wa-float-label {
+  position: absolute;
+  right: calc(100% + 0.85rem);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  padding: 0.5rem 0.9rem;
+  background: var(--c-ink);
+  color: var(--c-cream);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--t-base) var(--ease), transform var(--t-base) var(--ease);
+}
+
+@media (hover: hover) {
+  .lashbeauty-app .wa-float:hover .wa-float-label, .lashbeauty-app .wa-float:focus-visible .wa-float-label {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+}
+
+/* ---------- Tablet/Desktop ---------- */
+
+@media (min-width: 768px) {
+  .lashbeauty-app .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lashbeauty-app .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.1fr;
+  }
+
+  .lashbeauty-app .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}

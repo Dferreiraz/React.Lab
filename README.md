@@ -26,7 +26,7 @@
 
 ## 💻 Sobre o projeto
 
-O **React.Lab** é um hub que reúne oito mini-projetos de Front-End em uma única SPA. Cada projeto mantém sua própria identidade visual, enquanto o hub centraliza a navegação, a estilização base e o roteamento.
+O **React.Lab** é um hub que reúne dez mini-projetos de Front-End em uma única SPA. Cada projeto mantém sua própria identidade visual, enquanto o hub centraliza a navegação, a estilização base e o roteamento.
 
 O laboratório explora componentização, isolamento de estilos, gerenciamento de estado, consumo de APIs e diferentes abordagens de layout dentro do ecossistema React.
 
@@ -57,6 +57,8 @@ Sem esse rewrite, recarregar rotas internas como `/viajare` ou `/saas-pro` retor
 | **Sorriso Odonto** | `/sorriso-odonto` | Website institucional para clínica odontológica. |
 | **SaaS Pro** | `/saas-pro` | Dashboard administrativo com sidebar, gráficos, agenda, relatórios e configurações. |
 | **TechSolutions** | `/techsolutions` | Site institucional de assistência técnica com menu mobile e back-to-top. |
+| **CosmoTrip** | `/cosmo-trip` | Agência de turismo espacial com destinos, pacotes, depoimentos e FAQ. |
+| **Lash Beauty** | `/lash-beauty` | Landing page de estúdio de extensão de cílios com serviços, galeria, depoimentos e agendamento. |
 
 ## 🛠 Stack real
 
@@ -82,10 +84,13 @@ Hub (Home)
     ├── /consulta-cep
     ├── /sorriso-odonto
     ├── /saas-pro
-    └── /techsolutions
+    ├── /techsolutions
+    ├── /cosmo-trip
+    └── /lash-beauty
 ```
 
 - Cada projeto vive em `src/pages/<Projeto>/` com seus próprios componentes, estilos e assets.
+- As rotas dos subprojetos são carregadas sob demanda com `React.lazy` + `Suspense`, mantendo o bundle inicial pequeno.
 - O componente compartilhado `src/components/BackToHub/` é renderizado em todos os subprojetos e retorna ao hub via `<Link to="/">`, sem recarregar a página.
 - O isolamento visual é feito por classes wrapper (`.viajare-app`, `.nexcent-app`, `.saaspro-app`, etc.) e seletores escopados. O `.container` global do hub é escopado em `.home-page`.
 - Tailwind está configurado para todo o `src` e o `index.html`, permitindo que novos projetos usem utilitários sem ajuste extra.
@@ -111,7 +116,9 @@ React.Lab/
 │   │   ├── ConsultaCep/
 │   │   ├── SorrisoOdonto/
 │   │   ├── SaaSPro/
-│   │   └── TechSolutions/
+│   │   ├── TechSolutions/
+│   │   ├── CosmoTrip/
+│   │   └── LashBeauty/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
@@ -141,9 +148,9 @@ npm run preview # pré-visualiza o build
 npm run lint    # ESLint
 ```
 
-## ✨ Próximos projetos
+## ✨ Novos projetos
 
-A estrutura está preparada para receber novos projetos (por exemplo, **CosmoTrip** e **LashBeauty**): basta criar `src/pages/<Projeto>/`, registrar a rota em `src/App.jsx` e incluir o card na Home. O Tailwind já cobre todo o `src`.
+A estrutura é plug-and-play: crie `src/pages/<Projeto>/`, registre a rota em `src/App.jsx` (com `React.lazy`), inclua o card na Home e adicione `<BackToHub />` à página. O Tailwind já cobre todo o `src`.
 
 ## 👨‍💻 Autor
 

@@ -1,0 +1,55 @@
+.cosmotrip-app .section-faq {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  background-color: var(--color-l-black);
+  padding: 60px 20px;
+}
+
+.cosmotrip-app .container-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 1138px;
+}
+
+.cosmotrip-app .faq-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;    
+  padding: 30px;
+  background-color: var(--color-black);
+  border-radius: 10px;    
+  border-bottom: 1px solid var(--color-d-gray);
+  cursor: pointer;    
+  transition: 0.5s;
+}
+
+.cosmotrip-app .faq-item:hover {
+  background-color: var(--color-pink);
+}
+
+.cosmotrip-app .faq-item h3 {
+  font-size: var(--font-h4);
+  color: var(--color-white);
+  font-family: var(--font-title);
+}
+
+.cosmotrip-app .faq-icon {
+  transition: transform 0.3s ease;
+}
+
+.cosmotrip-app .faq-icon.rotated {
+  transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+  .cosmotrip-app .faq-item {
+    padding: 20px;
+  }
+  .cosmotrip-app .faq-item h3 {
+    font-size: var(--font-body3);
+  }
+}

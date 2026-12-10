@@ -1,0 +1,3 @@
+/* As regras do botão flutuante (.wa-float*) vivem no arquivo do rodapé
+   (chrome fixo do site) — importado aqui para acompanhar o componente. */
+@import '../Footer/style.css';

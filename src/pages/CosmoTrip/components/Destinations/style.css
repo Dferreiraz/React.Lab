@@ -1,0 +1,126 @@
+.cosmotrip-app .section-destiny {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 60px 20px;
+}
+
+.cosmotrip-app .content-destiny {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.cosmotrip-app .content-destiny p {
+  max-width: 572px;
+}
+
+.cosmotrip-app .cards-destiny-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cosmotrip-app .card-destiny {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 364px;
+  background-color: var(--color-l-black);
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.cosmotrip-app .card-destiny:hover {
+  transform: translate(0px, -10px);
+  box-shadow: 0px 0px 6px 0px var(--color-pink);
+}
+
+.cosmotrip-app .card-destiny img:first-child {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+
+.cosmotrip-app .card-destiny-informations {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.cosmotrip-app .card-destiny-informations h3 {
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--font-h3);
+  text-align: center;
+}
+
+.cosmotrip-app .destiny-reviews {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.cosmotrip-app .destiny-reviews-stars {
+  display: flex;
+  gap: 5px;
+}
+
+.cosmotrip-app .destiny-reviews-stars:hover {
+  transform: scale(1.1);
+}
+
+.cosmotrip-app .destiny-reviews p {
+  font-size: var(--font-body4);
+}
+
+.cosmotrip-app .destiny-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cosmotrip-app .destiny-details-duration {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cosmotrip-app .destiny-details-duration p {
+  font-size: var(--font-body4);
+}
+
+.cosmotrip-app .destiny-card-price {
+  font-family: var(--font-title);
+  color: var(--color-white);
+  font-weight: bold;
+  font-size: var(--font-h4);
+}
+
+.cosmotrip-app .btn-book-now {
+  background-color: var(--color-pink);
+  padding: 10px 0px;
+  text-align: center;
+  color: var(--color-white);
+  text-decoration: none;
+  border-radius: 10px;
+  font-family: var(--font-title);
+  font-weight: bold;
+  font-size: var(--font-body3);
+  transition: 0.3s;
+}
+
+.cosmotrip-app .btn-book-now:hover {
+  background-color: #a10073;
+}
+
+@media (max-width: 768px) {
+  .cosmotrip-app .card-destiny {
+    width: 100%;
+    max-width: 364px;
+  }
+}

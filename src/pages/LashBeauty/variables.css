@@ -1,0 +1,45 @@
+/* ============================================================
+   LASH BEAUTY STUDIO — Design System (tokens)
+   Paleta: preto quente, bege, nude + bronze como acento.
+   Mobile-first: os tokens de espaçamento usam clamp() para
+   escalar do celular (320px) ao desktop (1920px) sem quebras.
+   ============================================================ */
+
+.lashbeauty-app {
+  /* Cor */
+  --c-ink: #1c1713;            /* preto quente — texto e superfícies escuras */
+  --c-ink-soft: #5a4c3f;       /* texto secundário sobre fundo claro */
+  --c-cream: #f7f0e6;          /* fundo principal (bege claro) */
+  --c-beige: #ece0d0;          /* bege médio — faixas e destaques */
+  --c-nude: #d9c3ab;           /* nude — molduras, chips, detalhes */
+  --c-sand: #c3a17c;           /* areia — filetes e ornamentos */
+  --c-bronze: #96734b;         /* acento principal */
+  --c-bronze-deep: #6e5233;    /* acento com contraste AA em fundo claro */
+  --c-paper: #fdf9f2;          /* cartões e inputs */
+  --c-line: rgba(28, 23, 19, 0.14);
+  --c-line-soft: rgba(28, 23, 19, 0.07);
+  --c-cream-line: rgba(247, 240, 230, 0.16);
+  --c-error: #96402e;
+
+  /* Tipografia */
+  --f-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --f-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Estrutura */
+  --container: 72.5rem;                                   /* ~1160px */
+  --pad: clamp(1.25rem, 4.5vw, 2.5rem);                   /* respiro lateral fluido */
+  --section: clamp(4.25rem, 9vw, 8rem);                   /* ritmo vertical das seções */
+  --header-h: 4.5rem;
+  --radius: 8px;
+  --radius-sm: 5px;
+
+  /* Movimento */
+  --ease: cubic-bezier(0.22, 0.61, 0.28, 1);
+  --t-fast: 200ms;
+  --t-base: 320ms;
+  --t-slow: 640ms;
+
+  /* Sombra (pontual, nunca em tudo) */
+  --shadow-1: 0 24px 48px -20px rgba(28, 23, 19, 0.35);
+  --shadow-2: 0 12px 30px -14px rgba(28, 23, 19, 0.25);
+}

@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+
+/* ============================================================
+   LASH BEAUTY STUDIO — Estilos globais
+   Reset enxuto + base tipográfica + utilitários do sistema.
+   Regra: mobile-first, tudo escala com clamp()/min().
+   ============================================================ */
+
+.lashbeauty-app *, .lashbeauty-app *::before, .lashbeauty-app *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.lashbeauty-app {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+.lashbeauty-app {
+  min-height: 100vh;
+  font-family: var(--f-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--c-ink);
+  background-color: var(--c-cream);
+  /* Camadas ambientes muito sutis — profundidade sem "aurora" */
+  background-image:
+    radial-gradient(58rem 40rem at 112% -8%, rgba(195, 161, 124, 0.16), transparent 62%),
+    radial-gradient(48rem 36rem at -18% 32%, rgba(217, 195, 171, 0.22), transparent 58%),
+    radial-gradient(42rem 32rem at 82% 112%, rgba(150, 115, 75, 0.09), transparent 60%);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Grão fotográfico quase imperceptível — textura de editorial impresso */
+.lashbeauty-app::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+}
+
+.lashbeauty-app img, .lashbeauty-app svg, .lashbeauty-app video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.lashbeauty-app img {
+  object-fit: cover;
+}
+
+.lashbeauty-app button, .lashbeauty-app input, .lashbeauty-app select, .lashbeauty-app textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.lashbeauty-app button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lashbeauty-app a {
+  color: inherit;
+}
+
+.lashbeauty-app ul, .lashbeauty-app ol {
+  list-style: none;
+}
+
+.lashbeauty-app h1, .lashbeauty-app h2, .lashbeauty-app h3, .lashbeauty-app h4 {
+  font-family: var(--f-display);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.lashbeauty-app p {
+  text-wrap: pretty;
+}
+
+.lashbeauty-app ::selection {
+  background: var(--c-nude);
+  color: var(--c-ink);
+}
+
+.lashbeauty-app :focus-visible {
+  outline: 2px solid var(--c-bronze);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Estrutura ---------- */
+
+.lashbeauty-app .container {
+  width: min(100%, var(--container));
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.lashbeauty-app .section {
+  padding-block: var(--section);
+}
+
+.lashbeauty-app .skip-link {
+  position: fixed;
+  top: -100%;
+  left: var(--pad);
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background: var(--c-ink);
+  color: var(--c-cream);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: top var(--t-fast) var(--ease);
+}
+
+.lashbeauty-app .skip-link:focus-visible {
+  top: 0.75rem;
+}
+
+.lashbeauty-app .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Voz da marca ---------- */
+
+.lashbeauty-app .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .eyebrow::before {
+  content: '';
+  width: 2.4rem;
+  height: 1px;
+  background: var(--c-bronze);
+  flex: none;
+}
+
+.lashbeauty-app .eyebrow--bare::before {
+  display: none;
+}
+
+.lashbeauty-app .section-head {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: clamp(2.25rem, 5vw, 3.5rem);
+  max-width: 46rem;
+}
+
+.lashbeauty-app .section-title {
+  font-size: clamp(1.9rem, 5.4vw, 3rem);
+}
+
+.lashbeauty-app .section-title em {
+  font-style: italic;
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .section-lead {
+  color: var(--c-ink-soft);
+  font-size: clamp(1rem, 2.6vw, 1.125rem);
+  max-width: 38rem;
+}
+
+.lashbeauty-app .link-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--c-bronze-deep);
+  padding-block: 0.35rem;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0% 1px no-repeat;
+  transition: background-size var(--t-base) var(--ease), gap var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .link-more:hover {
+  background-size: 100% 1px;
+  gap: 0.85rem;
+}
+
+/* ---------- Botões ---------- */
+
+.lashbeauty-app .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.125rem; /* alvo de toque confortável */
+  padding: 0.8rem 1.6rem;
+  border: 1px solid var(--c-ink);
+  border-radius: 999px;
+  background: var(--c-ink);
+  color: var(--c-cream);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--t-base) var(--ease),
+    background-color var(--t-base) var(--ease),
+    border-color var(--t-base) var(--ease),
+    color var(--t-base) var(--ease),
+    box-shadow var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .btn svg {
+  flex: none;
+  transition: transform var(--t-base) var(--ease);
+}
+
+.lashbeauty-app .btn:hover {
+  background: var(--c-bronze-deep);
+  border-color: var(--c-bronze-deep);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-2);
+}
+
+.lashbeauty-app .btn:hover svg {
+  transform: translateX(3px);
+}
+
+.lashbeauty-app .btn:active {
+  transform: translateY(0);
+}
+
+.lashbeauty-app .btn--ghost {
+  background: transparent;
+  color: var(--c-ink);
+}
+
+.lashbeauty-app .btn--ghost:hover {
+  background: var(--c-ink);
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .btn--light {
+  background: var(--c-cream);
+  border-color: var(--c-cream);
+  color: var(--c-ink);
+}
+
+.lashbeauty-app .btn--light:hover {
+  background: var(--c-nude);
+  border-color: var(--c-nude);
+  color: var(--c-ink);
+}
+
+.lashbeauty-app .btn--light-ghost {
+  background: transparent;
+  border-color: var(--c-cream-line);
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .btn--light-ghost:hover {
+  background: rgba(247, 240, 230, 0.08);
+  border-color: var(--c-cream);
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .btn--sm {
+  min-height: 2.625rem;
+  padding: 0.5rem 1.15rem;
+  font-size: 0.82rem;
+}
+
+.lashbeauty-app .btn--block {
+  width: 100%;
+}
+
+/* ---------- Chips ---------- */
+
+.lashbeauty-app .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2rem;
+  padding: 0.25rem 0.9rem;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-ink-soft);
+  white-space: nowrap;
+}
+
+.lashbeauty-app .chip--dark {
+  border-color: var(--c-cream-line);
+  color: var(--c-nude);
+}
+
+/* ---------- Formulários ---------- */
+
+.lashbeauty-app .field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lashbeauty-app .field-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .field-label .req {
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .input {
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  background: var(--c-paper);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  color: var(--c-ink);
+  transition: border-color var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease);
+}
+
+.lashbeauty-app .input::placeholder {
+  color: rgba(90, 76, 63, 0.55);
+}
+
+.lashbeauty-app .input:focus {
+  outline: none;
+  border-color: var(--c-bronze);
+  box-shadow: 0 0 0 3px rgba(150, 115, 75, 0.18);
+}
+
+.lashbeauty-app .input[aria-invalid='true'] {
+  border-color: var(--c-error);
+}
+
+.lashbeauty-app select.input {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235a4c3f' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.75rem;
+}
+
+.lashbeauty-app textarea.input {
+  min-height: 7.5rem;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.lashbeauty-app .field-error {
+  font-size: 0.8rem;
+  color: var(--c-error);
+}
+
+.lashbeauty-app .field-hint {
+  font-size: 0.8rem;
+  color: var(--c-ink-soft);
+}
+
+/* ---------- Scroll reveal ---------- */
+
+.lashbeauty-app .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity var(--t-slow) var(--ease),
+    transform var(--t-slow) var(--ease);
+}
+
+.lashbeauty-app .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Movimento reduzido ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .lashbeauty-app {
+    scroll-behavior: auto;
+  }
+
+  .lashbeauty-app *, .lashbeauty-app *::before, .lashbeauty-app *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .lashbeauty-app .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

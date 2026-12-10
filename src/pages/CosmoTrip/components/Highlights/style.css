@@ -1,0 +1,45 @@
+.cosmotrip-app .section-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  background-color: var(--color-l-black);
+  padding: 60px 20px;
+}
+
+.cosmotrip-app .container-card-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cosmotrip-app .card-highlights {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 363px;
+  background-color: var(--color-black);
+  padding: 80px 35px;
+  text-align: center;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.cosmotrip-app .card-highlights:hover {
+  transform: translateY(-5px);
+}
+
+.cosmotrip-app .card-highlights h3 {
+  color: var(--color-white);
+  font-family: var(--font-title);
+  font-size: var(--font-h4);
+}
+
+@media (max-width: 768px) {
+  .cosmotrip-app .card-highlights {
+    width: 100%;
+    max-width: 363px;
+    padding: 40px 20px;
+  }
+}

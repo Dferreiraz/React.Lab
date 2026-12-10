@@ -1,4 +1,4 @@
-.main-content {
+.home-page .main-content {
   flex: 1;
   width: 100%;
   padding: 3rem 0;
@@ -12,7 +12,7 @@
 }
 
 /* Hero Section (Topo) */
-.hero-section {
+.home-page .hero-section {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -20,7 +20,7 @@
   padding: 3rem 0 4rem;
 }
 
-.hero-section h1 {
+.home-page .hero-section h1 {
   font-size: 3.5rem;
   font-weight: 800;
   margin-bottom: 1rem;
@@ -28,11 +28,11 @@
   letter-spacing: -0.02em;
 }
 
-.highlight {
+.home-page .highlight {
   color: #8b5cf6; /* Roxo do React */
 }
 
-.subtitle {
+.home-page .subtitle {
   font-size: 1.25rem;
   color: #94a3b8;
   max-width: 700px;
@@ -41,7 +41,7 @@
 }
 
 /* Badges de Tecnologia */
-.tech-stack {
+.home-page .tech-stack {
   display: flex;
   justify-content: center;
   gap: 1rem;
@@ -49,7 +49,7 @@
   margin-bottom: 4rem;
 }
 
-.tech-badge {
+.home-page .tech-badge {
   background: #1e293b;
   border: 1px solid #334155;
   padding: 0.6rem 1.2rem;
@@ -60,18 +60,18 @@
   transition: all 0.2s ease;
 }
 
-.tech-badge:hover {
+.home-page .tech-badge:hover {
   background: #334155;
   border-color: #8b5cf6;
   transform: translateY(-2px);
 }
 
 /* Seção de Projetos */
-.projects-section {
+.home-page .projects-section {
   padding: 2rem 0 4rem;
 }
 
-.section-title {
+.home-page .section-title {
   font-size: 2.25rem;
   font-weight: 700;
   margin-bottom: 2.5rem;
@@ -80,7 +80,7 @@
 }
 
 /* Grid dos Cards */
-.projects-grid {
+.home-page .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 1.5rem;
@@ -88,16 +88,16 @@
 
 /* Responsivo para celular */
 @media (max-width: 768px) {
-  .hero-section h1 {
+  .home-page .hero-section h1 {
     font-size: 2.5rem;
   }
-  .subtitle {
+  .home-page .subtitle {
     font-size: 1.1rem;
   }
-  .section-title {
+  .home-page .section-title {
     font-size: 1.75rem;
   }
-  .projects-grid {
+  .home-page .projects-grid {
     grid-template-columns: 1fr;
   }
 }

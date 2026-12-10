@@ -1,0 +1,36 @@
+.cosmotrip-app .section-statistics {
+  display: flex;
+  justify-content: center;
+  gap: 56px;
+  background-color: var(--color-l-black);
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.cosmotrip-app .statistics-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.cosmotrip-app .statistics-number {
+  color: var(--color-pink);
+  font-size: var(--font-h2);
+  font-family: var(--font-title);
+}
+
+.cosmotrip-app .statistics-description {
+  color: var(--color-grey);
+  font-family: var(--font-body);
+  font-size: var(--font-body3);
+}
+
+@media (max-width: 768px) {
+  .cosmotrip-app .section-statistics {
+    gap: 30px;
+  }
+  .cosmotrip-app .statistics-item {
+    width: 45%;
+  }
+}

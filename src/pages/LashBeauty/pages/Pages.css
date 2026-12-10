@@ -1,0 +1,709 @@
+/* ============================================================
+   Páginas internas — Sobre, Serviços, Agendamento e Contato.
+   Mobile-first: tudo empilhado no celular, composto no desktop.
+   ============================================================ */
+
+/* ---------- Cabeçalho de página ---------- */
+
+.lashbeauty-app .page-hero {
+  padding-top: clamp(2.25rem, 6vw, 4rem);
+  padding-bottom: clamp(2rem, 5vw, 3rem);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.lashbeauty-app .page-title {
+  margin-top: 1rem;
+  font-size: clamp(2rem, 7.4vw, 3.4rem);
+  max-width: 22ch;
+}
+
+.lashbeauty-app .page-title em {
+  font-style: italic;
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .page-lead {
+  margin-top: 1rem;
+  max-width: 38rem;
+  color: var(--c-ink-soft);
+  font-size: clamp(1rem, 2.6vw, 1.125rem);
+}
+
+.lashbeauty-app .page-hero-note {
+  margin-top: 1.35rem;
+}
+
+/* ---------- Sobre ---------- */
+
+.lashbeauty-app .sobre-split-grid {
+  display: grid;
+  gap: clamp(2.25rem, 6vw, 4.5rem);
+}
+
+.lashbeauty-app .sobre-media {
+  position: relative;
+  z-index: 0;
+}
+
+.lashbeauty-app .sobre-media::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: translate(13px, 13px);
+  border: 1px solid var(--c-sand);
+  border-radius: 10px;
+}
+
+.lashbeauty-app .sobre-frame {
+  overflow: hidden;
+  border-radius: 10px;
+  aspect-ratio: 4 / 5;
+  background: var(--c-beige);
+}
+
+.lashbeauty-app .sobre-frame img {
+  width: 100%;
+  height: 100%;
+}
+
+.lashbeauty-app .sobre-sign {
+  position: absolute;
+  right: -0.35rem;
+  bottom: -1.4rem;
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: clamp(3.2rem, 12vw, 5rem);
+  line-height: 1;
+  color: var(--c-nude);
+  -webkit-text-stroke: 1px var(--c-bronze-deep);
+  user-select: none;
+}
+
+.lashbeauty-app .sobre-bio {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.lashbeauty-app .sobre-bio p {
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .sobre-bio p:first-of-type {
+  color: var(--c-ink);
+  font-size: 1.06rem;
+}
+
+/* Processo de atendimento */
+
+.lashbeauty-app .process-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .process-item {
+  display: grid;
+  grid-template-columns: 3.4rem 1fr;
+  grid-template-areas:
+    'num title'
+    'num text';
+  column-gap: 1rem;
+  row-gap: 0.35rem;
+  padding: 1.4rem;
+  background: var(--c-paper);
+  border: 1px solid var(--c-line-soft);
+  border-radius: var(--radius);
+}
+
+.lashbeauty-app .process-num {
+  grid-area: num;
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .process-title {
+  grid-area: title;
+  font-size: 1.15rem;
+}
+
+.lashbeauty-app .process-text {
+  grid-area: text;
+  font-size: 0.92rem;
+  color: var(--c-ink-soft);
+}
+
+/* Valores */
+
+.lashbeauty-app .values {
+  background: var(--c-ink);
+  color: var(--c-cream);
+  padding-block: var(--section);
+}
+
+.lashbeauty-app .values-inner {
+  display: grid;
+  gap: 2rem;
+}
+
+.lashbeauty-app .values-list {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.lashbeauty-app .values-list h3 {
+  font-size: 1.3rem;
+  color: var(--c-nude);
+}
+
+.lashbeauty-app .values-list p {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: rgba(247, 240, 230, 0.75);
+}
+
+/* ---------- Serviços ---------- */
+
+.lashbeauty-app .svc-details-list {
+  display: grid;
+  gap: clamp(3rem, 7vw, 5rem);
+}
+
+.lashbeauty-app .svc-detail {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.lashbeauty-app .svc-detail-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  aspect-ratio: 4 / 3;
+  background: var(--c-beige);
+}
+
+.lashbeauty-app .svc-detail-media img {
+  width: 100%;
+  height: 100%;
+}
+
+.lashbeauty-app .svc-detail-num {
+  position: absolute;
+  top: 0.75rem;
+  left: 1rem;
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.6rem;
+  color: var(--c-cream);
+  text-shadow: 0 2px 14px rgba(28, 23, 19, 0.5);
+}
+
+.lashbeauty-app .svc-detail-body {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.lashbeauty-app .svc-detail-title {
+  font-size: clamp(1.7rem, 5vw, 2.4rem);
+}
+
+.lashbeauty-app .svc-detail-desc {
+  color: var(--c-ink-soft);
+  max-width: 40rem;
+}
+
+.lashbeauty-app .svc-indications-label {
+  margin-top: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .svc-indications {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lashbeauty-app .svc-indications li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .svc-indications svg {
+  flex: none;
+  color: var(--c-bronze);
+  transform: translateY(3px);
+}
+
+.lashbeauty-app .svc-detail-actions {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Cuidados */
+
+.lashbeauty-app .care-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .care-list li {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--c-line);
+}
+
+.lashbeauty-app .care-num {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .care-list h3 {
+  font-size: 1.1rem;
+}
+
+.lashbeauty-app .care-list p {
+  margin-top: 0.3rem;
+  font-size: 0.92rem;
+  color: var(--c-ink-soft);
+}
+
+/* ---------- Agendamento ---------- */
+
+.lashbeauty-app .booking-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.lashbeauty-app .booking-form-wrap {
+  order: 1;
+}
+
+.lashbeauty-app .booking-side {
+  order: 2;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .booking-form {
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 4.5vw, 2.5rem);
+  background: var(--c-paper);
+  border: 1px solid var(--c-line-soft);
+  border-radius: 12px;
+  box-shadow: var(--shadow-2);
+}
+
+.lashbeauty-app .booking-form-row {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .field-hint-inline {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app select.input:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.lashbeauty-app .booking-submit {
+  margin-top: 0.5rem;
+}
+
+.lashbeauty-app .booking-fineprint {
+  font-size: 0.8rem;
+  color: var(--c-ink-soft);
+  text-align: center;
+}
+
+.lashbeauty-app .booking-card {
+  display: grid;
+  gap: 1.1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--c-line);
+  border-radius: 12px;
+  background: rgba(253, 249, 242, 0.6);
+}
+
+.lashbeauty-app .booking-card .eyebrow {
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .booking-steps {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.lashbeauty-app .booking-steps li {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0.75rem;
+}
+
+.lashbeauty-app .booking-step-num {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--c-bronze);
+}
+
+.lashbeauty-app .booking-steps h3 {
+  font-size: 1rem;
+}
+
+.lashbeauty-app .booking-steps p {
+  margin-top: 0.2rem;
+  font-size: 0.88rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .booking-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--c-line-soft);
+  font-size: 0.9rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .booking-hours li:last-child {
+  border-bottom: 0;
+}
+
+.lashbeauty-app .booking-hours strong {
+  font-weight: 500;
+  color: var(--c-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.lashbeauty-app .booking-card-note {
+  font-size: 0.85rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .booking-card-note a {
+  color: var(--c-bronze-deep);
+  font-weight: 600;
+}
+
+/* Estado de sucesso */
+
+.lashbeauty-app .booking-success {
+  display: grid;
+  gap: 0.9rem;
+  justify-items: start;
+  padding: clamp(1.75rem, 5vw, 2.75rem);
+  background: var(--c-paper);
+  border: 1px solid var(--c-line-soft);
+  border-radius: 12px;
+  box-shadow: var(--shadow-2);
+}
+
+.lashbeauty-app .booking-success-ic {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background: var(--c-ink);
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .booking-success h3 {
+  font-size: 1.5rem;
+}
+
+.lashbeauty-app .booking-success p {
+  color: var(--c-ink-soft);
+  font-size: 0.95rem;
+}
+
+.lashbeauty-app .booking-success-actions {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+/* ---------- Contato ---------- */
+
+.lashbeauty-app .contact-page-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.lashbeauty-app .channels {
+  display: grid;
+  gap: 1rem;
+}
+
+.lashbeauty-app .channel-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--c-paper);
+  border: 1px solid var(--c-line-soft);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: transform var(--t-base) var(--ease), box-shadow var(--t-base) var(--ease),
+    border-color var(--t-base) var(--ease);
+}
+
+.lashbeauty-app a.channel-row:hover {
+  transform: translateY(-3px);
+  border-color: var(--c-sand);
+  box-shadow: var(--shadow-2);
+}
+
+.lashbeauty-app .channel-ic {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: var(--c-ink);
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .channel-body {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.lashbeauty-app .channel-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--c-bronze-deep);
+}
+
+.lashbeauty-app .channel-value {
+  font-weight: 500;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.lashbeauty-app .channel-note {
+  font-size: 0.8rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .channel-arrow {
+  color: var(--c-bronze);
+  flex: none;
+}
+
+.lashbeauty-app .map-placeholder {
+  display: grid;
+  gap: 0.6rem;
+  justify-items: center;
+  padding: 2.5rem 1.5rem;
+  border: 1.5px dashed rgba(28, 23, 19, 0.28);
+  border-radius: 12px;
+  background: rgba(253, 249, 242, 0.5);
+  color: var(--c-bronze-deep);
+  text-align: center;
+}
+
+.lashbeauty-app .map-placeholder p {
+  max-width: 26rem;
+  font-size: 0.88rem;
+  color: var(--c-ink-soft);
+}
+
+.lashbeauty-app .map-placeholder strong {
+  color: var(--c-ink);
+}
+
+.lashbeauty-app .contact-page-right {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.lashbeauty-app .hours-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--c-ink);
+  color: var(--c-cream);
+  border-radius: 12px;
+}
+
+.lashbeauty-app .hours-card .eyebrow {
+  color: var(--c-sand);
+}
+
+.lashbeauty-app .hours-list {
+  display: grid;
+}
+
+.lashbeauty-app .hours-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--c-cream-line);
+  font-size: 0.9rem;
+  color: rgba(247, 240, 230, 0.72);
+}
+
+.lashbeauty-app .hours-list li:last-child {
+  border-bottom: 0;
+}
+
+.lashbeauty-app .hours-list strong {
+  font-weight: 500;
+  color: var(--c-cream);
+  font-variant-numeric: tabular-nums;
+}
+
+.lashbeauty-app .hours-list li.is-today {
+  color: var(--c-cream);
+}
+
+.lashbeauty-app .today-badge {
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--c-bronze);
+  color: var(--c-cream);
+  font-style: normal;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lashbeauty-app .hours-card .btn {
+  justify-self: start;
+  margin-top: 0.35rem;
+}
+
+.lashbeauty-app .contact-form-wrap .booking-form {
+  box-shadow: none;
+  border-color: var(--c-line);
+}
+
+/* ============================================================
+   ≥ 480px
+   ============================================================ */
+
+@media (min-width: 480px) {
+  .lashbeauty-app .svc-detail-actions, .lashbeauty-app .booking-success-actions {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+/* ============================================================
+   ≥ 768px — Tablet
+   ============================================================ */
+
+@media (min-width: 768px) {
+  .lashbeauty-app .process-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lashbeauty-app .values-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem 3rem;
+  }
+
+  .lashbeauty-app .care-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 3rem;
+  }
+
+  .lashbeauty-app .booking-form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ============================================================
+   ≥ 1024px — Desktop
+   ============================================================ */
+
+@media (min-width: 1024px) {
+  .lashbeauty-app .sobre-split-grid {
+    grid-template-columns: 5fr 6fr;
+    align-items: center;
+  }
+
+  .lashbeauty-app .process-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .lashbeauty-app .process-item {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'num'
+      'title'
+      'text';
+  }
+
+  .lashbeauty-app .values-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .lashbeauty-app .svc-detail {
+    grid-template-columns: 1fr 1.1fr;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+    align-items: center;
+  }
+
+  .lashbeauty-app .svc-detail--flip .svc-detail-media {
+    order: 2;
+  }
+
+  .lashbeauty-app .svc-detail-media {
+    aspect-ratio: 4 / 4.4;
+  }
+
+  .lashbeauty-app .care-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0 2.5rem;
+  }
+
+  .lashbeauty-app .care-list li {
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--c-line);
+  }
+
+  .lashbeauty-app .booking-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: 3rem;
+  }
+
+  .lashbeauty-app .contact-page-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+  }
+}

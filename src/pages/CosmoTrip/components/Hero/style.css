@@ -1,0 +1,107 @@
+.cosmotrip-app .hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 60px 20px;
+}
+
+.cosmotrip-app .content-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cosmotrip-app .hero .section-indicator {
+  align-self: flex-start;
+}
+
+.cosmotrip-app .section-indicator {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  color: var(--color-pink);
+  border: 1px solid var(--color-d-gray);
+  border-radius: 10px;
+  font-family: var(--font-title);
+  font-weight: bold;
+  font-size: var(--font-body4);
+}
+
+.cosmotrip-app .hero h1 {
+  color: var(--color-white);
+  max-width: 549px;
+  font-size: var(--font-h1);
+  font-family: var(--font-title);
+  text-transform: capitalize;
+  line-height: 1.2;
+}
+
+.cosmotrip-app .hero h1 span {
+  color: var(--color-pink);
+}
+
+.cosmotrip-app .hero p {
+  max-width: 546px;
+}
+
+.cosmotrip-app .container-btn-main {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cosmotrip-app .btn-primary {
+  background-color: var(--color-pink);
+  color: var(--color-white);
+  border-radius: 10px;
+  padding: 14px 24px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: var(--font-body2);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.cosmotrip-app .btn-primary:hover {
+  background-color: #a10073;
+}
+
+.cosmotrip-app .btn-secondary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  color: var(--color-white);
+  border: 1.5px solid var(--color-d-gray);
+  border-radius: 10px;
+  padding: 14px 24px;
+  font-size: var(--font-body3);
+  transition: 0.5s;
+}
+
+.cosmotrip-app .btn-secondary:hover {
+  background-color: var(--color-d-gray);
+}
+
+@media (max-width: 900px) {
+  .cosmotrip-app .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  .cosmotrip-app .hero .section-indicator {
+    align-self: center;
+  }
+  .cosmotrip-app .hero h1, .cosmotrip-app .hero p {
+    max-width: 100%;
+  }
+  .cosmotrip-app .container-btn-main {
+    justify-content: center;
+  }
+  .cosmotrip-app .hero-image img {
+    max-width: 100%;
+    height: auto;
+  }
+}

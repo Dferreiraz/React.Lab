@@ -1,4 +1,4 @@
-.header {
+.home-page .header {
   background: rgba(10, 10, 15, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid #1e293b;
@@ -8,7 +8,7 @@
   z-index: 100;
 }
 
-.header-container {
+.home-page .header-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -17,7 +17,7 @@
   padding: 0 1.5rem;
 }
 
-.logo {
+.home-page .logo {
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -27,13 +27,13 @@
   text-decoration: none;
 }
 
-.nav-menu {
+.home-page .nav-menu {
   display: flex;
   gap: 1.5rem;
   align-items: center;
 }
 
-.nav-link {
+.home-page .nav-link {
   color: #94a3b8;
   text-decoration: none;
   font-size: 0.9rem;
@@ -41,11 +41,11 @@
   transition: color 0.2s ease;
 }
 
-.nav-link:hover {
+.home-page .nav-link:hover {
   color: #f8fafc;
 }
 
-.nav-link.active {
+.home-page .nav-link.active {
   color: #8b5cf6;
   font-weight: 600;
 }

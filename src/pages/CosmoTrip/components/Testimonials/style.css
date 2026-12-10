@@ -1,0 +1,55 @@
+.cosmotrip-app .section-testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 60px;
+}
+
+.cosmotrip-app .container-reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.cosmotrip-app .card-review {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--color-l-black);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.cosmotrip-app .user-review {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.cosmotrip-app .user-review h3 {
+  color: var(--color-white);
+  font-family: var(--font-title);
+  font-size: var(--font-h4);
+}
+
+.cosmotrip-app .card-review p {
+  color: var(--color-grey);
+  font-size: var(--font-body4);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .cosmotrip-app .container-reviews {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cosmotrip-app .container-reviews {
+    grid-template-columns: 1fr;
+  }
+}
