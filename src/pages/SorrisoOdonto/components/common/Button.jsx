@@ -1,5 +1,3 @@
-import React from 'react';
-
 const base = 'inline-flex items-center justify-center font-so-body font-medium rounded-lg transition-all duration-300 gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed';
 
 const sizes = {

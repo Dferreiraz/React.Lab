@@ -8,7 +8,7 @@ function ContactForm() {
     destination: '',
     message: ''
   })
-  const [formStatus, setFormStatus] = useState({
+  const [, setFormStatus] = useState({
     submitted: false,
     error: false
   })

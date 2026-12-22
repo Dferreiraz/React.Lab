@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Smartphone } from 'lucide-react';
+import { X, Smartphone } from 'lucide-react';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);

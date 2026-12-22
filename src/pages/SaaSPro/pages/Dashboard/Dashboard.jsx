@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement } from 'chart.js';
 import { Line } from 'react-chartjs-2';
 import { performanceData, revenueByService } from '../../data/mockData';

@@ -1,4 +1,4 @@
-export default function Modal({ modalId, title, onClose, children }) {
+export default function Modal({ title, onClose, children }) {
   return (
     <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-[1000] animate-sp-fade-in" onClick={onClose}>
       <div className="bg-white rounded-xl w-[90%] max-w-[500px] max-h-[90vh] overflow-y-auto shadow-[0_12px_24px_rgba(0,0,0,0.08)] animate-sp-slide-in" onClick={(e) => e.stopPropagation()}>
