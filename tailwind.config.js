@@ -16,6 +16,11 @@ export default {
         'text-muted': '#64748b',
         'text-light': '#94a3b8',
         border: '#e2e8f0',
+        'ct-pink': '#FF3CAC',
+        'ct-black': '#000000',
+        'ct-l-black': '#0F0F0F',
+        'ct-gray': '#999999',
+        'ct-d-gray': '#4D4D4D',
       },
       fontFamily: {
         heading: ['Sora', 'sans-serif'],
@@ -24,6 +29,8 @@ export default {
         'so-body': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
         'vj-serif': ['Playfair Display', 'Georgia', 'serif'],
         'vj-sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        'ct-title': ['Alexandria', 'sans-serif'],
+        'ct-body': ['Inter', 'sans-serif'],
       },
       boxShadow: {
         'card': '0 2px 12px rgba(26, 60, 143, 0.08)',

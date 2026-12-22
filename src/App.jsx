@@ -8,6 +8,7 @@ import ConsultaCep from './pages/ConsultaCep/ConsultaCep.jsx'
 import SorrisoOdonto from './pages/SorrisoOdonto/SorrisoOdonto.jsx'
 import SaaSPro from './pages/SaaSPro/SaaSPro.jsx' 
 import TechSolutions from './pages/TechSolutions/TechSolutions.jsx'
+import CosmoTrip from './pages/CosmoTrip/CosmoTrip.jsx'
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
       <Route path="/sorriso-odonto" element={<SorrisoOdonto />} />
       <Route path="/saas-pro" element={<SaaSPro />} />
       <Route path="/techsolutions" element={<TechSolutions />} />
+      <Route path="/cosmo-trip" element={<CosmoTrip />} />
     </Routes>
   )
 }

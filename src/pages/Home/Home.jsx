@@ -50,6 +50,12 @@ const projects = [
     description: 'Site institucional moderno e responsivo para serviços de assistência técnica.',
     path: '/techsolutions',
     accentColor: '#10b981'
+  },
+  {
+    title: 'CosmoTrip',
+    description: 'Landing page de uma agência de turismo espacial, com destinos, destaques, depoimentos e FAQ interativo.',
+    path: '/cosmo-trip',
+    accentColor: '#FF3CAC'
   }
 ]
 
