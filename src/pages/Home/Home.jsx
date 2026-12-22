@@ -56,6 +56,12 @@ const projects = [
     description: 'Landing page de uma agência de turismo espacial, com destinos, destaques, depoimentos e FAQ interativo.',
     path: '/cosmo-trip',
     accentColor: '#FF3CAC'
+  },
+  {
+    title: 'LashBeauty',
+    description: 'Estúdio de cílios com agendamento via WhatsApp.',
+    path: '/lash-beauty',
+    accentColor: '#96734b'
   }
 ]
 
