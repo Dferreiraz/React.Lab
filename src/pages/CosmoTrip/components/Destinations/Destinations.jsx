@@ -37,7 +37,7 @@ const Destinations = () => {
         <p className="text-ct-gray text-[18px] max-w-[572px]">Viajar para o espaço nunca foi tão fácil. Descubra nossos destinos mais procurados e escolha a experiência que vai marcar a sua vida.</p>
       </div>
 
-      <div className="flex justify-center gap-5 flex-wrap">
+      <div id="pacotes" className="flex justify-center gap-5 flex-wrap">
         {destinations.map((dest, index) => (
           <div className="group flex flex-col gap-5 w-[364px] bg-ct-l-black rounded-[20px] transition-all duration-300 hover:-translate-y-[10px] hover:shadow-[0_0_6px_0_#FF3CAC] max-[768px]:w-full max-[768px]:max-w-[364px]" key={index}>
             <img src={dest.image} alt={`Ilustração do ${dest.name}`} loading="lazy" className="w-full rounded-t-[20px]" />

@@ -5,6 +5,7 @@ import Destinations from './components/Destinations/Destinations.jsx'
 import Highlights from './components/Highlights/Highlights.jsx'
 import Testimonials from './components/Testimonials/Testimonials.jsx'
 import FAQ from './components/FAQ/FAQ.jsx'
+import Reserve from './components/Reserve/Reserve.jsx'
 import Footer from './components/Footer/Footer.jsx'
 import Author from './components/Author/Author.jsx'
 
@@ -19,6 +20,7 @@ function CosmoTrip() {
         <Highlights />
         <Testimonials />
         <FAQ />
+        <Reserve />
       </main>
       <Footer />
       <Author />
