@@ -11,7 +11,7 @@ import SaaSPro from './pages/SaaSPro/SaaSPro.jsx'
 import TechSolutions from './pages/TechSolutions/TechSolutions.jsx'
 import CosmoTrip from './pages/CosmoTrip/CosmoTrip.jsx'
 
-const LashBeauty = lazy(() => import('../LashBeauty/src/LashBeauty.jsx'))
+const LashBeauty = lazy(() => import('./pages/LashBeauty/LashBeauty.jsx'))
 
 function App() {
   return (

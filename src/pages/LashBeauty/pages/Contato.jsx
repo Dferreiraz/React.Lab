@@ -110,7 +110,7 @@ export default function Contato() {
                     <li key={row.label} className={cx('flex items-center justify-between gap-4 border-b border-lb-cream/15 py-[0.6rem] text-[0.9rem] text-lb-cream/70 last:border-0', isToday && 'text-lb-cream')}>
                       <span>
                         {row.label}
-                        {isToday && <em className="ml-2 rounded-full bg-lb-accent px-2 py-[0.1rem] text-[0.62rem] font-semibold uppercase not-italic tracking-[0.14em] text-lb-ink">hoje</em>}
+                        {isToday && <em className="ml-2 rounded-full bg-lb-accent px-2 py-[0.1rem] text-[0.62rem] font-semibold uppercase not-italic tracking-[0.14em] text-lb-cream">hoje</em>}
                       </span>
                       <strong className="font-medium tabular-nums text-lb-cream">{formatHoursRange(row)}</strong>
                     </li>
