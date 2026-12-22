@@ -13,30 +13,28 @@ export default function Contact() {
           
           <div className="flex flex-col sm:flex-row justify-center gap-5 mb-14">
             <a 
-              href="https://wa.me/11999999999?text=Olá!%20Gostaria%20de%20falar%20com%20um%20técnico."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:contato@techsolutions.com.br"
               className="flex items-center gap-3.5 bg-white/7 border border-white/12 rounded-md px-6 py-4 hover:bg-white/12 transition-colors"
             >
               <div className="w-11 h-11 rounded-full bg-accent flex items-center justify-center flex-shrink-0">
                 <MessageCircle size={22} className="text-white" />
               </div>
               <div className="text-left">
-                <small className="block text-[11px] tracking-[1.1px] uppercase text-white/50 font-semibold mb-0.5">WhatsApp</small>
-                <strong className="block text-lg font-bold font-heading">(11) 99999-9999</strong>
+                <small className="block text-[11px] tracking-[1.1px] uppercase text-white/50 font-semibold mb-0.5">E-mail</small>
+                <strong className="block text-lg font-bold font-heading">contato@techsolutions.com.br</strong>
               </div>
             </a>
 
             <a 
-              href="tel:11999999999"
+              href="#servicos"
               className="flex items-center gap-3.5 bg-white/7 border border-white/12 rounded-md px-6 py-4 hover:bg-white/12 transition-colors"
             >
               <div className="w-11 h-11 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
                 <Phone size={22} className="text-white" />
               </div>
               <div className="text-left">
-                <small className="block text-[11px] tracking-[1.1px] uppercase text-white/50 font-semibold mb-0.5">Telefone</small>
-                <strong className="block text-lg font-bold font-heading">(11) 99999-9999</strong>
+                <small className="block text-[11px] tracking-[1.1px] uppercase text-white/50 font-semibold mb-0.5">Serviços</small>
+                <strong className="block text-lg font-bold font-heading">Veja o que fazemos</strong>
               </div>
             </a>
           </div>
@@ -65,7 +63,7 @@ export default function Contact() {
           </div>
 
           <p className="mt-4 pt-3 border-t border-white/8 text-[12.5px] text-white/40 leading-relaxed">
-            Ajuste seu horário pelo WhatsApp para um atendimento presencial e diagnóstico expresso.
+            Ajuste seu horário pelos canais de contato para um atendimento presencial e diagnóstico expresso.
           </p>
         </div>
 

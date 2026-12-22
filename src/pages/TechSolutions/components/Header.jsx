@@ -56,10 +56,8 @@ export default function Header() {
           ))}
           <li>
             <a 
-              href="https://wa.me/11999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-primary text-white px-5 py-2.5 rounded-md text-[13.5px] font-semibold hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2"
+              href="#contato"
+  className="bg-primary text-white px-5 py-2.5 rounded-md text-[13.5px] font-semibold hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2"
             >
               <Smartphone size={16} />
               SOLICITAR ORÇAMENTO
@@ -101,10 +99,8 @@ export default function Header() {
           ))}
           <li className="mt-4">
             <a 
-              href="https://wa.me/11999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block w-full bg-primary text-white text-center py-3.5 rounded-md text-base font-semibold"
+              href="#contato"
+  className="block w-full bg-primary text-white text-center py-3.5 rounded-md text-base font-semibold"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               SOLICITAR ORÇAMENTO

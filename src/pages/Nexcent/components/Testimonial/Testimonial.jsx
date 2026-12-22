@@ -29,7 +29,7 @@ export const Testimonial = () => {
         </div>
         <div className="flex-1">
           <p className="text-base leading-[1.8] mb-8 text-[#717171]">
-            Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, qui stristique nulla sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.
+            A parceria com a Nexcent transformou a forma como enxergamos nosso produto. O time entendeu o nosso contexto, propôs soluções claras e entregou com consistência. Hoje temos uma base sólida para crescer com tranquilidade.
           </p>
           <div>
             <h4 className="text-xl text-[#4CAF50] mb-1 font-semibold leading-[1.2]">Tim Smith</h4>
@@ -47,7 +47,7 @@ export const Testimonial = () => {
               ))}
             </div>
             <a href="#all-customers" className="text-[#4CAF50] font-semibold text-base flex items-center gap-2 transition-all duration-300 hover:gap-3">
-              Meet all customers <span>→</span>
+              Conheça todos os clientes <span>→</span>
             </a>
           </div>
         </div>

@@ -13,7 +13,7 @@ import pana from './assets/images/pana.svg';
 
 function Nexcent() {
   return (
-    <div className="w-full min-h-screen font-['Inter',sans-serif] text-[#717171] bg-white leading-[1.6]">
+    <div id="top" className="w-full min-h-screen font-['Inter',sans-serif] text-[#717171] bg-white leading-[1.6]">
       <Header />
       <Hero />
       <Clients />
@@ -21,15 +21,15 @@ function Nexcent() {
       <SplitSection
         imageSrc={rafiki}
         imageAlt="Illustration"
-        title="The unseen of spending three years at Pixelgrade"
-        text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta."
+        title="O que existe por trás de três anos de parceria"
+        text="Construímos soluções digitais junto com nossos clientes, entendendo o contexto de cada negócio e evoluindo o produto a cada entrega."
       />
       <Stats />
       <SplitSection
         imageSrc={pana}
         imageAlt="Mobile Illustration"
-        title="How to design your site footer like we did"
-        text="Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt aliquam, lectus lacus consequat erat, nec elementum libero ex at ex. Donec vestibulum pulvinar ex ac cursus."
+        title="Como desenhamos um rodapé que funciona"
+        text="Um bom rodapé organiza a navegação, reforça a marca e dá o próximo passo ao visitante. Veja como estruturamos o nosso."
         reversed={true}
       />
       <Testimonial />

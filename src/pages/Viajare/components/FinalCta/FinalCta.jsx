@@ -1,8 +1,7 @@
 function FinalCta() {
   const handleWhatsAppClick = () => {
-    const WHATSAPP_NUMBER = "5511999999999"
     const message = encodeURIComponent('Olá! Gostaria de saber mais sobre os pacotes de viagem.')
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
+    const url = `https://wa.me/?text=${message}`
     window.open(url, '_blank')
   }
 

@@ -11,25 +11,20 @@ function Footer() {
     }
   }
 
-  const handleWhatsAppClick = () => {
-    const WHATSAPP_NUMBER = "5511999999999"
-    const message = encodeURIComponent('Olá! Gostaria de saber mais sobre os pacotes de viagem.')
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
-    window.open(url, '_blank')
-  }
+  const whatsappUrl = `https://wa.me/?text=${encodeURIComponent('Olá! Gostaria de saber mais sobre os pacotes de viagem.')}`
 
   return (
     <footer className="bg-[#1a1a1a] text-white pt-20 px-8 pb-8">
       <div className="max-w-[1280px] mx-auto grid grid-cols-[2fr_1fr_1fr_1.5fr] gap-16 mb-16 max-[1024px]:grid-cols-2 max-[768px]:grid-cols-1 max-[768px]:gap-8">
         <div>
-          <a href="#" className="mb-4 inline-block font-vj-serif text-[1.75rem] font-bold text-white">Viajare</a>
+          <a href="#inicio" className="mb-4 inline-block font-vj-serif text-[1.75rem] font-bold text-white">Viajare</a>
           <p className="text-white/70 leading-[1.8] mb-6">
             Curadoria de experiências premium para viajantes exigentes. Transformamos sonhos em viagens inesquecíveis desde 2014.
           </p>
           <div className="flex gap-4">
-            <a href="#" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Instagram">📷</a>
-            <a href="#" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Facebook">📘</a>
-            <a href="#" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="YouTube">🎬</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Instagram">📷</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Facebook">📘</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="YouTube">🎬</a>
           </div>
         </div>
 
@@ -46,10 +41,8 @@ function Footer() {
         <div>
           <h4 className="font-vj-serif text-xl mb-6 font-bold">Sobre</h4>
           <ul className="list-none flex flex-col gap-3">
-            <li><a href="#" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Sobre nós</a></li>
-            <li><a href="#" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Contato</a></li>
-            <li><a href="#" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Privacidade</a></li>
-            <li><a href="#" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Termos de uso</a></li>
+            <li><a href="#sobre" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Sobre nós</a></li>
+            <li><a href="#contato" className="text-white/70 transition-all duration-300 hover:text-white hover:pl-[5px]">Contato</a></li>
           </ul>
         </div>
 
@@ -72,13 +65,9 @@ function Footer() {
 
       <div className="max-w-[1280px] mx-auto border-t border-white/10 pt-8 flex justify-between items-center flex-wrap gap-4 text-white/60 text-[0.9rem] max-[768px]:flex-col max-[768px]:text-center">
         <p>© 2024 Viajare. Todos os direitos reservados.</p>
-        <div className="flex gap-8">
-          <a href="#" className="text-white/60 transition-all duration-300 hover:text-white">Política de privacidade</a>
-          <a href="#" className="text-white/60 transition-all duration-300 hover:text-white">Termos de uso</a>
-        </div>
       </div>
 
-      <a href="#" className="fixed bottom-8 right-8 w-[60px] h-[60px] bg-[#25d366] rounded-full flex items-center justify-center text-white text-2xl shadow-[0_8px_30px_rgba(0,0,0,0.12)] z-[999] transition-all duration-300 hover:scale-110 hover:shadow-[0_8px_30px_rgba(37,211,102,0.4)]" onClick={handleWhatsAppClick} aria-label="Falar no WhatsApp">
+      <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="fixed bottom-8 right-8 w-[60px] h-[60px] bg-[#25d366] rounded-full flex items-center justify-center text-white text-2xl shadow-[0_8px_30px_rgba(0,0,0,0.12)] z-[999] transition-all duration-300 hover:scale-110 hover:shadow-[0_8px_30px_rgba(37,211,102,0.4)]" aria-label="Falar no WhatsApp">
         💬
       </a>
     </footer>

@@ -10,10 +10,6 @@ function DestinationGrid() {
                         <p className="section-label">Seleção Editorial</p>
                         <h2 className="section-title text-[1.5em] font-bold">Destinos em Destaque</h2>
                     </div>
-                    <a href="#" className="text-[#1a5f57] font-semibold flex items-center gap-2 transition-all duration-300 hover:gap-3">
-                        Ver todos os destinos
-                        <span>→</span>
-                    </a>
                 </div>
                 <div className="grid grid-cols-2 gap-8 max-[768px]:grid-cols-1">
                     {destinations.map((destination) => (

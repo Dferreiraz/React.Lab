@@ -50,13 +50,13 @@ export default function Footer() {
             <h5 className="text-white text-[12.8px] font-bold tracking-[1.28px] uppercase mb-3.5">Contato</h5>
             <ul className="flex flex-col gap-2">
               <li>
-                <a href="https://wa.me/11999999999" target="_blank" rel="noopener noreferrer" className="text-[13.4px] text-white/50 hover:text-white/85 transition-colors">
-                  (11) 99999-9999
+                <a href="mailto:contato@techsolutions.com.br" className="text-[13.4px] text-white/50 hover:text-white/85 transition-colors">
+                  contato@techsolutions.com.br
                 </a>
               </li>
               <li>
-                <a href="tel:11999999999" className="text-[13.4px] text-white/50 hover:text-white/85 transition-colors">
-                  (11) 99999-9999
+                <a href="#contato" className="text-[13.4px] text-white/50 hover:text-white/85 transition-colors">
+                  Fale conosco
                 </a>
               </li>
             </ul>

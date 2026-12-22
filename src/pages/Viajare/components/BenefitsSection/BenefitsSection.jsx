@@ -23,7 +23,7 @@ function BenefitsSection() {
   ]
 
   return (
-    <section className="py-24 px-8 bg-[#1a5f57] text-white">
+    <section id="sobre" className="py-24 px-8 bg-[#1a5f57] text-white">
       <div className="max-w-[1280px] mx-auto">
         <div className="text-center mb-16">
           <p className="section-label text-white/80">Por que nos escolher</p>

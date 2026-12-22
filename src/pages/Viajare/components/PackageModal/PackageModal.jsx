@@ -22,9 +22,8 @@ function PackageModal({ package: pkg, onClose }) {
   }
 
   const handleWhatsAppClick = () => {
-    const WHATSAPP_NUMBER = "5511999999999"
     const message = encodeURIComponent(`Olá! Gostaria de saber mais sobre o pacote ${pkg.title}`)
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
+    const url = `https://wa.me/?text=${message}`
     window.open(url, '_blank')
     onClose()
   }

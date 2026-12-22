@@ -10,28 +10,28 @@ export function Services() {
         <img src={service1} alt="Imagem sobre página" />
         <div>
           <h2 className="font-['Poppins',sans-serif] font-medium text-[18px]">Web Application</h2>
-          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Lorem Ipsum is simply</p>
+          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Soluções sob medida</p>
         </div>
       </div>
       <div className="flex items-center gap-[15px] max-[480px]:justify-center">
         <img src={service2} alt="Imagem sobre tag de SEO" />
         <div>
           <h2 className="font-['Poppins',sans-serif] font-medium text-[18px]">SEO</h2>
-          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Lorem Ipsum is simply</p>
+          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Soluções sob medida</p>
         </div>
       </div>
       <div className="flex items-center gap-[15px] max-[480px]:justify-center">
         <img src={service3} alt="Imagem sobre Soluções AR/VR" />
         <div>
           <h2 className="font-['Poppins',sans-serif] font-medium text-[18px]">AR/VR Solutions</h2>
-          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Lorem Ipsum is simply</p>
+          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Soluções sob medida</p>
         </div>
       </div>
       <div className="flex items-center gap-[15px] max-[480px]:justify-center">
         <img src={service4} alt="Imagem sobre Aplicações Mobile" />
         <div>
           <h2 className="font-['Poppins',sans-serif] font-medium text-[18px]">Mobile Applications</h2>
-          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Lorem Ipsum is simply</p>
+          <p className="font-['Poppins',sans-serif] text-[#969696] text-sm">Soluções sob medida</p>
         </div>
       </div>
     </section>

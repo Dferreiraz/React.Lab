@@ -1,5 +1,5 @@
 import { CheckCircle2, ArrowRight } from 'lucide-react';
-import rectangleImg from '../assets/Rectangle.svg';
+import rectangleImg from '../assets/Rectangle.webp';
 
 export default function Hero() {
   return (
@@ -34,19 +34,15 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
             <a 
-              href="https://wa.me/11999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-primary text-white rounded-md text-[14.5px] font-semibold shadow-[0_4px_14px_rgba(26,60,143,0.3)] hover:bg-primary-dark hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(26,60,143,0.38)] transition-all duration-200"
+              href="#contato"
+  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-primary text-white rounded-md text-[14.5px] font-semibold shadow-[0_4px_14px_rgba(26,60,143,0.3)] hover:bg-primary-dark hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(26,60,143,0.38)] transition-all duration-200"
             >
               Solicitar orçamento
               <ArrowRight size={18} />
             </a>
             <a 
-              href="https://wa.me/11999999999"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white rounded-md text-[14.5px] font-semibold shadow-[0_4px_14px_rgba(16,185,129,0.3)] hover:bg-accent-dark hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(16,185,129,0.4)] transition-all duration-200"
+              href="#contato"
+  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white rounded-md text-[14.5px] font-semibold shadow-[0_4px_14px_rgba(16,185,129,0.3)] hover:bg-accent-dark hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(16,185,129,0.4)] transition-all duration-200"
             >
               Falar no WhatsApp
             </a>

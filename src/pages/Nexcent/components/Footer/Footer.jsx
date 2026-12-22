@@ -6,11 +6,11 @@ export const Footer = () => {
       <div className="max-w-[1200px] mx-auto px-5">
         <div className="flex justify-between gap-[60px] mb-[60px] max-[968px]:flex-col max-[968px]:gap-10">
           <div className="max-w-[300px]">
-            <a href="#" className="mb-5 inline-block">
+            <a href="#top" className="mb-5 inline-block">
               <img src={logo} alt="Nexcent Logo" className="max-w-[150px] h-auto" />
             </a>
             <p className="text-[#89939E] leading-[1.6] mb-6">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              A Nexcent conecta pessoas e comunidades por meio de experiências digitais significativas, com soluções pensadas para crescer junto com o seu negócio.
             </p>
             <div className="flex gap-4">
               <a href="#facebook" className="w-9 h-9 bg-white/10 rounded-full flex items-center justify-center text-white transition-[background] duration-300 hover:bg-[#4CAF50]" aria-label="Facebook">

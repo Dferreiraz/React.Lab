@@ -12,7 +12,7 @@ import Footer from './components/Footer/Footer.jsx'
 
 function Viajare() {
     return (
-        <div className="viajare-app font-vj-sans">
+        <div id="inicio" className="viajare-app font-vj-sans">
             <Header />
             <main>
                 <Hero />
