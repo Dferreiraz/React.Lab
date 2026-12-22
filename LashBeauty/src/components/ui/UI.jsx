@@ -138,7 +138,7 @@ export function BookingCTA({
             <Button href={waLink()} variant="light">
               <IconWa /> Agendar pelo WhatsApp
             </Button>
-            <Button to="/agendamento" variant="light-ghost">
+            <Button to="/lash-beauty/agendamento" variant="light-ghost">
               Preencher agendamento <IconArrow />
             </Button>
           </div>

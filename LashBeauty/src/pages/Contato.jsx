@@ -117,7 +117,7 @@ export default function Contato() {
                   )
                 })}
               </ul>
-              <Link className="mt-1 inline-flex min-h-[2.625rem] w-fit items-center justify-center gap-[0.6rem] rounded-full border border-lb-cream bg-lb-cream px-[1.15rem] py-2 text-[0.82rem] font-medium text-lb-ink no-underline transition-all hover:-translate-y-0.5 hover:bg-lb-nude" to="/agendamento">
+              <Link className="mt-1 inline-flex min-h-[2.625rem] w-fit items-center justify-center gap-[0.6rem] rounded-full border border-lb-cream bg-lb-cream px-[1.15rem] py-2 text-[0.82rem] font-medium text-lb-ink no-underline transition-all hover:-translate-y-0.5 hover:bg-lb-nude" to="/lash-beauty/agendamento">
                 Agendar horário <IconArrow width={16} height={16} />
               </Link>
             </Reveal>

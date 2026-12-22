@@ -39,7 +39,7 @@ export default function Header() {
     >
       <div className={cx(container, 'flex h-[4.5rem] items-center justify-between gap-4')}>
         <Link
-          to="/"
+          to="/lash-beauty"
           className="grid gap-[0.05rem] leading-none no-underline transition-colors"
           aria-label="Niic.Beauty — página inicial"
         >
@@ -67,14 +67,14 @@ export default function Header() {
               {link.label}
             </NavLink>
           ))}
-          <Link to="/" state={{ scrollTo: 'portfolio' }} className="relative px-[0.1rem] py-[0.4rem] text-[0.86rem] font-medium text-lb-ink no-underline after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-lb-bronze-deep after:transition-transform after:duration-[320ms] hover:after:scale-x-100">
+          <Link to="/lash-beauty" state={{ scrollTo: 'portfolio' }} className="relative px-[0.1rem] py-[0.4rem] text-[0.86rem] font-medium text-lb-ink no-underline after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-lb-bronze-deep after:transition-transform after:duration-[320ms] hover:after:scale-x-100">
             Portfólio
           </Link>
         </nav>
 
         <div className="flex items-center gap-3">
           <Link
-            to="/agendamento"
+            to="/lash-beauty/agendamento"
             className="hidden min-h-[2.625rem] items-center justify-center rounded-full border border-lb-ink bg-lb-ink px-[1.15rem] py-2 text-[0.82rem] font-medium text-lb-cream no-underline transition-all hover:border-lb-bronze-deep hover:bg-lb-bronze-deep lg:inline-flex"
           >
             Agendar horário
@@ -114,22 +114,22 @@ export default function Header() {
         aria-hidden={!menuOpen}
       >
         <nav className="grid" aria-label="Menu" onClick={(e) => { if (e.target.closest('a')) setMenuOpen(false) }}>
-          <Link to="/" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '90ms' : '0ms' }}>
+          <Link to="/lash-beauty" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '90ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">01</span> Início
           </Link>
-          <Link to="/sobre" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '150ms' : '0ms' }}>
+          <Link to="/lash-beauty/sobre" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '150ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">02</span> Sobre
           </Link>
-          <Link to="/servicos" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '210ms' : '0ms' }}>
+          <Link to="/lash-beauty/servicos" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '210ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">03</span> Serviços
           </Link>
-          <Link to="/" state={{ scrollTo: 'portfolio' }} className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '270ms' : '0ms' }}>
+          <Link to="/lash-beauty" state={{ scrollTo: 'portfolio' }} className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '270ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">04</span> Portfólio
           </Link>
-          <Link to="/agendamento" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '330ms' : '0ms' }}>
+          <Link to="/lash-beauty/agendamento" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '330ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">05</span> Agendamento
           </Link>
-          <Link to="/contato" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '390ms' : '0ms' }}>
+          <Link to="/lash-beauty/contato" className={cx('flex items-baseline gap-4 border-b border-lb-cream/15 py-[0.85rem] font-lb-display text-[clamp(1.65rem,7vw,2.1rem)] text-lb-cream no-underline transition-all duration-[400ms] md:text-[2.3rem]', menuOpen ? 'translate-y-0 opacity-100' : 'translate-y-[14px] opacity-0')} style={{ transitionDelay: menuOpen ? '390ms' : '0ms' }}>
             <span className="font-lb-body text-[0.7rem] font-semibold tracking-[0.2em] text-lb-bronze">06</span> Contato
           </Link>
         </nav>

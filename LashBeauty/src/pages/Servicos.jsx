@@ -96,7 +96,7 @@ export default function Servicos() {
                   </a>
                   <Link
                     className="inline-flex min-h-[3.125rem] items-center justify-center gap-[0.6rem] rounded-full border border-lb-ink bg-transparent px-[1.6rem] py-[0.8rem] text-[0.92rem] font-medium tracking-[0.02em] text-lb-ink no-underline transition-all hover:-translate-y-0.5 hover:bg-lb-ink hover:text-lb-cream"
-                    to={`/agendamento?servico=${s.slug}`}
+                    to={`/lash-beauty/agendamento?servico=${s.slug}`}
                   >
                     Agendar este serviço <IconArrow />
                   </Link>

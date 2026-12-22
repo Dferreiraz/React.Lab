@@ -27,7 +27,7 @@ function App() {
       <Route path="/techsolutions" element={<TechSolutions />} />
       <Route path="/cosmo-trip" element={<CosmoTrip />} />
       <Route
-        path="/lash-beauty"
+        path="/lash-beauty/*"
         element={
           <Suspense fallback={<p className="p-10 text-center text-[#94a3b8]">Carregando LashBeauty…</p>}>
             <LashBeauty />

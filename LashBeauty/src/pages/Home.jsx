@@ -160,7 +160,7 @@ function ServicesPreview() {
           lead="Do natural ao glam: quatro caminhos para chegar ao cílios que combinam com você. Valores sob consulta — cada projeto é único."
         />
         <Reveal delay={120} className="mb-[clamp(2.25rem,5vw,3.5rem)]">
-          <Link to="/servicos" className="inline-flex items-center gap-[0.55rem] text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-lb-bronze-deep transition-all hover:gap-[0.85rem]">
+          <Link to="/lash-beauty/servicos" className="inline-flex items-center gap-[0.55rem] text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-lb-bronze-deep transition-all hover:gap-[0.85rem]">
             Conhecer os serviços <IconArrow width={16} height={16} />
           </Link>
         </Reveal>
@@ -198,7 +198,7 @@ function AboutPreview() {
             ela — e só para ela. É esse cuidado, do mapeamento dos fios à finalização, que define o
             trabalho da Nicolly em Franco da Rocha.
           </p>
-          <Button to="/sobre" variant="ghost" className="mt-3 justify-self-start">
+          <Button to="/lash-beauty/sobre" variant="ghost" className="mt-3 justify-self-start">
             Conhecer a história <IconArrow />
           </Button>
         </Reveal>
@@ -249,7 +249,7 @@ function ContactPreview() {
             <Button href={waLink()}>
               <IconWa /> Falar no WhatsApp
             </Button>
-            <Button to="/contato" variant="ghost">
+            <Button to="/lash-beauty/contato" variant="ghost">
               Ver contato <IconArrow />
             </Button>
           </div>

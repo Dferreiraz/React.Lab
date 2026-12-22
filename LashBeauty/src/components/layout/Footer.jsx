@@ -31,11 +31,11 @@ export default function Footer() {
         <nav aria-label="Links do rodapé">
           <p className="mb-4 text-[0.72rem] font-semibold uppercase tracking-[0.28em] text-lb-sand">Navegação</p>
           <ul className="grid gap-[0.55rem]">
-            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/">Início</Link></li>
-            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/sobre">Sobre</Link></li>
-            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/servicos">Serviços</Link></li>
-            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/agendamento">Agendamento</Link></li>
-            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/contato">Contato</Link></li>
+            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/lash-beauty">Início</Link></li>
+            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/lash-beauty/sobre">Sobre</Link></li>
+            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/lash-beauty/servicos">Serviços</Link></li>
+            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/lash-beauty/agendamento">Agendamento</Link></li>
+            <li><Link className="inline-flex min-h-[32px] items-center text-[0.95rem] text-lb-cream/80 no-underline transition-colors hover:text-lb-nude" to="/lash-beauty/contato">Contato</Link></li>
           </ul>
         </nav>
 

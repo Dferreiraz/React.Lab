@@ -81,8 +81,8 @@ export function formatDateBR(iso) {
 }
 
 export const navLinks = [
-  { to: '/', label: 'Início', end: true },
-  { to: '/sobre', label: 'Sobre' },
-  { to: '/servicos', label: 'Serviços' },
-  { to: '/contato', label: 'Contato' },
+  { to: '/lash-beauty', label: 'Início', end: true },
+  { to: '/lash-beauty/sobre', label: 'Sobre' },
+  { to: '/lash-beauty/servicos', label: 'Serviços' },
+  { to: '/lash-beauty/contato', label: 'Contato' },
 ]

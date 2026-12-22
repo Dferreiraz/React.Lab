@@ -15,7 +15,7 @@ export default function ServiceCard({ service, index = 0 }) {
   return (
     <article className="flex h-full flex-col">
       <Link
-        to="/servicos"
+        to="/lash-beauty/servicos"
         className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-lb-beige lg:aspect-[16/10]"
         aria-hidden="true"
         tabIndex={-1}
@@ -32,7 +32,7 @@ export default function ServiceCard({ service, index = 0 }) {
       <div className="flex flex-1 flex-col pt-[1.1rem]">
         <h3 className="font-lb-display text-[1.45rem] font-medium leading-tight">
           <Link
-            to="/servicos"
+            to="/lash-beauty/servicos"
             className="bg-[linear-gradient(#96734b,#96734b)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat text-inherit no-underline transition-[background-size] hover:bg-[length:100%_1px]"
           >
             {service.name}
