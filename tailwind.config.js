@@ -54,6 +54,18 @@ export default {
           from: { transform: 'scale(0.9)' },
           to: { transform: 'scale(1)' },
         },
+        'sp-fade-in': {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+        'sp-slide-in': {
+          from: { transform: 'translateY(-20px)', opacity: '0' },
+          to: { transform: 'translateY(0)', opacity: '1' },
+        },
+        'sp-slide-in-right': {
+          from: { transform: 'translateX(100%)', opacity: '0' },
+          to: { transform: 'translateX(0)', opacity: '1' },
+        },
       },
       animation: {
         fadeup: 'fadeup 0.6s ease both',
@@ -62,6 +74,9 @@ export default {
         'vj-fade-up': 'vj-fade-up 1s ease forwards',
         'vj-fade-in': 'vj-fade-in 0.3s ease forwards',
         'vj-scale-in': 'vj-scale-in 0.3s ease forwards',
+        'sp-fade-in': 'sp-fade-in 0.2s ease',
+        'sp-slide-in': 'sp-slide-in 0.3s ease',
+        'sp-slide-in-right': 'sp-slide-in-right 0.3s ease',
       }
     },
   },

@@ -8,7 +8,6 @@ import Reports from './pages/Reports/Reports.jsx'
 import Settings from './pages/Settings/Settings.jsx'
 import Modal from './components/UI/Modal/Modal.jsx'
 import ToastContainer from './components/UI/Toast/ToastContainer.jsx'
-import './saaspro-global.css'
 
 function AppContent() {
   const { currentPage, isModalOpen, closeModal, toasts } = useApp()
@@ -27,11 +26,11 @@ function AppContent() {
 
   return (
     // O WRAPPER MÁGICO QUE ISOLA TUDO
-    <div className="saaspro-app">
+    <div className="saaspro-app w-full min-h-screen font-['Inter',sans-serif] bg-[#F9FAFB] text-[#263238] leading-[1.6]">
       <Layout>
         {renderPage()}
       </Layout>
-      
+
       {isModalOpen('appt') && (
         <Modal modalId="appt" title="Novo Agendamento" onClose={() => closeModal('appt')}>
           <div className="modal-appt-content">
@@ -39,7 +38,7 @@ function AppContent() {
           </div>
         </Modal>
       )}
-      
+
       {isModalOpen('service') && (
         <Modal modalId="service" title="Adicionar Serviço" onClose={() => closeModal('service')}>
           <div className="modal-service-content">
@@ -47,7 +46,7 @@ function AppContent() {
           </div>
         </Modal>
       )}
-      
+
       {isModalOpen('transacao') && (
         <Modal modalId="transacao" title="Nova Transação" onClose={() => closeModal('transacao')}>
           <div className="modal-transacao-content">
@@ -55,7 +54,7 @@ function AppContent() {
           </div>
         </Modal>
       )}
-      
+
       <ToastContainer toasts={toasts} />
     </div>
   )

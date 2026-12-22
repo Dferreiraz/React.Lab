@@ -1,5 +1,3 @@
-import '../pages.css'
-
 export default function Gains() {
   return (
     <div className="gains-page">

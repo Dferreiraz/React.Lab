@@ -1,5 +1,3 @@
-import '../pages.css'
-
 export default function Settings() {
   return (
     <div className="settings-page">
