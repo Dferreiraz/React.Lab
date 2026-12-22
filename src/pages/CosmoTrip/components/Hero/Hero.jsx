@@ -9,7 +9,7 @@ const Hero = () => {
         <h1 className="text-white max-w-[549px] text-[50px] font-ct-title capitalize leading-[1.2] max-[900px]:max-w-full">Sua próxima viagem pode ser para fora <span className="text-ct-pink">deste mundo!</span></h1>
         <p className="text-ct-gray text-[18px] max-w-[546px] max-[900px]:max-w-full">Explore Marte, Saturno, Júpiter e além com conforto e segurança.</p>
         <nav className="flex gap-5 flex-wrap max-[900px]:justify-center">
-          <a href="#destinos" className="bg-ct-pink text-white rounded-[10px] px-6 py-3.5 no-underline font-ct-body text-[18px] transition-all duration-300 text-center hover:bg-[#a10073]">Explorar destinos</a>
+          <a href="#destinos" className="bg-ct-pink text-ct-black rounded-[10px] px-6 py-3.5 no-underline font-ct-body text-[18px] transition-all duration-300 text-center hover:bg-[#a10073] hover:text-white">Explorar destinos</a>
           <a href="#pacotes" className="flex items-center gap-1.5 no-underline font-ct-body text-white border-[1.5px] border-ct-d-gray rounded-[10px] px-6 py-3.5 text-base transition-all duration-500 hover:bg-ct-d-gray">
             <img src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-rocket.svg" alt="" />
             Ver pacotes

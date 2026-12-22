@@ -59,7 +59,7 @@ const Destinations = () => {
                 </div>
                 <p className="font-ct-title text-white font-bold text-[21px]">{dest.price}</p>
               </div>
-              <a href="#reserva" className="bg-ct-pink py-2.5 text-center text-white no-underline rounded-[10px] font-ct-title font-bold text-base transition-all duration-300 hover:bg-[#a10073]">Reserve Agora</a>
+              <a href="#reserva" className="bg-ct-pink py-2.5 text-center text-ct-black no-underline rounded-[10px] font-ct-title font-bold text-base transition-all duration-300 hover:bg-[#a10073] hover:text-white">Reserve Agora</a>
             </div>
           </div>
         ))}

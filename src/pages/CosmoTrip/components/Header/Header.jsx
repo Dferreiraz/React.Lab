@@ -11,7 +11,7 @@ const Header = () => {
         </ul>
       </nav>
       <nav>
-        <a href="#reserva" className="bg-ct-pink px-6 py-2 rounded-[10px] text-white no-underline font-bold font-ct-title transition-all duration-300 hover:bg-[#a10073]">Reserve sua viagem</a>
+        <a href="#reserva" className="bg-ct-pink px-6 py-2 rounded-[10px] text-ct-black no-underline font-bold font-ct-title transition-all duration-300 hover:bg-[#a10073] hover:text-white">Reserve sua viagem</a>
       </nav>
     </header>
   )
