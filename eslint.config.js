@@ -7,9 +7,6 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 export default defineConfig([
   globalIgnores(['dist']),
   {
-    // Apenas JS/JSX por enquanto. Quando o primeiro .ts/.tsx entrar em src/,
-    // adicione um bloco próprio com typescript-eslint para não vazar regras
-    // de TypeScript nos arquivos JavaScript legados.
     files: ['**/*.{js,jsx}'],
     extends: [
       js.configs.recommended,
@@ -19,14 +16,6 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
-    },
-  },
-  {
-    // Módulos de contexto exportam o provider e o hook no mesmo arquivo por
-    // design; a regra de fast refresh não se aplica a esse padrão.
-    files: ['**/context/**/*.{js,jsx}'],
-    rules: {
-      'react-refresh/only-export-components': 'off',
     },
   },
 ])
