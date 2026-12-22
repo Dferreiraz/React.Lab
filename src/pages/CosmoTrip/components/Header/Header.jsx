@@ -1,7 +1,9 @@
+import logo from '../../assets/Logo.svg'
+
 const Header = () => {
   return (
     <header className="flex justify-evenly items-center py-5 max-[768px]:flex-col max-[768px]:gap-5 max-[768px]:p-5">
-      <img src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/Logo.svg" alt="Logo CosmoTrip" />
+      <img src={logo} alt="Logo CosmoTrip" />
       <nav>
         <ul className="flex list-none gap-10 max-[768px]:gap-5 max-[768px]:flex-wrap max-[768px]:justify-center">
           <li><a href="#inicio" className="text-ct-pink font-bold no-underline font-ct-title transition-all duration-300 hover:text-[#454545]">Início</a></li>

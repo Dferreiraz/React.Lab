@@ -1,10 +1,18 @@
+import starIcon from '../../assets/star.svg'
+import user1 from '../../assets/user1.svg'
+import user2 from '../../assets/user2.svg'
+import user3 from '../../assets/user3.svg'
+import user4 from '../../assets/user4.svg'
+import user5 from '../../assets/user5.svg'
+import user6 from '../../assets/user6.svg'
+
 const testimonials = [
-  { name: 'Matheus Alvarez', text: 'O momento em que vi o planeta azul pela janela foi profundamente emocionante. Lá em cima, tudo parece silencioso e imenso. A sensação de estar flutuando, livre da gravidade, foi libertadora.', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user1.svg' },
-  { name: 'Vinicius Henrique', text: 'A viagem começou com um treinamento super bem planejado, que me deixou tranquila quanto aos procedimentos e à segurança. Quando finalmente decolamos, senti uma mistura de euforia e paz.', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user2.svg' },
-  { name: 'Leonardo Costa', text: 'Estar no espaço parecia ficção científica, mas ali estava eu, orbitando a Terra. O treinamento pré-lançamento foi intenso, mas essencial para entender cada etapa. A bordo, me impressionei com o conforto!', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user3.svg' },
-  { name: 'Nicolly Viana', text: 'Desde pequena sou fascinada pelo universo, e essa viagem foi a realização de um sonho antigo. Durante a órbita, pude observar as luzes das cidades, a curvatura do planeta e até a aurora boreal lá de cima.', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user4.svg' },
-  { name: 'Kauã Rodrigues', text: 'Como profissional da saúde, minha principal preocupação era a segurança. Fiquei impressionado com o nível de preparo da equipe e os protocolos seguidos em cada fase da missão.', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user5.svg' },
-  { name: 'Emanuelly Eva', text: 'Sempre fui apaixonada por astronomia, mas nada me preparou para o que senti ao olhar pela escotilha. A Terra é tão frágil e bela vista de cima. Me vi refletindo sobre nossa existência.', img: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/user6.svg' }
+  { name: 'Matheus Alvarez', text: 'O momento em que vi o planeta azul pela janela foi profundamente emocionante. Lá em cima, tudo parece silencioso e imenso. A sensação de estar flutuando, livre da gravidade, foi libertadora.', img: user1 },
+  { name: 'Vinicius Henrique', text: 'A viagem começou com um treinamento super bem planejado, que me deixou tranquila quanto aos procedimentos e à segurança. Quando finalmente decolamos, senti uma mistura de euforia e paz.', img: user2 },
+  { name: 'Leonardo Costa', text: 'Estar no espaço parecia ficção científica, mas ali estava eu, orbitando a Terra. O treinamento pré-lançamento foi intenso, mas essencial para entender cada etapa. A bordo, me impressionei com o conforto!', img: user3 },
+  { name: 'Nicolly Viana', text: 'Desde pequena sou fascinada pelo universo, e essa viagem foi a realização de um sonho antigo. Durante a órbita, pude observar as luzes das cidades, a curvatura do planeta e até a aurora boreal lá de cima.', img: user4 },
+  { name: 'Kauã Rodrigues', text: 'Como profissional da saúde, minha principal preocupação era a segurança. Fiquei impressionado com o nível de preparo da equipe e os protocolos seguidos em cada fase da missão.', img: user5 },
+  { name: 'Emanuelly Eva', text: 'Sempre fui apaixonada por astronomia, mas nada me preparou para o que senti ao olhar pela escotilha. A Terra é tão frágil e bela vista de cima. Me vi refletindo sobre nossa existência.', img: user6 }
 ]
 
 const Testimonials = () => {
@@ -24,7 +32,7 @@ const Testimonials = () => {
                 <h3 className="text-white font-ct-title text-[21px]">{item.name}</h3>
                 <div className="flex gap-[5px]">
                   {[...Array(5)].map((_, i) => (
-                    <img key={i} src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/star.svg" alt="Estrela" loading="lazy" />
+                    <img key={i} src={starIcon} alt="Estrela" loading="lazy" />
                   ))}
                 </div>
               </div>

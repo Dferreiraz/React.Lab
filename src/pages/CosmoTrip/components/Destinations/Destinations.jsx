@@ -1,3 +1,9 @@
+import marte from '../../assets/marte.svg'
+import lua from '../../assets/lua.svg'
+import saturno from '../../assets/saturno.svg'
+import starIcon from '../../assets/star.svg'
+import calendarIcon from '../../assets/icon-calender.svg'
+
 const destinations = [
   {
     name: 'Marte',
@@ -6,7 +12,7 @@ const destinations = [
     reviews: '320 avaliações',
     duration: '10 dias',
     price: 'R$85.000,00',
-    image: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/marte.svg'
+    image: marte
   },
   {
     name: 'Lua',
@@ -15,7 +21,7 @@ const destinations = [
     reviews: '3135 avaliações',
     duration: '3 dias',
     price: 'R$45.000,00',
-    image: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/lua.svg'
+    image: lua
   },
   {
     name: 'Saturno',
@@ -24,7 +30,7 @@ const destinations = [
     reviews: '120 avaliações',
     duration: '10 dias',
     price: 'R$75.000,00',
-    image: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/saturno.svg'
+    image: saturno
   }
 ]
 
@@ -47,14 +53,14 @@ const Destinations = () => {
               <div className="flex items-center gap-2.5 justify-center">
                 <div className="flex gap-[5px] hover:scale-110">
                   {[...Array(5)].map((_, i) => (
-                    <img key={i} src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/star.svg" alt="Estrela de avaliação" loading="lazy" />
+                    <img key={i} src={starIcon} alt="Estrela de avaliação" loading="lazy" />
                   ))}
                 </div>
                 <p className="text-ct-gray text-sm">({dest.rating} – {dest.reviews})</p>
               </div>
               <div className="flex justify-between items-center">
                 <div className="flex items-center gap-2.5">
-                  <img src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-calender.svg" alt="Ícone de um calendário" />
+                  <img src={calendarIcon} alt="Ícone de um calendário" />
                   <p className="text-ct-gray text-sm">{dest.duration}</p>
                 </div>
                 <p className="font-ct-title text-white font-bold text-[21px]">{dest.price}</p>

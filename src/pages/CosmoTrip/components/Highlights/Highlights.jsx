@@ -1,16 +1,20 @@
+import rocketPink from '../../assets/icon-rocket-pink.svg'
+import planetPink from '../../assets/icon-planet-pink.svg'
+import astronautPink from '../../assets/icon-astronaut-pink.svg'
+
 const highlights = [
   {
-    icon: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-rocket-pink.svg',
+    icon: rocketPink,
     title: 'Partidas Semanais',
     description: 'Embarque em nossas naves modernas com saídas regulares, garantindo flexibilidade e rapidez para iniciar sua aventura.'
   },
   {
-    icon: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-planet-pink.svg',
+    icon: planetPink,
     title: 'Destinos Incríveis',
     description: 'Conheça planetas, luas e estações espaciais, cada um com paisagens únicas e experiências marcantes.'
   },
   {
-    icon: 'https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-astronaut-pink.svg',
+    icon: astronautPink,
     title: 'Experiência Única',
     description: 'Sinta-se como um verdadeiro astronauta com atividades e treinamentos imersivos durante a viagem.'
   }

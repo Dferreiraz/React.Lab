@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import plusIcon from '../../assets/icon-plus.svg'
 
 const faqs = [
   {
@@ -62,7 +63,7 @@ const FAQ = () => {
                 >
                   <span>{item.question}</span>
                   <img
-                    src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/icon-plus.svg"
+                    src={plusIcon}
                     alt=""
                     aria-hidden="true"
                     loading="lazy"

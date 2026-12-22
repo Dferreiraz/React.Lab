@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import logo from '../../assets/Logo.svg'
+import arrowRight from '../../assets/arrow-narrow-right.svg'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
@@ -19,7 +21,7 @@ const Footer = () => {
   return (
     <footer id="contato" className="flex justify-around px-5 py-[60px] gap-10 flex-wrap max-[900px]:flex-col max-[900px]:items-center max-[900px]:text-center">
       <div className="flex items-start gap-[60px] flex-wrap max-[900px]:justify-center max-[900px]:gap-10">
-        <img src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/Logo.svg" alt="Logo CosmoTrip" loading="lazy" />
+        <img src={logo} alt="Logo CosmoTrip" loading="lazy" />
 
         <div className="flex flex-col gap-[25px]">
           <h2 className="text-white text-[20px] font-ct-body font-normal">Menu alternativo</h2>
@@ -74,7 +76,7 @@ const Footer = () => {
             className="px-0.5 py-3 bg-transparent text-white text-[18px] w-full placeholder:text-ct-gray"
           />
           <button type="submit" aria-label="Inscrever e-mail na newsletter" className="flex items-center justify-center bg-ct-pink rounded-full p-[11px] cursor-pointer transition-all duration-300 border-none hover:bg-[#a10073]">
-            <img src="https://matheusalvarez.github.io/CosmoTrip_/src/assets/images/arrow-narrow-right.svg" alt="" aria-hidden="true" loading="lazy" />
+            <img src={arrowRight} alt="" aria-hidden="true" loading="lazy" />
           </button>
         </form>
         <p
