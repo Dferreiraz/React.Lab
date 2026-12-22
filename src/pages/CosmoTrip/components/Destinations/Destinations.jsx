@@ -1,6 +1,6 @@
-import marte from '../../assets/marte.svg'
-import lua from '../../assets/lua.svg'
-import saturno from '../../assets/saturno.svg'
+import marte from '../../assets/marte.webp'
+import lua from '../../assets/lua.webp'
+import saturno from '../../assets/saturno.webp'
 import starIcon from '../../assets/star.svg'
 import calendarIcon from '../../assets/icon-calender.svg'
 

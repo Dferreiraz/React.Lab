@@ -1,10 +1,10 @@
 import starIcon from '../../assets/star.svg'
-import user1 from '../../assets/user1.svg'
-import user2 from '../../assets/user2.svg'
-import user3 from '../../assets/user3.svg'
-import user4 from '../../assets/user4.svg'
-import user5 from '../../assets/user5.svg'
-import user6 from '../../assets/user6.svg'
+import user1 from '../../assets/user1.webp'
+import user2 from '../../assets/user2.webp'
+import user3 from '../../assets/user3.webp'
+import user4 from '../../assets/user4.webp'
+import user5 from '../../assets/user5.webp'
+import user6 from '../../assets/user6.webp'
 
 const testimonials = [
   { name: 'Matheus Alvarez', text: 'O momento em que vi o planeta azul pela janela foi profundamente emocionante. Lá em cima, tudo parece silencioso e imenso. A sensação de estar flutuando, livre da gravidade, foi libertadora.', img: user1 },

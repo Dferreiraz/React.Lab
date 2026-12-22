@@ -1,6 +1,6 @@
 import decorationCircle from '../../assets/decoration-circle.svg'
 import rocketIcon from '../../assets/icon-rocket.svg'
-import heroIllustration from '../../assets/illustration-hero.svg'
+import heroIllustration from '../../assets/illustration-hero.webp'
 
 const Hero = () => {
   return (
