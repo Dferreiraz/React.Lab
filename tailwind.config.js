@@ -23,6 +23,20 @@ export default {
       },
       boxShadow: {
         'card': '0 2px 12px rgba(26, 60, 143, 0.08)',
+      },
+      keyframes: {
+        fadeup: {
+          from: { opacity: '0', transform: 'translateY(24px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadein: {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+      },
+      animation: {
+        fadeup: 'fadeup 0.6s ease both',
+        fadein: 'fadein 0.5s ease both',
       }
     },
   },
