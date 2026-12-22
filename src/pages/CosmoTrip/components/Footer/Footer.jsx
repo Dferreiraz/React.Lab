@@ -31,28 +31,7 @@ const Footer = () => {
               <li><a href="#destinos" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Destinos</a></li>
               <li><a href="#pacotes" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Pacotes</a></li>
               <li><a href="#contato" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Contato</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div className="flex flex-col gap-[25px]">
-          <h2 className="text-white text-[20px] font-ct-body font-normal">Ajuda</h2>
-          <nav>
-            <ul className="flex flex-col gap-2 list-none">
-              <li><a href="#ajuda" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Central de ajuda</a></li>
               <li><a href="#faq" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">FAQ</a></li>
-              <li><a href="#forum" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Fórum</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div className="flex flex-col gap-[25px]">
-          <h2 className="text-white text-[20px] font-ct-body font-normal">Redes Sociais</h2>
-          <nav>
-            <ul className="flex flex-col gap-2 list-none">
-              <li><a href="#facebook" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Facebook</a></li>
-              <li><a href="#instagram" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">Instagram</a></li>
-              <li><a href="#linkedin" className="no-underline text-ct-gray font-ct-body text-[18px] transition-all duration-300 hover:text-ct-pink">LinkedIn</a></li>
             </ul>
           </nav>
         </div>

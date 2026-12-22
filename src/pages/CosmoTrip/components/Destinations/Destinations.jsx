@@ -11,7 +11,7 @@ const destinations = [
     rating: '4,9/5',
     reviews: '320 avaliações',
     duration: '10 dias',
-    price: 'R$85.000,00',
+    price: 'R$ 85.000,00',
     image: marte
   },
   {
@@ -20,7 +20,7 @@ const destinations = [
     rating: '5/5',
     reviews: '3135 avaliações',
     duration: '3 dias',
-    price: 'R$45.000,00',
+    price: 'R$ 45.000,00',
     image: lua
   },
   {
@@ -29,7 +29,7 @@ const destinations = [
     rating: '5/5',
     reviews: '120 avaliações',
     duration: '10 dias',
-    price: 'R$75.000,00',
+    price: 'R$ 75.000,00',
     image: saturno
   }
 ]
@@ -63,7 +63,10 @@ const Destinations = () => {
                   <img src={calendarIcon} alt="Ícone de um calendário" />
                   <p className="text-ct-gray text-sm">{dest.duration}</p>
                 </div>
-                <p className="font-ct-title text-white font-bold text-[21px]">{dest.price}</p>
+                <div className="text-right">
+                  <p className="text-ct-gray text-xs">A partir de</p>
+                  <p className="font-ct-title text-white font-bold text-[21px]">{dest.price}</p>
+                </div>
               </div>
               <a href="#reserva" className="bg-ct-pink py-2.5 text-center text-ct-black no-underline rounded-[10px] font-ct-title font-bold text-base transition-all duration-300 hover:bg-[#a10073] hover:text-white">Reserve Agora</a>
             </div>
