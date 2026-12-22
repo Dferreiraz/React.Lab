@@ -20,6 +20,8 @@ export default {
       fontFamily: {
         heading: ['Sora', 'sans-serif'],
         body: ['DM Sans', 'sans-serif'],
+        'so-heading': ['Outfit', 'Montserrat', 'sans-serif'],
+        'so-body': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
       },
       boxShadow: {
         'card': '0 2px 12px rgba(26, 60, 143, 0.08)',
@@ -33,10 +35,16 @@ export default {
           from: { opacity: '0' },
           to: { opacity: '1' },
         },
+        float: {
+          '0%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-15px)' },
+          '100%': { transform: 'translateY(0px)' },
+        },
       },
       animation: {
         fadeup: 'fadeup 0.6s ease both',
         fadein: 'fadein 0.5s ease both',
+        float: 'float 6s ease-in-out infinite',
       }
     },
   },

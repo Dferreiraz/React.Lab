@@ -1,15 +1,14 @@
 import React from 'react';
 import { SectionTitle } from '../common/SectionTitle';
 import { Card } from '../common/Card';
-import { 
-  Stethoscope, 
-  Activity, 
-  Heart, 
-  Smile, 
-  Sparkles, 
-  ShieldCheck 
+import {
+  Stethoscope,
+  Activity,
+  Heart,
+  Smile,
+  Sparkles,
+  ShieldCheck
 } from 'lucide-react';
-import './Specialties.css';
 
 const specialties = [
   {
@@ -52,27 +51,27 @@ const specialties = [
 
 export function Specialties() {
   return (
-    <section className="specialties section-padding" id="servicos">
-      <div className="container">
-        <SectionTitle 
-          title={<>Odontologia completa para <br className="hidden-mobile"/><span className="text-secondary">toda a família</span></>}
+    <section className="bg-[#F8FAFC] py-20" id="servicos">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 w-full">
+        <SectionTitle
+          title={<>Odontologia completa para <br className="hidden md:inline"/><span className="text-[#0D9488]">toda a família</span></>}
           subtitle="Especialidades"
         />
-        
-        <p className="specialties-intro text-center">
-          Da prevenção aos casos cirúrgicos mais complexos, com destaque para a 
+
+        <p className="max-w-[600px] mx-auto mb-12 text-[#475569] text-[1.125rem] text-center">
+          Da prevenção aos casos cirúrgicos mais complexos, com destaque para a
           especialidade em Cirurgia Bucomaxilofacial.
         </p>
 
-        <div className="specialties-grid">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 min-[1024px]:grid-cols-3">
           {specialties.map(spec => (
-            <Card key={spec.id} className="specialty-card">
-              <div className="specialty-icon-wrapper">
+            <Card key={spec.id} className="group h-full">
+              <div className="w-14 h-14 bg-[rgba(13,148,136,0.1)] text-[#0D9488] rounded-lg flex items-center justify-center mb-6 transition-all duration-300 group-hover:bg-[#0D9488] group-hover:text-white group-hover:scale-105">
                 {spec.icon}
               </div>
-              <h3 className="specialty-title">{spec.title}</h3>
-              <p className="specialty-description">{spec.description}</p>
-              <div className="specialty-link">
+              <h3 className="text-xl mb-3 text-[#0F172A] font-so-heading font-semibold leading-[1.2]">{spec.title}</h3>
+              <p className="text-[#475569] mb-6 grow">{spec.description}</p>
+              <div className="text-[#1D4ED8] font-medium flex items-center gap-2 cursor-pointer transition-[gap] duration-150 mt-auto group-hover:gap-3">
                 Saber mais <span>→</span>
               </div>
             </Card>
