@@ -1,5 +1,3 @@
-import './style.css';
-
 import logoCliente1 from '../../assets/images/Logo-Cliente.svg';
 import logoCliente2 from '../../assets/images/Logo-Cliente2.svg';
 import logoCliente3 from '../../assets/images/Logo-Cliente3.svg';
@@ -20,19 +18,19 @@ const clients = [
 
 export const Clients = () => {
   return (
-    <section className="clients section-padding">
-      <div className="container">
-        <div className="section-header text-center">
-          <h2>Our Clients</h2>
+    <section className="py-20">
+      <div className="max-w-[1200px] mx-auto px-5">
+        <div className="max-w-[600px] mx-auto mb-10 text-center">
+          <h2 className="text-[36px] mb-[10px] text-[#4D4D4D] font-semibold leading-[1.2]">Our Clients</h2>
           <p>We have been working with some Fortune 500+ clients</p>
         </div>
-        <div className="client-logos">
+        <div className="flex justify-between items-center flex-wrap gap-5">
           {clients.map((logo, index) => (
-            <img 
-              key={index} 
-              src={logo} 
+            <img
+              key={index}
+              src={logo}
               alt={`Client Logo ${index + 1}`}
-              className="client-logo"
+              className="max-h-10 object-contain"
             />
           ))}
         </div>
