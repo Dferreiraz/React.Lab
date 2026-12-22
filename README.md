@@ -17,7 +17,9 @@
 
 <p align="center">
   • <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="#-deploy">Deploy</a> •
   <a href="#-projetos">Projetos</a> •
+  <a href="#-demonstração">Demonstração</a> •
   <a href="#-como-executar-o-projeto">Como executar</a> •
   <br>
   • <a href="#-tecnologias">Tecnologias</a> •
@@ -37,6 +39,10 @@ O projeto funciona como um hub centralizado de aplicações web, reunindo difere
 A proposta é evoluir os fundamentos do desenvolvimento web por meio de aplicações práticas, explorando diferentes layouts, funcionalidades e abordagens de organização de código.
 
 Além do desenvolvimento individual de cada aplicação, o laboratório busca trabalhar com **isolamento de estilos**, garantindo que projetos com identidades visuais distintas possam coexistir sem interferir uns nos outros.
+
+## 🚀 Deploy
+
+> 🔗 **Deploy:** https://laboratorioreact.vercel.app/
 
 ### 🎯 Objetivos do projeto
 
@@ -68,9 +74,26 @@ O laboratório reúne aplicações com diferentes propósitos, permitindo explor
 | **Sorriso Odonto** 🦷 | Website para uma clínica odontológica. | Design responsivo, componentes e apresentação institucional. |
 | **SaaS Pro** 📊 | Dashboard administrativo. | Organização de interfaces, visualização de informações e estado. |
 | **TechSolutions** 🔧 | Site institucional para uma empresa de assistência técnica. | Componentização, layouts e apresentação de serviços. |
+| **CosmoTrip** 🚀 | Landing page de uma agência de turismo espacial. | Componentização, FAQ acessível, Tailwind CSS e otimização de assets. |
 | **LashBeauty** 💼 | Template de studio profissional com páginas institucionais e agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
 
 Cada aplicação possui suas próprias necessidades de interface e organização. A integração no laboratório busca preservar essas características sem comprometer a consistência estrutural do projeto principal.
+
+## 📸 Demonstração
+
+| Projeto | Rota | Desktop | Mobile |
+|---|---|---|---|
+| Home (Hub) | / | <img src="docs/screenshots/home.png" width="360"> | <img src="docs/screenshots/home-mobile.png" width="150"> |
+| Viajare | /viajare | <img src="docs/screenshots/viajare.png" width="360"> | <img src="docs/screenshots/viajare-mobile.png" width="150"> |
+| Nexcent | /nexcent | <img src="docs/screenshots/nexcent.png" width="360"> | <img src="docs/screenshots/nexcent-mobile.png" width="150"> |
+| AgencyWeb | /agency-web | <img src="docs/screenshots/agency-web.png" width="360"> | <img src="docs/screenshots/agency-web-mobile.png" width="150"> |
+| SenaiLivre | /senai-livre | <img src="docs/screenshots/senai-livre.png" width="360"> | <img src="docs/screenshots/senai-livre-mobile.png" width="150"> |
+| Consulta de CEP | /consulta-cep | <img src="docs/screenshots/consulta-cep.png" width="360"> | <img src="docs/screenshots/consulta-cep-mobile.png" width="150"> |
+| Sorriso Odonto | /sorriso-odonto | <img src="docs/screenshots/sorriso-odonto.png" width="360"> | <img src="docs/screenshots/sorriso-odonto-mobile.png" width="150"> |
+| SaaS Pro | /saas-pro | <img src="docs/screenshots/saas-pro.png" width="360"> | <img src="docs/screenshots/saas-pro-mobile.png" width="150"> |
+| TechSolutions | /techsolutions | <img src="docs/screenshots/techsolutions.png" width="360"> | <img src="docs/screenshots/techsolutions-mobile.png" width="150"> |
+| CosmoTrip | /cosmo-trip | <img src="docs/screenshots/cosmo-trip.png" width="360"> | <img src="docs/screenshots/cosmo-trip-mobile.png" width="150"> |
+| LashBeauty | /lash-beauty | <img src="docs/screenshots/lash-beauty.png" width="360"> | <img src="docs/screenshots/lash-beauty-mobile.png" width="150"> |
 
 ---
 
