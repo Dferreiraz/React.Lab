@@ -41,16 +41,15 @@ function Hero() {
     <section className={`${container} pt-[clamp(1.5rem,4vw,3.5rem)]`} aria-labelledby="hero-title">
       <div className="grid gap-[clamp(2rem,5vw,3rem)] lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-[clamp(2.5rem,5vw,5rem)] xl:gap-24">
         <Reveal className="order-2 lg:order-1">
-          <p className={eyebrow}>Lash Designer · {brand.city}</p>
+          <p className={eyebrow}>Studio · {brand.city}</p>
           <h1
             id="hero-title"
             className="mt-[1.1rem] font-lb-display text-[clamp(2rem,8vw,3.5rem)] font-medium leading-[1.14] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep"
           >
-            Atendimento exclusivo e cílios personalizados para realçar sua <em>autoestima</em> todos os
-            dias.
+            Atendimento exclusivo e cuidado personalizado para valorizar o que você <em>já tem</em>.
           </h1>
           <p className="mt-4 font-lb-display text-[clamp(1.15rem,4vw,1.45rem)] italic text-lb-bronze-deep">
-            Transforme seu olhar em sua melhor marca.
+            Serviços profissionais com atenção a cada detalhe.
           </p>
           <div className="mt-7 grid gap-3 min-[480px]:flex min-[480px]:flex-wrap">
             <Button href={waLink()}>
@@ -76,7 +75,7 @@ function Hero() {
             <Placeholder description={images.hero} />
           </div>
           <p className={cx(chip, chipDark, 'absolute bottom-[0.9rem] left-[0.9rem] border-transparent bg-lb-ink/80')}>
-            <IconLash width={20} height={20} /> Design de olhar personalizado
+            <IconLash width={20} height={20} /> Atendimento sob medida
           </p>
         </Reveal>
       </div>
@@ -86,7 +85,7 @@ function Hero() {
 
 /** Faixa editorial com as técnicas — separadores no motivo da marca. */
 function IndexStrip() {
-  const words = ['Fio a Fio', 'Volume Brasileiro', 'Volume Russo', 'Manutenção', 'Franco da Rocha — SP']
+  const words = ['Consultoria', 'Atendimento', 'Sessões premium', 'Pacotes', 'Presencial e online']
   return (
     <div className="mt-[clamp(4.25rem,9vw,8rem)] overflow-hidden border-y border-lb-ink/15 py-[1.1rem]" aria-hidden="true">
       <div className={`${container} flex flex-wrap items-center gap-x-[1.4rem] gap-y-[0.4rem]`}>
@@ -105,18 +104,18 @@ function Creed() {
   const pillars = [
     {
       n: '01',
-      title: 'Olhar personalizado',
-      text: 'Não existe fórmula pronta: o desenho nasce do formato dos seus olhos, do seu rosto e da sua rotina.',
+      title: 'Atendimento personalizado',
+      text: 'Não existe fórmula pronta: cada projeto nasce do seu contexto, das suas prioridades e do seu ritmo.',
     },
     {
       n: '02',
       title: 'Cuidado em cada etapa',
-      text: 'Da conversa inicial aos cuidados pós-aplicação, cada detalhe do atendimento é pensado em você.',
+      text: 'Da conversa inicial ao acompanhamento pós-atendimento, cada detalhe é pensado em você.',
     },
     {
       n: '03',
       title: 'Resultado que acompanha',
-      text: 'Beleza com responsabilidade: técnica, higiene e acompanhamento para o olhar seguir impecável.',
+      text: 'Profissionalismo com continuidade: técnica, organização e acompanhamento para o resultado seguir impecável.',
     },
   ]
 
@@ -126,15 +125,15 @@ function Creed() {
         eyebrow="A proposta"
         title={
           <>
-            O olhar é a sua <em>assinatura</em>.
+            O cuidado é a nossa <em>assinatura</em>.
           </>
         }
-        lead="A Niic.Beauty nasceu para tratar extensão de cílios como o que ela é: um trabalho de design, feito com tempo, técnica e atenção exclusiva a cada cliente."
+        lead="O Studio nasceu para tratar cada atendimento como o que ele é: um trabalho sob medida, feito com tempo, técnica e atenção exclusiva."
       />
       <div className="border-b border-lb-ink/15">
         {pillars.map((p, i) => (
           <Reveal key={p.n} className="grid grid-cols-[3.4rem_1fr] gap-x-4 gap-y-[0.4rem] border-t border-lb-ink/15 py-[1.6rem] lg:grid-cols-[4.5rem_1fr_1.15fr] lg:items-baseline lg:gap-x-8 lg:py-[2.1rem]" delay={i * 90}>
-            <span className="row-span-2 font-lb-display text-[1.4rem] italic text-lb-bronze lg:row-span-1">{p.n}</span>
+            <span className="row-span-2 font-lb-display text-[1.4rem] italic text-lb-bronze-deep lg:row-span-1">{p.n}</span>
             <h3 className="font-lb-display text-[clamp(1.2rem,3.6vw,1.5rem)] font-medium" id={i === 0 ? 'creed-title' : undefined}>
               {p.title}
             </h3>
@@ -154,10 +153,10 @@ function ServicesPreview() {
           eyebrow="Serviços"
           title={
             <>
-              Técnicas para cada <em>tipo de olhar</em>.
+              Soluções para cada <em>necessidade</em>.
             </>
           }
-          lead="Do natural ao glam: quatro caminhos para chegar ao cílios que combinam com você. Valores sob consulta — cada projeto é único."
+          lead="Do primeiro diagnóstico ao pacote completo: quatro caminhos para chegar ao que combina com você. Valores sob consulta — cada projeto é único."
         />
         <Reveal delay={120} className="mb-[clamp(2.25rem,5vw,3.5rem)]">
           <Link to="/lash-beauty/servicos" className="inline-flex items-center gap-[0.55rem] text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-lb-bronze-deep transition-all hover:gap-[0.85rem]">
@@ -182,21 +181,21 @@ function AboutPreview() {
       <div className="grid gap-[clamp(2.25rem,6vw,4rem)] md:grid-cols-[5fr_6fr] md:items-center">
         <Reveal className="relative z-0 before:absolute before:inset-0 before:-z-10 before:-translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-['']">
           <div className="aspect-[4/5] overflow-hidden rounded-[10px] bg-lb-beige">
-            <Placeholder description={images.nicolly} />
+            <Placeholder description={images.equipe} />
           </div>
           <p className="absolute -bottom-[1.4rem] -right-[0.35rem] select-none font-lb-display text-[clamp(3.2rem,12vw,5rem)] italic leading-none text-lb-nude opacity-90 [-webkit-text-stroke:1px_#6e5233]" aria-hidden="true">
-            Niic
+            Studio
           </p>
         </Reveal>
         <Reveal delay={120} className="grid content-start gap-4">
           <p className={eyebrow}>Sobre</p>
           <h2 id="about-home-title" className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep">
-            Nicolly Viana dos Santos, o olhar por trás da <em>Niic.Beauty</em>.
+            Uma equipe dedicada, o cuidado por trás do <em>Studio</em>.
           </h2>
           <p className="max-w-[36rem] text-lb-ink-soft">
-            Cada atendimento é um encontro: a cliente chega, é ouvida e sai com um olhar desenhado para
-            ela — e só para ela. É esse cuidado, do mapeamento dos fios à finalização, que define o
-            trabalho da Nicolly em Franco da Rocha.
+            Cada atendimento é um encontro: você chega, é ouvido e sai com um plano desenhado para
+            o seu caso — e só para ele. É esse cuidado, do primeiro contato à entrega, que define o
+            trabalho do Studio.
           </p>
           <Button to="/lash-beauty/sobre" variant="ghost" className="mt-3 justify-self-start">
             Conhecer a história <IconArrow />
@@ -214,7 +213,7 @@ function TestimonialsSection() {
         eyebrow="Depoimentos"
         title={
           <>
-            Confiança que se vê <em>no olhar</em>.
+            Confiança que se constrói <em>no atendimento</em>.
           </>
         }
       />
@@ -240,7 +239,7 @@ function ContactPreview() {
         <Reveal className="grid content-start gap-4">
           <p className={eyebrow}>Contato</p>
           <h2 id="contact-home-title" className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep">
-            Vamos desenhar o seu <em>próximo olhar</em>?
+            Vamos planejar o seu <em>próximo projeto</em>?
           </h2>
           <p className="max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft">
             Chame no WhatsApp, acompanhe pelo Instagram ou reserve seu horário direto pelo site.
@@ -308,8 +307,8 @@ function ContactPreview() {
 
 export default function Home() {
   usePageMeta(
-    'Niic.Beauty — Lash Designer em Franco da Rocha | Extensão de Cílios',
-    'Extensão de cílios em Franco da Rocha — SP: fio a fio, volume brasileiro, volume russo e manutenção. Atendimento exclusivo com hora marcada. Agende pelo WhatsApp.',
+    'Studio — Serviços profissionais com excelência e cuidado',
+    'Consultoria, atendimento personalizado, sessões premium e pacotes completos. Agendamento com hora marcada e confirmação pelo WhatsApp.',
   )
   useScrollToSection()
 

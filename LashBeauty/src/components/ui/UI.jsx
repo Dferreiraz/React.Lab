@@ -112,10 +112,10 @@ export function BookingCTA({
   eyebrow: eyebrowText = 'Agendamento',
   title = (
     <>
-      Seu próximo olhar <em>começa aqui</em>.
+      Seu próximo atendimento <em>começa aqui</em>.
     </>
   ),
-  text = 'Escolha o melhor dia, envie sua mensagem e a Niic.Beauty confirma seu horário pelo WhatsApp — simples assim.',
+  text = 'Escolha o melhor dia, envie sua mensagem e o Studio confirma seu horário pelo WhatsApp — simples assim.',
 }) {
   return (
     <section className="relative overflow-hidden bg-lb-ink text-lb-cream" aria-labelledby="cta-band-title">

@@ -107,13 +107,12 @@ export function IconCalendar(props) {
   )
 }
 
-/* Motivo da marca: a linha do olhar com cílios — usado como ornamento. */
+/* Motivo da marca: um brilho geométrico neutro, usado como ornamento. */
 export function IconLash(props) {
   return (
     <svg {...base({ strokeWidth: 1.4, ...props })}>
-      <path d="M2.5 15.5C6.5 9.5 17.5 9.5 21.5 15.5" />
-      <path d="M2.5 15.5c4 3.6 15 3.6 19 0" opacity="0.45" />
-      <path d="M6.4 11.4 5.2 9M10.2 10.2 9.6 7.6M14.2 10.2l.6-2.6M17.9 11.4l1.2-2.4" />
+      <path d="M12 3v18M3 12h18" />
+      <path d="M6.4 6.4l11.2 11.2M17.6 6.4 6.4 17.6" opacity="0.45" />
     </svg>
   )
 }

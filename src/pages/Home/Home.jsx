@@ -59,7 +59,7 @@ const projects = [
   },
   {
     title: 'LashBeauty',
-    description: 'Estúdio de cílios com agendamento via WhatsApp.',
+    description: 'Studio profissional com agendamento via WhatsApp.',
     path: '/lash-beauty',
     accentColor: '#96734b'
   }

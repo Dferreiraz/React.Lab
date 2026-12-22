@@ -8,8 +8,8 @@ import { container, section, field, fieldLabel, input, fieldError, eyebrowBare, 
 
 export default function Contato() {
   usePageMeta(
-    'Contato — Lash Designer em Franco da Rocha | Niic.Beauty',
-    'Fale com a Niic.Beauty: WhatsApp +55 11 99719-0338, Instagram @niic.beauty, atendimento em Franco da Rocha — SP. Veja os horários e agende seu horário.',
+    'Contato — Studio | Atendimento profissional',
+    'Fale com o Studio pelo WhatsApp, acompanhe pelo Instagram e consulte os horários de atendimento.',
   )
 
   const [form, setForm] = useState({ nome: '', mensagem: '' })
@@ -25,7 +25,7 @@ export default function Contato() {
     setErrors(errs)
     if (Object.keys(errs).length > 0) return
 
-    const message = `Olá, Niic.Beauty! Meu nome é ${form.nome.trim()}.\n\n${form.mensagem.trim()}`
+    const message = `Olá! Meu nome é ${form.nome.trim()}.\n\n${form.mensagem.trim()}`
     setSentMessage(message)
     window.open(waLink(message), '_blank', 'noopener,noreferrer')
   }
@@ -110,7 +110,7 @@ export default function Contato() {
                     <li key={row.label} className={cx('flex items-center justify-between gap-4 border-b border-lb-cream/15 py-[0.6rem] text-[0.9rem] text-lb-cream/70 last:border-0', isToday && 'text-lb-cream')}>
                       <span>
                         {row.label}
-                        {isToday && <em className="ml-2 rounded-full bg-lb-bronze px-2 py-[0.1rem] text-[0.62rem] font-semibold uppercase not-italic tracking-[0.14em] text-lb-cream">hoje</em>}
+                        {isToday && <em className="ml-2 rounded-full bg-lb-accent px-2 py-[0.1rem] text-[0.62rem] font-semibold uppercase not-italic tracking-[0.14em] text-lb-ink">hoje</em>}
                       </span>
                       <strong className="font-medium tabular-nums text-lb-cream">{formatHoursRange(row)}</strong>
                     </li>

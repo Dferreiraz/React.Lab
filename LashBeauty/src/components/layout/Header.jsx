@@ -41,13 +41,13 @@ export default function Header() {
         <Link
           to="/lash-beauty"
           className="grid gap-[0.05rem] leading-none no-underline transition-colors"
-          aria-label="Niic.Beauty — página inicial"
+          aria-label="Studio — página inicial"
         >
           <span className={cx('font-lb-display text-[1.4rem] font-semibold tracking-[0.01em] text-lb-ink', menuOpen && 'max-lg:text-lb-cream')}>
-            niic<span className={cx('text-lb-bronze', menuOpen && 'max-lg:text-lb-sand')}>.</span>beauty
+            studio<span className={cx('text-lb-bronze', menuOpen && 'max-lg:text-lb-sand')}>.</span>
           </span>
           <span className={cx('text-[0.56rem] font-semibold uppercase tracking-[0.42em] text-lb-bronze-deep', menuOpen && 'max-lg:text-lb-cream')}>
-            lash designer
+            serviços profissionais
           </span>
         </Link>
 

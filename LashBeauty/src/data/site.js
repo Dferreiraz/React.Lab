@@ -1,38 +1,38 @@
 /* ============================================================
-   Dados centrais da marca — fonte única de verdade.
-   Nada aqui foi inventado: apenas o que o briefing informou.
+   Dados centrais do Studio — fonte única de verdade do template.
+   Troque aqui nome, canais e horários para reaproveitar em
+   qualquer tipo de negócio.
    ============================================================ */
 
 export const brand = {
-  name: 'Niic.Beauty',
-  owner: 'Nicolly Viana dos Santos',
-  role: 'Lash Designer',
-  city: 'Franco da Rocha — SP',
+  name: 'Studio',
+  owner: 'Equipe Studio',
+  role: 'Serviços profissionais',
+  city: 'Atendimento presencial e online',
 }
 
 export const contact = {
   whatsappNumber: '5511997190338',
   whatsappDisplay: '+55 11 99719-0338',
-  instagramHandle: '@niic.beauty',
-  instagramUrl: 'https://www.instagram.com/niic.beauty',
+  instagramHandle: '@studio',
+  instagramUrl: 'https://www.instagram.com/',
 }
 
-export const DEFAULT_WA_MESSAGE = 'Olá, Niic.Beauty! Gostaria de agendar um horário.'
+export const DEFAULT_WA_MESSAGE = 'Olá! Gostaria de agendar um horário.'
 
 /** Monta o link do WhatsApp com a mensagem já codificada. */
 export function waLink(message = DEFAULT_WA_MESSAGE) {
   return `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(message)}`
 }
 
-/* Horários exatos informados no briefing — não alterar. */
 export const weeklyHours = [
-  { label: 'Segunda a sexta', days: [1, 2, 3, 4, 5], open: '07:00', close: '12:30' },
-  { label: 'Sábado', days: [6], open: '07:00', close: '20:00' },
-  { label: 'Domingo', days: [0], open: '10:00', close: '15:00' },
+  { label: 'Segunda a sexta', days: [1, 2, 3, 4, 5], open: '09:00', close: '18:00' },
+  { label: 'Sábado', days: [6], open: '09:00', close: '13:00' },
+  { label: 'Domingo', days: [0], open: 'Fechado', close: '' },
 ]
 
 export function formatHoursRange(row) {
-  return `${row.open} — ${row.close}`
+  return row.close ? `${row.open} — ${row.close}` : row.open
 }
 
 /** Linha de horário aplicável a um dia da semana (0 = domingo). */
@@ -54,13 +54,13 @@ function toLabel(total) {
 /**
  * Gera os horários de início disponíveis (a cada 30 min) para uma data,
  * respeitando o expediente do dia. O último início é 30 min antes do
- * fechamento, para toda aplicação terminar dentro do horário.
+ * fechamento, para todo atendimento terminar dentro do horário.
  */
 export function timeSlotsFor(dateStr) {
   if (!dateStr) return []
   const day = new Date(`${dateStr}T12:00:00`).getDay()
   const row = hoursForDay(day)
-  if (!row) return []
+  if (!row || !row.close) return []
   const slots = []
   for (let t = toMinutes(row.open); t <= toMinutes(row.close) - 30; t += 30) {
     slots.push(toLabel(t))

@@ -19,8 +19,8 @@ const SERVICE_OPTIONS = [
  */
 export default function Agendamento() {
   usePageMeta(
-    'Agendamento — Extensão de Cílios em Franco da Rocha | Niic.Beauty',
-    'Agende seu horário de extensão de cílios em Franco da Rocha — SP. Atendimento com hora marcada e confirmação pelo WhatsApp.',
+    'Agendamento — Atendimento com hora marcada | Studio',
+    'Agende seu horário no Studio. Atendimento com hora marcada e confirmação pelo WhatsApp.',
   )
 
   const [searchParams] = useSearchParams()
@@ -61,7 +61,7 @@ export default function Agendamento() {
     if (Object.keys(errs).length > 0) return
 
     const message = [
-      'Olá, Niic.Beauty!',
+      'Olá!',
       '',
       'Gostaria de agendar um horário.',
       '',
@@ -79,7 +79,7 @@ export default function Agendamento() {
   const steps = [
     { title: 'Preencha seus dados', text: 'Nome, serviço, data e horário — leva menos de um minuto.' },
     { title: 'A mensagem é montada', text: 'O site organiza tudo no formato certinho para o WhatsApp.' },
-    { title: 'Confirmação na conversa', text: 'A Niic.Beauty confirma seu horário por lá. Sem cadastro, sem complicação.' },
+    { title: 'Confirmação na conversa', text: 'O Studio confirma seu horário por lá. Sem cadastro, sem complicação.' },
   ]
 
   return (
@@ -92,7 +92,7 @@ export default function Agendamento() {
               Reserve seu <em>horário</em>.
             </h1>
             <p className={pageLead}>
-              Escolha o melhor dia, monte sua mensagem e finalize direto no WhatsApp da Niic.Beauty.
+              Escolha o melhor dia, monte sua mensagem e finalize direto no WhatsApp do Studio.
             </p>
           </Reveal>
         </div>
@@ -185,7 +185,7 @@ export default function Agendamento() {
                   <label className={fieldLabel} htmlFor="ag-obs">
                     Observação <span className="text-[0.72rem] font-normal normal-case tracking-normal text-lb-ink-soft">(opcional)</span>
                   </label>
-                  <textarea id="ag-obs" className={input} placeholder="Alergias, referências de efeito, primeira aplicação…" value={form.observacao} onChange={set('observacao')} rows={4} />
+                  <textarea id="ag-obs" className={input} placeholder="Preferências, dúvidas, primeira visita…" value={form.observacao} onChange={set('observacao')} rows={4} />
                 </div>
 
                 <button className="mt-2 inline-flex min-h-[3.125rem] w-full items-center justify-center gap-[0.6rem] rounded-full border border-lb-ink bg-lb-ink px-[1.6rem] py-[0.8rem] text-[0.92rem] font-medium text-lb-cream transition-all hover:-translate-y-0.5 hover:bg-lb-bronze-deep" type="submit">
@@ -204,7 +204,7 @@ export default function Agendamento() {
               <ol className="grid gap-[1.1rem]">
                 {steps.map((s, i) => (
                   <li key={s.title} className="grid grid-cols-[2.6rem_1fr] gap-3">
-                    <span className="font-lb-display text-[1.2rem] italic text-lb-bronze">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="font-lb-display text-[1.2rem] italic text-lb-bronze-deep">{String(i + 1).padStart(2, '0')}</span>
                     <div>
                       <h3 className="font-lb-display text-base font-medium">{s.title}</h3>
                       <p className="mt-[0.2rem] text-[0.88rem] text-lb-ink-soft">{s.text}</p>

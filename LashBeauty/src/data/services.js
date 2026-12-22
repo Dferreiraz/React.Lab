@@ -1,8 +1,6 @@
 /* ============================================================
-   Serviços da Niic.Beauty — conteúdo guiado pelo briefing.
+   Serviços do Studio — estrutura data-driven.
    Sem preços inventados: todos usam "Consultar valor".
-   As imagens são ilustrativas (placeholders) até a marca
-   enviar as fotos reais — elas vivem em data/images.js.
    ============================================================ */
 
 import { images } from './images.js'
@@ -10,66 +8,66 @@ import { images } from './images.js'
 export const services = [
   {
     id: 1,
-    slug: 'fio-a-fio',
-    name: 'Fio a Fio',
-    technique: 'Técnica clássica',
-    short: 'Um fio aplicado sobre cada fio natural: definição delicada com resultado leve.',
+    slug: 'consultoria',
+    name: 'Consultoria',
+    technique: 'Diagnóstico inicial',
+    short: 'Uma conversa estruturada para entender sua necessidade e desenhar o caminho certo.',
     description:
-      'A técnica clássica da extensão de cílios. Um fio sintético é aplicado sobre cada fio natural, respeitando o ciclo e a espessura dos seus cílios. O resultado é um olhar definido, elegante e com aparência de "nasci assim".',
+      'O ponto de partida de qualquer projeto. Analisamos seu cenário, ouvimos o que você precisa e organizamos as prioridades em um plano claro, com recomendações objetivas e próximos passos definidos.',
     indications: [
-      'Quem busca um efeito natural para o dia a dia',
-      'Primeira experiência com extensão de cílios',
-      'Valorizar o olhar sem transformar a fisionomia',
+      'Quem busca uma direção antes de contratar',
+      'Primeira experiência com o studio',
+      'Clareza sobre escopo, prazos e investimento',
     ],
-    image: images.servicoFioAFio,
-    alt: 'Olho com extensão de cílios fio a fio em efeito natural',
+    image: images.consultoria,
+    alt: 'Sessão de consultoria com apresentação de materiais',
   },
   {
     id: 2,
-    slug: 'volume-brasileiro',
-    name: 'Volume Brasileiro',
-    technique: 'Leques leves',
-    short: 'Volume na medida: fios em leques leves que preenchem sem pesar no olhar.',
+    slug: 'atendimento-personalizado',
+    name: 'Atendimento Personalizado',
+    technique: 'Sob medida',
+    short: 'Um atendimento dedicado, ajustado ao seu perfil e ao seu ritmo.',
     description:
-      'Leques finos e leves são montados fio a fio para criar volume com movimento e leveza. É o equilíbrio entre o natural e o marcante — cílios mais cheios, com caimento solto e sofisticado.',
+      'Cada pessoa tem um contexto diferente. Por isso o atendimento é construído caso a caso: escopo flexível, acompanhamento próximo e decisões alinhadas entre você e a equipe do studio, do início ao fim.',
     indications: [
-      'Quem quer mais presença sem efeito dramático',
-      'Cílios naturais finos ou com falhas',
-      'Um meio-termo elegante entre clássico e russo',
+      'Quem valoriza atenção individual',
+      'Demandas com detalhes específicos',
+      'Acompanhamento próximo em cada etapa',
     ],
-    image: images.servicoVolumeBrasileiro,
-    alt: 'Olho com extensão de cílios volume brasileiro em leques leves',
+    image: images.atendimento,
+    alt: 'Atendimento personalizado em ambiente reservado',
   },
   {
     id: 3,
-    slug: 'volume-russo',
-    name: 'Volume Russo',
-    technique: 'Leques densos',
-    short: 'Leques densos e simétricos para um olhar intenso, com efeito glam.',
+    slug: 'sessao-premium',
+    name: 'Sessão Premium',
+    technique: 'Experiência completa',
+    short: 'Uma sessão ampliada, com mais tempo, acabamento detalhado e extras.',
     description:
-      'A técnica de maior impacto: leques com vários fios são aplicados sobre cada fio natural, criando densidade e profundidade. O desenho é personalizado para o formato do olho, mantendo harmonia com o rosto.',
+      'Para quem quer ir além do essencial. A sessão premium inclui tempo estendido, refinamento dos detalhes e uma camada extra de acompanhamento — pensada para entregar um resultado mais completo e memorável.',
     indications: [
-      'Quem ama um olhar marcante e glamuroso',
-      'Eventos, fotos e ocasiões especiais',
-      'Corrigir assimetrias com desenho estratégico',
+      'Ocasiões especiais e projetos de maior escopo',
+      'Quem quer o melhor acabamento possível',
+      'Quem prefere resolver tudo em um único encontro',
     ],
-    image: images.servicoVolumeRusso,
-    alt: 'Olho com extensão de cílios volume russo em efeito dramático',
+    image: images.premium,
+    alt: 'Sessão premium com acabamento detalhado',
   },
   {
     id: 4,
-    slug: 'manutencao',
-    name: 'Manutenção',
-    technique: 'Retoque periódico',
-    short: 'Reposição dos fios que caíram com o ciclo natural, mantendo o resultado.',
+    slug: 'pacote-completo',
+    name: 'Pacote Completo',
+    technique: 'Combinação de serviços',
+    short: 'A combinação de serviços organizada em um pacote único e econômico.',
     description:
-      'Nossos cílios naturais têm um ciclo de queda e renovação — e a extensão acompanha esse ritmo. A manutenção repõe os fios que se despediram e realinha o desenho, devolvendo o aspecto de aplicação recém-feita.',
+      'Reúne consultoria, atendimento e sessões em um fluxo contínuo, com valores combinados e agenda reservada. Ideal para quem já sabe o que quer e prefere percorrer todas as etapas com uma única contratação.',
     indications: [
-      'Manter o volume e o desenho sempre em dia',
-      'Quem já usa extensão e quer continuidade',
-      'Preservar a saúde dos fios naturais',
+      'Projetos que passam por várias etapas',
+      'Quem busca continuidade e economia',
+      'Planejamento de longo prazo',
     ],
-    image: images.servicoManutencao,
-    alt: 'Escovinha penteando extensão de cílios durante manutenção',
+    image: images.pacote,
+    alt: 'Pacote completo com múltiplos serviços organizados',
   },
 ]

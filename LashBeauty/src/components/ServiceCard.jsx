@@ -10,7 +10,7 @@ import { chip, chipDark, cx } from '../lib/styles'
  */
 export default function ServiceCard({ service, index = 0 }) {
   const number = String(index + 1).padStart(2, '0')
-  const quoteMsg = `Olá, Niic.Beauty! Gostaria de solicitar um orçamento para ${service.name}.`
+  const quoteMsg = `Olá! Gostaria de solicitar um orçamento para ${service.name}.`
 
   return (
     <article className="flex h-full flex-col">

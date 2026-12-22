@@ -7,12 +7,12 @@
    {
      id: 1,
      quote: '...',
-     author: 'Nome da cliente',
-     service: 'Volume Russo',
+     author: 'Nome do cliente',
+     service: 'Sessão Premium',
    }
    ============================================================ */
 
 export const testimonials = []
 
 export const testimonialsNote =
-  'Este espaço está reservado para depoimentos reais de quem já passou pelo atendimento da Niic.Beauty — sem roteiros e sem invenções. Enquanto isso, os bastidores e resultados acontecem no Instagram.'
+  'Este espaço está reservado para depoimentos reais de quem já passou pelo atendimento do Studio — sem roteiros e sem invenções. Enquanto isso, os bastidores e resultados acontecem no Instagram.'

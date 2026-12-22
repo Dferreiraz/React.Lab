@@ -5,22 +5,23 @@ export default {
     extend: {
       colors: {
         // Design system original do LashBeauty (LashBeauty-legacy/src/variables.css)
-        'lb-primary': '#96734b',
-        'lb-secondary': '#6e5233',
-        'lb-ink': '#1c1713',
-        'lb-ink-soft': '#5a4c3f',
-        'lb-cream': '#f7f0e6',
-        'lb-beige': '#ece0d0',
-        'lb-nude': '#d9c3ab',
-        'lb-sand': '#c3a17c',
-        'lb-bronze': '#96734b',
-        'lb-bronze-deep': '#6e5233',
-        'lb-paper': '#fdf9f2',
-        'lb-error': '#96402e',
+        'lb-primary': '#0f172a',
+        'lb-secondary': '#334155',
+        'lb-accent': '#d97706',
+        'lb-ink': '#0f172a',
+        'lb-ink-soft': '#475569',
+        'lb-cream': '#f8fafc',
+        'lb-beige': '#f1f5f9',
+        'lb-nude': '#e2e8f0',
+        'lb-sand': '#cbd5e1',
+        'lb-bronze': '#94a3b8',
+        'lb-bronze-deep': '#64748b',
+        'lb-paper': '#ffffff',
+        'lb-error': '#dc2626',
       },
       fontFamily: {
-        'lb-display': ['"Playfair Display"', 'Georgia', 'serif'],
-        'lb-body': ['Inter', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+        'lb-display': ['Inter', 'system-ui', 'sans-serif'],
+        'lb-body': ['Inter', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'lb-grain':

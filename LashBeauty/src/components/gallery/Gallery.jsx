@@ -39,7 +39,7 @@ export default function Gallery() {
               Resultados que falam <em>por si</em>.
             </>
           }
-          lead="Cada olhar é desenhado para o rosto de cada cliente. Explore os trabalhos por técnica e toque para ver de perto."
+          lead="Cada projeto é conduzido de forma individual. Explore os trabalhos por categoria e toque para ver de perto."
         />
         <Reveal delay={100}>
           <p className="flex max-w-[34rem] items-baseline gap-[0.6rem] text-[0.82rem] text-lb-ink-soft" role="note">

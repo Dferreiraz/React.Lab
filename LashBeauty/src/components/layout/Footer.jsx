@@ -11,7 +11,7 @@ export default function Footer() {
       <div className={`${container} grid gap-10 md:grid-cols-[1.3fr_1fr_1fr] lg:grid-cols-[1.5fr_1fr_1fr_1.1fr]`}>
         <div>
           <p className="font-lb-display text-[clamp(2rem,6vw,2.6rem)] font-semibold leading-none">
-            niic<span className="text-lb-bronze">.</span>beauty
+            studio<span className="text-lb-bronze">.</span>
           </p>
           <p className="mt-[0.35rem] text-[0.72rem] font-semibold uppercase tracking-[0.4em] text-lb-nude">{brand.role}</p>
           <IconLash className="mt-6 text-lb-bronze" width={56} height={36} />
@@ -19,10 +19,10 @@ export default function Footer() {
             <IconPin width={16} height={16} /> {brand.city}
           </p>
           <div className="mt-[1.4rem] flex gap-3">
-            <a className="grid h-11 w-11 place-items-center rounded-full border border-lb-cream/15 text-lb-cream transition-all hover:-translate-y-0.5 hover:border-lb-bronze-deep hover:bg-lb-bronze-deep" href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Niic.Beauty">
+            <a className="grid h-11 w-11 place-items-center rounded-full border border-lb-cream/15 text-lb-cream transition-all hover:-translate-y-0.5 hover:border-lb-bronze-deep hover:bg-lb-bronze-deep" href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp do Studio">
               <IconWa />
             </a>
-            <a className="grid h-11 w-11 place-items-center rounded-full border border-lb-cream/15 text-lb-cream transition-all hover:-translate-y-0.5 hover:border-lb-bronze-deep hover:bg-lb-bronze-deep" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram da Niic.Beauty">
+            <a className="grid h-11 w-11 place-items-center rounded-full border border-lb-cream/15 text-lb-cream transition-all hover:-translate-y-0.5 hover:border-lb-bronze-deep hover:bg-lb-bronze-deep" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram do Studio">
               <IconIg />
             </a>
           </div>
@@ -73,7 +73,7 @@ export default function Footer() {
         <p>
           © {year} {brand.name} — {brand.role} em {brand.city}
         </p>
-        <p>Extensão de cílios com atendimento exclusivo e hora marcada.</p>
+        <p>Atendimento profissional exclusivo com hora marcada.</p>
       </div>
     </footer>
   )

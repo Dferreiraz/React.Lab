@@ -22,7 +22,7 @@ export default function InstagramSection() {
               Bastidores e resultados, <em>em tempo real</em>.
             </>
           }
-          lead="O dia a dia do atendimento, os olhares prontos e a agenda da semana estão no Instagram da Niic.Beauty."
+          lead="O dia a dia do studio, os atendimentos concluídos e a agenda da semana estão no Instagram."
         />
         <Reveal delay={120} className="mt-[-2rem] flex flex-wrap items-center gap-4">
           <Button href={contact.instagramUrl} variant="ghost">
@@ -40,7 +40,7 @@ export default function InstagramSection() {
               href={contact.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Abrir Instagram da Niic.Beauty — prévia: ${item.label}`}
+              aria-label={`Abrir Instagram do Studio — prévia: ${item.label}`}
             >
               <Placeholder description={item.src} />
               <span

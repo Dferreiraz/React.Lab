@@ -9,30 +9,30 @@ import { container, section, eyebrow, chip, pageHero, pageTitle, pageLead } from
 
 export default function Servicos() {
   usePageMeta(
-    'Serviços — Fio a Fio, Volume Brasileiro e Volume Russo | Niic.Beauty em Franco da Rocha',
-    'Extensão de cílios em Franco da Rocha — SP: fio a fio, volume brasileiro, volume russo e manutenção. Valores sob consulta. Solicite seu orçamento pelo WhatsApp.',
+    'Serviços profissionais — Consultoria, Atendimento e Pacotes | Studio',
+    'Consultoria, atendimento personalizado, sessão premium e pacote completo. Valores sob consulta. Solicite seu orçamento pelo WhatsApp.',
   )
 
   const cares = [
     {
       n: '01',
       title: 'Primeiras 24 horas',
-      text: 'Evite água, vapor e maquiagem na região dos olhos para a cola curar por completo.',
+      text: 'Evite esforço intenso e siga as orientações passadas no atendimento para o resultado se firmar.',
     },
     {
       n: '02',
-      title: 'Nada de esfregar',
-      text: 'Coçar ou puxar os fios encurta a durabilidade e pode levar seus cílios naturais junto.',
+      title: 'Nada de forçar',
+      text: 'Evite puxar ou pressionar o resultado: isso encurta a durabilidade e pode comprometer o trabalho.',
     },
     {
       n: '03',
-      title: 'Escove todos os dias',
-      text: 'Uma escovinha própria mantém os fios alinhados e o desenho sempre arrumado.',
+      title: 'Acompanhe todos os dias',
+      text: 'Mantenha os cuidados recomendados e observe qualquer mudança para avisar a equipe.',
     },
     {
       n: '04',
       title: 'Manutenção em dia',
-      text: 'Retornos periódicos repõem os fios do ciclo natural e preservam o resultado.',
+      text: 'Retornos periódicos preservam o resultado e prolongam a durabilidade do atendimento.',
     },
   ]
 
@@ -43,11 +43,11 @@ export default function Servicos() {
           <Reveal>
             <p className={eyebrow}>Serviços</p>
             <h1 className={pageTitle}>
-              Técnicas para cada <em>tipo de olhar</em>.
+              Soluções para cada <em>necessidade</em>.
             </h1>
             <p className={pageLead}>
-              Quatro caminhos entre o natural e o glam. Os valores são consultados caso a caso — porque
-              cada projeto de olhar é único.
+              Quatro caminhos entre o essencial e o completo. Os valores são consultados caso a caso — porque
+              cada projeto é único.
             </p>
             <p className={`${chip} mt-[1.35rem]`}>Valores sob consulta</p>
           </Reveal>
@@ -88,7 +88,7 @@ export default function Servicos() {
                 <div className="mt-4 grid gap-3 min-[480px]:flex min-[480px]:flex-wrap">
                   <a
                     className="inline-flex min-h-[3.125rem] items-center justify-center gap-[0.6rem] rounded-full border border-lb-ink bg-lb-ink px-[1.6rem] py-[0.8rem] text-[0.92rem] font-medium tracking-[0.02em] text-lb-cream no-underline transition-all hover:-translate-y-0.5 hover:border-lb-bronze-deep hover:bg-lb-bronze-deep"
-                    href={waLink(`Olá, Niic.Beauty! Gostaria de solicitar um orçamento para ${s.name}.`)}
+                    href={waLink(`Olá! Gostaria de solicitar um orçamento para ${s.name}.`)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -114,14 +114,14 @@ export default function Servicos() {
             Cuidados que fazem o resultado <em>durar</em>.
           </h2>
           <p className="max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft">
-            Orientações simples que acompanham toda aplicação — e que você recebe detalhadamente no
+            Orientações simples que acompanham todo atendimento — e que você recebe detalhadamente no
             atendimento.
           </p>
         </Reveal>
         <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4 lg:gap-x-10">
           {cares.map((c, i) => (
             <Reveal as="li" key={c.n} className="grid grid-cols-[3rem_1fr] gap-4 border-t border-lb-ink/15 py-5 lg:grid-cols-1" delay={(i % 2) * 80}>
-              <span className="font-lb-display text-[1.3rem] italic text-lb-bronze">{c.n}</span>
+              <span className="font-lb-display text-[1.3rem] italic text-lb-bronze-deep">{c.n}</span>
               <div>
                 <h3 className="font-lb-display text-[1.1rem] font-medium">{c.title}</h3>
                 <p className="mt-[0.3rem] text-[0.92rem] text-lb-ink-soft">{c.text}</p>
@@ -137,7 +137,7 @@ export default function Servicos() {
             Em dúvida sobre qual técnica? <em>A gente descobre juntas.</em>
           </>
         }
-        text="Envie uma foto dos seus cílios pelo WhatsApp e receba uma indicação personalizada antes de agendar."
+        text="Envie uma mensagem pelo WhatsApp e receba uma indicação personalizada antes de agendar."
       />
     </>
   )

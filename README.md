@@ -68,7 +68,7 @@ O laboratório reúne aplicações com diferentes propósitos, permitindo explor
 | **Sorriso Odonto** 🦷 | Website para uma clínica odontológica. | Design responsivo, componentes e apresentação institucional. |
 | **SaaS Pro** 📊 | Dashboard administrativo. | Organização de interfaces, visualização de informações e estado. |
 | **TechSolutions** 🔧 | Site institucional para uma empresa de assistência técnica. | Componentização, layouts e apresentação de serviços. |
-| **LashBeauty** 💅 | Website para um estúdio de extensão de cílios, com agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
+| **LashBeauty** 💼 | Template de studio profissional com páginas institucionais e agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
 
 Cada aplicação possui suas próprias necessidades de interface e organização. A integração no laboratório busca preservar essas características sem comprometer a consistência estrutural do projeto principal.
 
