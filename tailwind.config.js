@@ -22,6 +22,8 @@ export default {
         body: ['DM Sans', 'sans-serif'],
         'so-heading': ['Outfit', 'Montserrat', 'sans-serif'],
         'so-body': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        'vj-serif': ['Playfair Display', 'Georgia', 'serif'],
+        'vj-sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
       },
       boxShadow: {
         'card': '0 2px 12px rgba(26, 60, 143, 0.08)',
@@ -40,11 +42,26 @@ export default {
           '50%': { transform: 'translateY(-15px)' },
           '100%': { transform: 'translateY(0px)' },
         },
+        'vj-fade-up': {
+          from: { opacity: '0', transform: 'translateY(30px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        'vj-fade-in': {
+          from: { opacity: '0', visibility: 'hidden' },
+          to: { opacity: '1', visibility: 'visible' },
+        },
+        'vj-scale-in': {
+          from: { transform: 'scale(0.9)' },
+          to: { transform: 'scale(1)' },
+        },
       },
       animation: {
         fadeup: 'fadeup 0.6s ease both',
         fadein: 'fadein 0.5s ease both',
         float: 'float 6s ease-in-out infinite',
+        'vj-fade-up': 'vj-fade-up 1s ease forwards',
+        'vj-fade-in': 'vj-fade-in 0.3s ease forwards',
+        'vj-scale-in': 'vj-scale-in 0.3s ease forwards',
       }
     },
   },

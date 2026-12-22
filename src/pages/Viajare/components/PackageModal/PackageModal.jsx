@@ -1,5 +1,4 @@
 import { useEffect } from 'react'
-import './style.css'
 
 function PackageModal({ package: pkg, onClose }) {
   useEffect(() => {
@@ -31,19 +30,19 @@ function PackageModal({ package: pkg, onClose }) {
   }
 
   return (
-    <div className="package-modal" onClick={handleBackdropClick}>
-      <div className="package-modal-content">
-        <button className="package-modal-close-btn" onClick={onClose}>×</button>
-        <img src={pkg.image} alt={pkg.title} className="package-modal-image" />
-        <div className="package-modal-body">
-          <h3 className="package-modal-title">{pkg.title}</h3>
-          <div className="package-modal-info">
-            <span className="package-info-item">📅 {pkg.duration}</span>
-            <span className="package-info-item">👥 2 pessoas</span>
+    <div className="fixed inset-0 bg-black/80 z-[2000] flex items-center justify-center p-8 transition-all duration-300 animate-vj-fade-in" onClick={handleBackdropClick}>
+      <div className="bg-white rounded-lg max-w-[700px] w-full max-h-[90vh] overflow-y-auto relative animate-vj-scale-in">
+        <button className="absolute top-4 right-4 w-10 h-10 bg-white rounded-full flex items-center justify-center text-2xl text-[#4a4a4a] z-10 transition-all duration-300 hover:bg-[#f9f9f9] hover:text-[#1a1a1a]" onClick={onClose}>×</button>
+        <img src={pkg.image} alt={pkg.title} className="w-full h-[300px] object-cover" />
+        <div className="p-10">
+          <h3 className="font-vj-serif text-2xl font-bold mb-4">{pkg.title}</h3>
+          <div className="flex gap-8 mb-6 pb-6 border-b border-[#e0e0e0]">
+            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]">📅 {pkg.duration}</span>
+            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]">👥 2 pessoas</span>
           </div>
-          <p className="package-modal-description">{pkg.fullDescription}</p>
-          <p className="package-modal-price">{pkg.price}</p>
-          <button className="package-modal-button" onClick={handleWhatsAppClick}>
+          <p className="text-[#4a4a4a] leading-[1.8] mb-8">{pkg.fullDescription}</p>
+          <p className="font-vj-serif text-2xl text-[#1a5f57] font-bold mb-6">{pkg.price}</p>
+          <button className="w-full bg-[#1a5f57] text-white p-5 rounded-[4px] font-bold text-[1.125rem] transition-all duration-300 hover:bg-[#134a44]" onClick={handleWhatsAppClick}>
             Reservar via WhatsApp
           </button>
         </div>
