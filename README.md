@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black" alt="React 18">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black" alt="React 19">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/React_Router-DOM-CA4245?style=flat&logo=reactrouter&logoColor=white" alt="React Router DOM">
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
@@ -118,13 +118,13 @@ As tecnologias utilizadas no laboratório permitem desenvolver interfaces modern
 
 ### Front-End
 
-- **React 18** — Biblioteca para construção de interfaces baseadas em componentes.
+- **React 19** — Biblioteca para construção de interfaces baseadas em componentes.
 - **Vite** — Ferramenta de desenvolvimento e build para aplicações web.
 - **React Router DOM** — Gerenciamento de rotas e navegação.
 - **JavaScript ES6+** — Lógica de programação e funcionalidades das aplicações.
 - **HTML5** — Estruturação semântica das páginas.
 - **CSS3** — Estilização, layouts e responsividade.
-- **Tailwind CSS** — Framework utilitário de CSS utilizado em projetos específicos.
+- **Tailwind CSS** — Framework utilitário de CSS utilizado em todos os projetos do laboratório.
 
 ### Estilização e arquitetura
 
@@ -147,20 +147,18 @@ As tecnologias utilizadas no laboratório permitem desenvolver interfaces modern
 
 Um dos principais desafios do React.Lab é integrar aplicações com diferentes estruturas visuais em um mesmo ambiente, reduzindo conflitos entre estilos e preservando a identidade de cada projeto.
 
-### 🎨 Isolamento de CSS
+### 🎨 Estilização com Tailwind CSS
 
-Para minimizar interferências entre as aplicações, o laboratório adota uma abordagem de isolamento baseada em escopos específicos.
+Todos os demos foram migrados para **Tailwind CSS**, com utilitários aplicados diretamente nos componentes JSX. Cada aplicação preserva sua identidade visual por meio de sua própria paleta, tipografia e valores específicos, sem depender de folhas de estilo globais.
 
 **Estratégias utilizadas:**
 
-- **Wrappers exclusivos:** cada aplicação pode utilizar uma classe raiz, como `.viajare-app` ou `.nexcent-app`, para delimitar seus estilos.
-- **Variáveis CSS escopadas:** cores, tipografia e outros valores visuais podem ser definidos dentro do escopo de cada aplicação.
-- **Organização dos estilos:** os arquivos CSS são estruturados para reduzir a dependência de seletores globais.
-- **Tailwind CSS:** quando utilizado, sua configuração pode ser ajustada para atender às necessidades específicas da aplicação.
+- **Utilitários por componente:** cada demo define seus estilos com classes utilitárias do Tailwind.
+- **Temas preservados:** cores, fontes, animações e espaçamentos de cada aplicação são mantidos via valores arbitrários e tokens no `tailwind.config.js`.
+- **Configuração centralizada:** o `tailwind.config.js` concentra o conteúdo escaneado e os tokens compartilhados.
+- **CSS global mínimo:** restam apenas as diretivas do Tailwind e os estilos base em `src/index.css`.
 
-O objetivo é permitir que projetos com temas claros, escuros ou identidades visuais diferentes coexistam com menos conflitos.
-
-> O isolamento depende da implementação dos seletores, dos estilos globais, dos componentes compartilhados e da configuração de cada ferramenta. Wrappers e configurações específicas ajudam a reduzir conflitos, mas não garantem isolamento absoluto por si só.
+> A migração foi feita projeto por projeto, preservando a identidade visual de cada demo e mantendo a estrutura de rotas e componentes.
 
 ### 🧩 Estrutura modular
 
