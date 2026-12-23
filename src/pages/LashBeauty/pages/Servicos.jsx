@@ -46,8 +46,8 @@ export default function Servicos() {
               Soluções para cada <em>necessidade</em>.
             </h1>
             <p className={pageLead}>
-              Quatro caminhos entre o essencial e o completo. Os valores são consultados caso a caso — porque
-              cada projeto é único.
+              Quatro caminhos entre o essencial e o completo. Os valores são consultados caso a caso
+              — porque cada projeto é único.
             </p>
             <p className={`${chip} mt-[1.35rem]`}>Valores sob consulta</p>
           </Reveal>
@@ -63,15 +63,23 @@ export default function Servicos() {
               className="grid gap-6 lg:grid-cols-[1fr_1.1fr] lg:items-center lg:gap-[clamp(2.5rem,5vw,4.5rem)]"
               aria-labelledby={`svc-${s.slug}`}
             >
-              <div className={`relative aspect-[4/3] overflow-hidden rounded-[10px] bg-lb-beige lg:aspect-[4/4.4] ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
+              <div
+                className={`relative aspect-[4/3] overflow-hidden rounded-[10px] bg-lb-beige lg:aspect-[4/4.4] ${i % 2 === 1 ? 'lg:order-2' : ''}`}
+              >
                 <Placeholder src={s.image} alt={s.alt} />
-                <span className="absolute left-4 top-3 font-lb-display text-[1.6rem] italic text-lb-cream [text-shadow:0_2px_14px_rgba(28,23,19,0.5)]" aria-hidden="true">
+                <span
+                  className="absolute left-4 top-3 font-lb-display text-[1.6rem] italic text-lb-cream [text-shadow:0_2px_14px_rgba(28,23,19,0.5)]"
+                  aria-hidden="true"
+                >
                   {String(i + 1).padStart(2, '0')}
                 </span>
               </div>
               <div className="grid content-start gap-[0.9rem]">
                 <p className={eyebrow}>{s.technique}</p>
-                <h2 id={`svc-${s.slug}`} className="font-lb-display text-[clamp(1.7rem,5vw,2.4rem)] font-medium leading-[1.14] text-balance">
+                <h2
+                  id={`svc-${s.slug}`}
+                  className="font-lb-display text-[clamp(1.7rem,5vw,2.4rem)] font-medium leading-[1.14] text-balance"
+                >
                   {s.name}
                 </h2>
                 <p className="max-w-[40rem] text-lb-ink-soft">{s.description}</p>
@@ -80,8 +88,16 @@ export default function Servicos() {
                 </p>
                 <ul className="grid gap-2">
                   {s.indications.map((item) => (
-                    <li key={item} className="flex items-baseline gap-[0.6rem] text-[0.95rem] text-lb-ink-soft">
-                      <IconCheck width={16} height={16} className="flex-none translate-y-[3px] text-lb-bronze" /> {item}
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-[0.6rem] text-[0.95rem] text-lb-ink-soft"
+                    >
+                      <IconCheck
+                        width={16}
+                        height={16}
+                        className="flex-none translate-y-[3px] text-lb-bronze"
+                      />{' '}
+                      {item}
                     </li>
                   ))}
                 </ul>
@@ -110,18 +126,28 @@ export default function Servicos() {
       <section className={`${section} ${container}`} aria-labelledby="care-title">
         <Reveal className="mb-[clamp(2.25rem,5vw,3.5rem)] grid max-w-[46rem] gap-4">
           <p className={eyebrow}>Pós-atendimento</p>
-          <h2 id="care-title" className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep">
+          <h2
+            id="care-title"
+            className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep"
+          >
             Cuidados que fazem o resultado <em>durar</em>.
           </h2>
           <p className="max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft">
-            Orientações simples que acompanham todo atendimento — e que você recebe detalhadamente no
-            atendimento.
+            Orientações simples que acompanham todo atendimento — e que você recebe detalhadamente
+            no atendimento.
           </p>
         </Reveal>
         <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-4 lg:gap-x-10">
           {cares.map((c, i) => (
-            <Reveal as="li" key={c.n} className="grid grid-cols-[3rem_1fr] gap-4 border-t border-lb-ink/15 py-5 lg:grid-cols-1" delay={(i % 2) * 80}>
-              <span className="font-lb-display text-[1.3rem] italic text-lb-bronze-deep">{c.n}</span>
+            <Reveal
+              as="li"
+              key={c.n}
+              className="grid grid-cols-[3rem_1fr] gap-4 border-t border-lb-ink/15 py-5 lg:grid-cols-1"
+              delay={(i % 2) * 80}
+            >
+              <span className="font-lb-display text-[1.3rem] italic text-lb-bronze-deep">
+                {c.n}
+              </span>
               <div>
                 <h3 className="font-lb-display text-[1.1rem] font-medium">{c.title}</h3>
                 <p className="mt-[0.3rem] text-[0.92rem] text-lb-ink-soft">{c.text}</p>

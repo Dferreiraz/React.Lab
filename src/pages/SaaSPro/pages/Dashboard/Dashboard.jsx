@@ -1,17 +1,25 @@
-import { useState } from 'react';
-import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement } from 'chart.js';
-import { Line } from 'react-chartjs-2';
-import { performanceData, revenueByService } from '../../data/mockData';
+import { useState } from 'react'
+import {
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  BarElement,
+  ArcElement,
+} from 'chart.js'
+import { Line } from 'react-chartjs-2'
+import { performanceData, revenueByService } from '../../data/mockData'
 
-ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement);
+ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement)
 
 export default function Dashboard() {
   const [stats] = useState({
     appointments: 24,
     servicesCompleted: 156,
     monthlyRevenue: 12450,
-    clientsServed: 89
-  });
+    clientsServed: 89,
+  })
 
   const lineChartData = {
     labels: performanceData.labels,
@@ -22,33 +30,33 @@ export default function Dashboard() {
         borderColor: '#4CAF50',
         backgroundColor: 'rgba(76, 175, 80, 0.1)',
         tension: 0.4,
-        fill: true
-      }
-    ]
-  };
+        fill: true,
+      },
+    ],
+  }
 
   const chartOptions = {
     responsive: true,
     maintainAspectRatio: false,
     plugins: {
       legend: {
-        display: false
-      }
+        display: false,
+      },
     },
     scales: {
       x: {
         grid: {
-          display: false
-        }
+          display: false,
+        },
       },
       y: {
         beginAtZero: true,
         grid: {
-          color: 'rgba(0, 0, 0, 0.05)'
-        }
-      }
-    }
-  };
+          color: 'rgba(0, 0, 0, 0.05)',
+        },
+      },
+    },
+  }
 
   return (
     <div className="flex flex-col gap-6">
@@ -82,7 +90,9 @@ export default function Dashboard() {
             <h3 className="text-[0.9375rem] font-medium text-[#717171]">Ganhos do Mês</h3>
             <i className="bx bx-dollar text-2xl text-[#4CAF50]"></i>
           </div>
-          <div className="text-[2rem] font-bold text-[#263238] mb-3">R$ {stats.monthlyRevenue.toLocaleString('pt-BR')}</div>
+          <div className="text-[2rem] font-bold text-[#263238] mb-3">
+            R$ {stats.monthlyRevenue.toLocaleString('pt-BR')}
+          </div>
           <div className="inline-flex items-center gap-1 px-3 py-1 rounded-2xl text-[0.8125rem] font-semibold badge-success">
             <i className="bx bx-up-arrow-alt text-base"></i>
             +15%
@@ -126,12 +136,14 @@ export default function Dashboard() {
                     style={{ width: `${item.percentage}%` }}
                   ></div>
                 </div>
-                <div className="w-10 text-right text-sm font-semibold text-[#263238]">{item.percentage}%</div>
+                <div className="w-10 text-right text-sm font-semibold text-[#263238]">
+                  {item.percentage}%
+                </div>
               </div>
             ))}
           </div>
         </div>
       </div>
     </div>
-  );
+  )
 }

@@ -24,7 +24,13 @@ export default function ServiceCard({ service, index = 0 }) {
         <span className="absolute left-[0.85rem] top-[0.65rem] font-lb-display text-[1.35rem] italic text-lb-cream [text-shadow:0_2px_14px_rgba(28,23,19,0.5)]">
           {number}
         </span>
-        <span className={cx(chip, chipDark, 'absolute bottom-[0.65rem] right-[0.65rem] border-transparent bg-lb-ink/70')}>
+        <span
+          className={cx(
+            chip,
+            chipDark,
+            'absolute bottom-[0.65rem] right-[0.65rem] border-transparent bg-lb-ink/70',
+          )}
+        >
           {service.technique}
         </span>
       </Link>

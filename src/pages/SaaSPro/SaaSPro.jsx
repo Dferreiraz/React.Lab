@@ -16,13 +16,20 @@ function AppContent() {
 
   const renderPage = () => {
     switch (currentPage) {
-      case 'dashboard': return <Dashboard />
-      case 'calendario': return <Calendar />
-      case 'servicos': return <Services />
-      case 'ganhos': return <Gains />
-      case 'relatorios': return <Reports />
-      case 'configuracoes': return <Settings />
-      default: return <Dashboard />
+      case 'dashboard':
+        return <Dashboard />
+      case 'calendario':
+        return <Calendar />
+      case 'servicos':
+        return <Services />
+      case 'ganhos':
+        return <Gains />
+      case 'relatorios':
+        return <Reports />
+      case 'configuracoes':
+        return <Settings />
+      default:
+        return <Dashboard />
     }
   }
 
@@ -30,9 +37,7 @@ function AppContent() {
     // O WRAPPER MÁGICO QUE ISOLA TUDO
     <div className="saaspro-app w-full min-h-screen font-['Inter',sans-serif] bg-[#F9FAFB] text-[#263238] leading-[1.6]">
       <SkipLink target="conteudo-saaspro" />
-      <Layout>
-        {renderPage()}
-      </Layout>
+      <Layout>{renderPage()}</Layout>
 
       {isModalOpen('appt') && (
         <Modal modalId="appt" title="Novo Agendamento" onClose={() => closeModal('appt')}>

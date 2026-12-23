@@ -3,5 +3,5 @@ export default function Calendar() {
     <div className="calendar-page">
       <p>Página de Calendário em desenvolvimento...</p>
     </div>
-  );
+  )
 }

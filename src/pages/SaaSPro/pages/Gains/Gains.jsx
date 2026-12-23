@@ -3,5 +3,5 @@ export default function Gains() {
     <div className="gains-page">
       <p>Página de Ganhos em desenvolvimento...</p>
     </div>
-  );
+  )
 }

@@ -3,5 +3,5 @@ export default function Services() {
     <div className="services-page">
       <p>Página de Serviços em desenvolvimento...</p>
     </div>
-  );
+  )
 }

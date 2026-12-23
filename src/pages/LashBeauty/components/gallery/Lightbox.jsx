@@ -29,7 +29,9 @@ export default function Lightbox({ items, index, onNavigate, onClose }) {
       if (e.key === 'ArrowLeft') prev()
       if (e.key === 'ArrowRight') next()
       if (e.key === 'Tab') {
-        const nodes = dialogRef.current?.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])')
+        const nodes = dialogRef.current?.querySelectorAll(
+          'button, [href], [tabindex]:not([tabindex="-1"])',
+        )
         if (!nodes || nodes.length === 0) return
         const list = Array.from(nodes)
         const first = list[0]
@@ -65,11 +67,14 @@ export default function Lightbox({ items, index, onNavigate, onClose }) {
       onTouchEnd={(e) => {
         if (touchX.current === null) return
         const delta = e.changedTouches[0].clientX - touchX.current
-        if (Math.abs(delta) > 48) (delta > 0 ? prev() : next())
+        if (Math.abs(delta) > 48) delta > 0 ? prev() : next()
         touchX.current = null
       }}
     >
-      <figure key={item.id} className="grid max-h-full w-[min(100%,56rem)] animate-lb-fig gap-3 motion-reduce:animate-none">
+      <figure
+        key={item.id}
+        className="grid max-h-full w-[min(100%,56rem)] animate-lb-fig gap-3 motion-reduce:animate-none"
+      >
         <Placeholder
           src={item.src}
           alt={item.alt}
@@ -79,7 +84,9 @@ export default function Lightbox({ items, index, onNavigate, onClose }) {
         <figcaption className="flex items-center justify-between gap-4 text-[0.85rem] text-lb-cream/85">
           <span>
             {item.label}
-            {item.illustrative && <em className="text-[0.75rem] not-italic text-lb-nude/80"> · foto ilustrativa</em>}
+            {item.illustrative && (
+              <em className="text-[0.75rem] not-italic text-lb-nude/80"> · foto ilustrativa</em>
+            )}
           </span>
           <span className="tabular-nums tracking-[0.14em] text-lb-cream/55" aria-hidden="true">
             {index + 1} / {total}

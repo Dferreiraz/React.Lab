@@ -28,7 +28,9 @@ class ErrorBoundary extends Component {
     if (this.state.hasError) {
       return (
         <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 text-center">
-          <h2 className="text-2xl font-bold text-[#f8fafc]">Não foi possível carregar esta página.</h2>
+          <h2 className="text-2xl font-bold text-[#f8fafc]">
+            Não foi possível carregar esta página.
+          </h2>
           <p className="max-w-md text-[#94a3b8]">
             Ocorreu um erro inesperado. Tente recarregar ou voltar para o início.
           </p>

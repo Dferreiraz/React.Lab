@@ -5,28 +5,28 @@ const faqs = [
   {
     question: 'É seguro viajar para o espaço?',
     answer:
-      'Sim. Todas as expedições seguem protocolos de segurança, com treinamento obrigatório, acompanhamento médico e uma equipe especializada durante toda a viagem.'
+      'Sim. Todas as expedições seguem protocolos de segurança, com treinamento obrigatório, acompanhamento médico e uma equipe especializada durante toda a viagem.',
   },
   {
     question: 'O que está incluso no valor da viagem?',
     answer:
-      'Treinamento pré-embarque, hospedagem, alimentação, passeios guiados e seguro de viagem. Experiências extras podem ser contratadas à parte.'
+      'Treinamento pré-embarque, hospedagem, alimentação, passeios guiados e seguro de viagem. Experiências extras podem ser contratadas à parte.',
   },
   {
     question: 'Preciso de treinamento antes do embarque?',
     answer:
-      'Sim. São dois dias de preparação com orientações de segurança, adaptação à ausência de gravidade e simulações práticas.'
+      'Sim. São dois dias de preparação com orientações de segurança, adaptação à ausência de gravidade e simulações práticas.',
   },
   {
     question: 'Qual é a duração média das viagens?',
     answer:
-      'De 3 a 10 dias, conforme o destino escolhido. Cada pacote em nossa seção de destinos informa a duração da experiência.'
+      'De 3 a 10 dias, conforme o destino escolhido. Cada pacote em nossa seção de destinos informa a duração da experiência.',
   },
   {
     question: 'Quais formas de pagamento são aceitas?',
     answer:
-      'Pix, cartão de crédito (com parcelamento) e transferência bancária. As condições aparecem no momento da reserva.'
-  }
+      'Pix, cartão de crédito (com parcelamento) e transferência bancária. As condições aparecem no momento da reserva.',
+  },
 ]
 
 const FAQ = () => {
@@ -37,11 +37,19 @@ const FAQ = () => {
   }
 
   return (
-    <section className="flex flex-col items-center gap-[60px] bg-ct-l-black px-5 py-[60px]" id="faq">
+    <section
+      className="flex flex-col items-center gap-[60px] bg-ct-l-black px-5 py-[60px]"
+      id="faq"
+    >
       <div className="flex flex-col gap-5 items-center text-center">
-        <span className="section-indicator flex gap-2 px-3 py-2.5 text-ct-pink border border-ct-d-gray rounded-[10px] font-ct-title font-bold text-sm">FAQ</span>
+        <span className="section-indicator flex gap-2 px-3 py-2.5 text-ct-pink border border-ct-d-gray rounded-[10px] font-ct-title font-bold text-sm">
+          FAQ
+        </span>
         <h2 className="text-white font-ct-title text-[45px]">Perguntas Frequentes</h2>
-        <p className="text-ct-gray text-[18px] max-w-[572px]">Tem dúvidas sobre como funciona uma viagem espacial? Reunimos aqui as perguntas mais comuns para que você possa se preparar e embarcar com total confiança.</p>
+        <p className="text-ct-gray text-[18px] max-w-[572px]">
+          Tem dúvidas sobre como funciona uma viagem espacial? Reunimos aqui as perguntas mais
+          comuns para que você possa se preparar e embarcar com total confiança.
+        </p>
       </div>
       <div className="flex flex-col gap-2.5 w-full max-w-[1138px]">
         {faqs.map((item, index) => {

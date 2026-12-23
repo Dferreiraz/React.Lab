@@ -25,20 +25,11 @@ function PackageGrid() {
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(350px,1fr))] gap-8 mt-12 max-[768px]:grid-cols-1">
           {packages.map((pkg) => (
-            <PackageCard
-              key={pkg.id}
-              package={pkg}
-              onOpen={handlePackageOpen}
-            />
+            <PackageCard key={pkg.id} package={pkg} onOpen={handlePackageOpen} />
           ))}
         </div>
       </section>
-      {selectedPackage && (
-        <PackageModal
-          package={selectedPackage}
-          onClose={handlePackageClose}
-        />
-      )}
+      {selectedPackage && <PackageModal package={selectedPackage} onClose={handlePackageClose} />}
     </>
   )
 }

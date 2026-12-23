@@ -3,5 +3,5 @@ export function Card({ children, className = '', hover = true, ...props }) {
     <div className={`${hover ? 'card-hover' : ''} ${className}`} {...props}>
       {children}
     </div>
-  );
+  )
 }

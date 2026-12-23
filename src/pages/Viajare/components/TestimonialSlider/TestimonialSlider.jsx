@@ -33,8 +33,12 @@ function TestimonialSlider() {
             {testimonials.map((testimonial) => (
               <div key={testimonial.id} className="min-w-full p-8 text-center">
                 <div className="text-[#ffc107] text-xl mb-6">★★★★★</div>
-                <p className="font-vj-serif text-2xl leading-[1.8] text-[#1a1a1a] mb-8 italic">{testimonial.message}</p>
-                <p className="font-bold text-[1.125rem] text-[#1a1a1a] mb-1">{testimonial.author}</p>
+                <p className="font-vj-serif text-2xl leading-[1.8] text-[#1a1a1a] mb-8 italic">
+                  {testimonial.message}
+                </p>
+                <p className="font-bold text-[1.125rem] text-[#1a1a1a] mb-1">
+                  {testimonial.author}
+                </p>
                 <p className="text-[#777] text-[0.95rem]">{testimonial.location}</p>
               </div>
             ))}

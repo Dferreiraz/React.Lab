@@ -15,7 +15,11 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    sans-serif;
   background-color: #0a0a0f;
   color: #f8fafc;
   line-height: 1.6;
@@ -23,7 +27,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img, svg {
+img,
+svg {
   display: block;
   max-width: 100%;
 }
@@ -40,7 +45,8 @@ button {
   background: none;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -52,7 +58,7 @@ ul, ol {
 
 /* Foco visível e consistente em todos os elementos interativos. */
 *:focus-visible {
-  outline: 2px solid #FF3CAC;
+  outline: 2px solid #ff3cac;
   outline-offset: 3px;
   border-radius: 2px;
 }

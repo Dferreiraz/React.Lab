@@ -6,18 +6,18 @@ function ContactForm() {
     email: '',
     phone: '',
     destination: '',
-    message: ''
+    message: '',
   })
   const [, setFormStatus] = useState({
     submitted: false,
-    error: false
+    error: false,
   })
 
   const handleInputChange = (e) => {
     const { name, value } = e.target
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
-      [name]: value
+      [name]: value,
     }))
   }
 
@@ -38,7 +38,7 @@ function ContactForm() {
       email: '',
       phone: '',
       destination: '',
-      message: ''
+      message: '',
     })
     setTimeout(() => {
       setFormStatus({ submitted: false, error: false })
@@ -46,14 +46,21 @@ function ContactForm() {
   }
 
   return (
-    <section className="py-24 px-8 max-w-[800px] mx-auto max-[768px]:py-16 max-[768px]:px-6" id="contato">
+    <section
+      className="py-24 px-8 max-w-[800px] mx-auto max-[768px]:py-16 max-[768px]:px-6"
+      id="contato"
+    >
       <div className="text-center mb-12">
         <p className="section-label">Entre em Contato</p>
-        <h2 className="section-title text-[1.5em] font-bold">Vamos planejar sua próxima aventura</h2>
+        <h2 className="section-title text-[1.5em] font-bold">
+          Vamos planejar sua próxima aventura
+        </h2>
       </div>
       <form className="grid gap-6" onSubmit={handleSubmit}>
         <div className="flex flex-col gap-2">
-          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-name">Nome completo</label>
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-name">
+            Nome completo
+          </label>
           <input
             type="text"
             className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
@@ -66,7 +73,9 @@ function ContactForm() {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-email">E-mail</label>
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-email">
+            E-mail
+          </label>
           <input
             type="email"
             className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
@@ -79,7 +88,9 @@ function ContactForm() {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-phone">Telefone</label>
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-phone">
+            Telefone
+          </label>
           <input
             type="tel"
             className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
@@ -91,7 +102,12 @@ function ContactForm() {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-destination">Destino de interesse</label>
+          <label
+            className="font-semibold text-[#1a1a1a] text-[0.95rem]"
+            htmlFor="contact-destination"
+          >
+            Destino de interesse
+          </label>
           <input
             type="text"
             className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
@@ -103,7 +119,9 @@ function ContactForm() {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-message">Mensagem</label>
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-message">
+            Mensagem
+          </label>
           <textarea
             className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)] resize-y min-h-[150px]"
             id="contact-message"
@@ -114,7 +132,10 @@ function ContactForm() {
             placeholder="Conte-nos mais sobre sua viagem dos sonhos..."
           />
         </div>
-        <button type="submit" className="bg-[#1a5f57] text-white p-5 rounded-[4px] font-bold text-[1.125rem] transition-all duration-300 mt-4 border-none cursor-pointer hover:bg-[#134a44] hover:-translate-y-0.5">
+        <button
+          type="submit"
+          className="bg-[#1a5f57] text-white p-5 rounded-[4px] font-bold text-[1.125rem] transition-all duration-300 mt-4 border-none cursor-pointer hover:bg-[#134a44] hover:-translate-y-0.5"
+        >
           Enviar mensagem
         </button>
       </form>

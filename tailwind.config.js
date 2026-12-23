@@ -1,10 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,jsx}",
-    "./src/pages/LashBeauty/**/*.{js,jsx}",
-  ],
+  content: ['./index.html', './src/**/*.{js,jsx}', './src/pages/LashBeauty/**/*.{js,jsx}'],
   theme: {
     extend: {
       colors: {
@@ -40,14 +36,21 @@ export default {
         'so-heading': ['Outfit', 'Montserrat', 'sans-serif'],
         'so-body': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
         'vj-serif': ['Playfair Display', 'Georgia', 'serif'],
-        'vj-sans': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        'vj-sans': [
+          'Inter',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'Roboto',
+          'sans-serif',
+        ],
         'ct-title': ['Alexandria', 'sans-serif'],
         'ct-body': ['Inter', 'sans-serif'],
         'lb-display': ['"Playfair Display"', 'Georgia', 'serif'],
         'lb-body': ['Inter', '"Helvetica Neue"', 'Arial', 'sans-serif'],
       },
       boxShadow: {
-        'card': '0 2px 12px rgba(26, 60, 143, 0.08)',
+        card: '0 2px 12px rgba(26, 60, 143, 0.08)',
       },
       backgroundImage: {
         'lb-grain':
@@ -108,7 +111,7 @@ export default {
         'lb-gallery': 'lb-gallery 0.5s cubic-bezier(0.22,0.61,0.28,1) both',
         'lb-fade': 'lb-fade 0.3s cubic-bezier(0.22,0.61,0.28,1) both',
         'lb-fig': 'lb-fig 0.45s cubic-bezier(0.22,0.61,0.28,1) both',
-      }
+      },
     },
   },
   plugins: [],

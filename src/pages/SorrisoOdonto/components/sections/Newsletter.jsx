@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Button } from '../common/Button';
-import { Send } from 'lucide-react';
+import { Button } from '../common/Button'
+import { Send } from 'lucide-react'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
@@ -19,7 +19,10 @@ export function Newsletter() {
       setFeedback({ type: 'error', message: 'Informe um e-mail válido.' })
       return
     }
-    setFeedback({ type: 'success', message: 'Inscrição confirmada! Em breve você receberá novidades.' })
+    setFeedback({
+      type: 'success',
+      message: 'Inscrição confirmada! Em breve você receberá novidades.',
+    })
     setName('')
     setEmail('')
   }
@@ -27,11 +30,19 @@ export function Newsletter() {
   return (
     <section className="bg-[#F1F5F9] py-12 border-b border-[#E2E8F0]" id="contato">
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 w-full flex flex-col items-center text-center min-[992px]:flex-row min-[992px]:justify-between min-[992px]:text-left">
-        <h3 className="text-2xl mb-6 text-[#0F172A] max-w-[400px] min-[992px]:mb-0 font-so-heading font-semibold leading-[1.2]">Receba novidades e dicas de saúde bucal</h3>
+        <h3 className="text-2xl mb-6 text-[#0F172A] max-w-[400px] min-[992px]:mb-0 font-so-heading font-semibold leading-[1.2]">
+          Receba novidades e dicas de saúde bucal
+        </h3>
         <div className="w-full max-w-[700px]">
-          <form className="flex flex-col w-full gap-4 min-[576px]:flex-row" onSubmit={handleSubmit} noValidate>
+          <form
+            className="flex flex-col w-full gap-4 min-[576px]:flex-row"
+            onSubmit={handleSubmit}
+            noValidate
+          >
             <div className="flex-1">
-              <label htmlFor="nl-nome" className="sr-only">Seu nome completo</label>
+              <label htmlFor="nl-nome" className="sr-only">
+                Seu nome completo
+              </label>
               <input
                 id="nl-nome"
                 type="text"
@@ -47,7 +58,9 @@ export function Newsletter() {
               />
             </div>
             <div className="flex-1">
-              <label htmlFor="nl-email" className="sr-only">Seu e-mail</label>
+              <label htmlFor="nl-email" className="sr-only">
+                Seu e-mail
+              </label>
               <input
                 id="nl-email"
                 type="email"
@@ -77,5 +90,5 @@ export function Newsletter() {
         </div>
       </div>
     </section>
-  );
+  )
 }

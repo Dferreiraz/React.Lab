@@ -1,59 +1,62 @@
-import { useState, useCallback, useEffect } from 'react';
-import { AppContext } from './appContext';
+import { useState, useCallback, useEffect } from 'react'
+import { AppContext } from './appContext'
 
 export function AppProvider({ children }) {
-  const [currentPage, setCurrentPage] = useState('dashboard');
-  const [openModals, setOpenModals] = useState(new Set());
-  const [toasts, setToasts] = useState([]);
+  const [currentPage, setCurrentPage] = useState('dashboard')
+  const [openModals, setOpenModals] = useState(new Set())
+  const [toasts, setToasts] = useState([])
   const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('darkMode');
-    return saved ? JSON.parse(saved) : false;
-  });
+    const saved = localStorage.getItem('darkMode')
+    return saved ? JSON.parse(saved) : false
+  })
 
   useEffect(() => {
-    localStorage.setItem('darkMode', JSON.stringify(darkMode));
+    localStorage.setItem('darkMode', JSON.stringify(darkMode))
     if (darkMode) {
-      document.documentElement.classList.add('dark-mode');
+      document.documentElement.classList.add('dark-mode')
     } else {
-      document.documentElement.classList.remove('dark-mode');
+      document.documentElement.classList.remove('dark-mode')
     }
-  }, [darkMode]);
+  }, [darkMode])
 
   const navigate = useCallback((page) => {
-    setCurrentPage(page);
-  }, []);
+    setCurrentPage(page)
+  }, [])
 
   const openModal = useCallback((modalId) => {
-    setOpenModals(prev => new Set([...prev, modalId]));
-  }, []);
+    setOpenModals((prev) => new Set([...prev, modalId]))
+  }, [])
 
   const closeModal = useCallback((modalId) => {
-    setOpenModals(prev => {
-      const next = new Set(prev);
-      next.delete(modalId);
-      return next;
-    });
-  }, []);
+    setOpenModals((prev) => {
+      const next = new Set(prev)
+      next.delete(modalId)
+      return next
+    })
+  }, [])
 
-  const isModalOpen = useCallback((modalId) => {
-    return openModals.has(modalId);
-  }, [openModals]);
+  const isModalOpen = useCallback(
+    (modalId) => {
+      return openModals.has(modalId)
+    },
+    [openModals],
+  )
 
   const addToast = useCallback((message, type = 'info') => {
-    const id = Date.now();
-    setToasts(prev => [...prev, { id, message, type }]);
+    const id = Date.now()
+    setToasts((prev) => [...prev, { id, message, type }])
     setTimeout(() => {
-      setToasts(prev => prev.filter(t => t.id !== id));
-    }, 3200);
-  }, []);
+      setToasts((prev) => prev.filter((t) => t.id !== id))
+    }, 3200)
+  }, [])
 
   const removeToast = useCallback((id) => {
-    setToasts(prev => prev.filter(t => t.id !== id));
-  }, []);
+    setToasts((prev) => prev.filter((t) => t.id !== id))
+  }, [])
 
   const toggleDarkMode = useCallback(() => {
-    setDarkMode(prev => !prev);
-  }, []);
+    setDarkMode((prev) => !prev)
+  }, [])
 
   const value = {
     currentPage,
@@ -66,12 +69,8 @@ export function AppProvider({ children }) {
     addToast,
     removeToast,
     darkMode,
-    toggleDarkMode
-  };
+    toggleDarkMode,
+  }
 
-  return (
-    <AppContext.Provider value={value}>
-      {children}
-    </AppContext.Provider>
-  );
+  return <AppContext.Provider value={value}>{children}</AppContext.Provider>
 }

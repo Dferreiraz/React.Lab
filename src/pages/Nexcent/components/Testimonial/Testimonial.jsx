@@ -1,11 +1,11 @@
-import TimSmith from '../../assets/images/tim-smith.svg';
+import TimSmith from '../../assets/images/tim-smith.svg'
 
-import logoCliente1 from '../../assets/images/Logo-Cliente.svg';
-import logoCliente2 from '../../assets/images/Logo-Cliente2.svg';
-import logoCliente3 from '../../assets/images/Logo-Cliente3.svg';
-import logoCliente4 from '../../assets/images/Logo-Cliente4.svg';
-import logoCliente5 from '../../assets/images/Logo-Cliente5.svg';
-import logoCliente6 from '../../assets/images/Logo-Cliente6.svg';
+import logoCliente1 from '../../assets/images/Logo-Cliente.svg'
+import logoCliente2 from '../../assets/images/Logo-Cliente2.svg'
+import logoCliente3 from '../../assets/images/Logo-Cliente3.svg'
+import logoCliente4 from '../../assets/images/Logo-Cliente4.svg'
+import logoCliente5 from '../../assets/images/Logo-Cliente5.svg'
+import logoCliente6 from '../../assets/images/Logo-Cliente6.svg'
 
 const clientLogos = [
   logoCliente1,
@@ -13,8 +13,8 @@ const clientLogos = [
   logoCliente3,
   logoCliente4,
   logoCliente5,
-  logoCliente6
-];
+  logoCliente6,
+]
 
 export const Testimonial = () => {
   return (
@@ -29,10 +29,14 @@ export const Testimonial = () => {
         </div>
         <div className="flex-1">
           <p className="text-base leading-[1.8] mb-8 text-[#717171]">
-            A parceria com a Nexcent transformou a forma como enxergamos nosso produto. O time entendeu o nosso contexto, propôs soluções claras e entregou com consistência. Hoje temos uma base sólida para crescer com tranquilidade.
+            A parceria com a Nexcent transformou a forma como enxergamos nosso produto. O time
+            entendeu o nosso contexto, propôs soluções claras e entregou com consistência. Hoje
+            temos uma base sólida para crescer com tranquilidade.
           </p>
           <div>
-            <h4 className="text-xl text-[#4CAF50] mb-1 font-semibold leading-[1.2]">Marina Alves</h4>
+            <h4 className="text-xl text-[#4CAF50] mb-1 font-semibold leading-[1.2]">
+              Marina Alves
+            </h4>
             <p className="text-sm text-[#89939E] mb-10">Associação Esportiva Nacional</p>
           </div>
           <div className="flex items-center justify-between flex-wrap gap-5 max-[968px]:flex-col max-[968px]:items-start">
@@ -46,12 +50,15 @@ export const Testimonial = () => {
                 />
               ))}
             </div>
-            <a href="#contato" className="text-[#4CAF50] font-semibold text-base flex items-center gap-2 transition-all duration-300 hover:gap-3">
+            <a
+              href="#contato"
+              className="text-[#4CAF50] font-semibold text-base flex items-center gap-2 transition-all duration-300 hover:gap-3"
+            >
               Conheça todos os clientes <span>→</span>
             </a>
           </div>
         </div>
       </div>
     </section>
-  );
-};
+  )
+}

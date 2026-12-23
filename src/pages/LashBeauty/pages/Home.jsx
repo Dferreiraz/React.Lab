@@ -61,7 +61,8 @@ function Hero() {
           </div>
           <ul className="mt-7 grid gap-[0.55rem] border-t border-lb-ink/10 pt-5">
             <li className="flex items-center gap-[0.6rem] text-[0.86rem] text-lb-ink-soft">
-              <IconPin width={17} height={17} className="flex-none text-lb-bronze" /> Atendimento em {brand.city}
+              <IconPin width={17} height={17} className="flex-none text-lb-bronze" /> Atendimento em{' '}
+              {brand.city}
             </li>
             <li className="flex items-center gap-[0.6rem] text-[0.86rem] text-lb-ink-soft">
               <IconClock width={17} height={17} className="flex-none text-lb-bronze" />
@@ -70,11 +71,20 @@ function Hero() {
           </ul>
         </Reveal>
 
-        <Reveal className="relative z-0 order-1 before:absolute before:inset-0 before:-z-10 before:translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-[''] lg:order-2" delay={140}>
+        <Reveal
+          className="relative z-0 order-1 before:absolute before:inset-0 before:-z-10 before:translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-[''] lg:order-2"
+          delay={140}
+        >
           <div className="aspect-[4/5] max-h-[72vh] overflow-hidden rounded-[10px] bg-lb-beige lg:aspect-[3/3.6] lg:max-h-[76vh]">
             <Placeholder src={images.hero} alt="Ambiente do studio com iluminação natural" />
           </div>
-          <p className={cx(chip, chipDark, 'absolute bottom-[0.9rem] left-[0.9rem] border-transparent bg-lb-ink/80')}>
+          <p
+            className={cx(
+              chip,
+              chipDark,
+              'absolute bottom-[0.9rem] left-[0.9rem] border-transparent bg-lb-ink/80',
+            )}
+          >
             <IconLash width={20} height={20} /> Atendimento sob medida
           </p>
         </Reveal>
@@ -87,10 +97,16 @@ function Hero() {
 function IndexStrip() {
   const words = ['Consultoria', 'Atendimento', 'Sessões premium', 'Pacotes', 'Presencial e online']
   return (
-    <div className="mt-[clamp(4.25rem,9vw,8rem)] overflow-hidden border-y border-lb-ink/15 py-[1.1rem]" aria-hidden="true">
+    <div
+      className="mt-[clamp(4.25rem,9vw,8rem)] overflow-hidden border-y border-lb-ink/15 py-[1.1rem]"
+      aria-hidden="true"
+    >
       <div className={`${container} flex flex-wrap items-center gap-x-[1.4rem] gap-y-[0.4rem]`}>
         {words.map((w) => (
-          <span key={w} className="inline-flex items-center gap-[1.4rem] whitespace-nowrap font-lb-display text-[clamp(1rem,3vw,1.2rem)] italic text-lb-ink-soft">
+          <span
+            key={w}
+            className="inline-flex items-center gap-[1.4rem] whitespace-nowrap font-lb-display text-[clamp(1rem,3vw,1.2rem)] italic text-lb-ink-soft"
+          >
             {w} <IconLash className="flex-none text-lb-bronze" width={26} height={16} />
           </span>
         ))}
@@ -132,9 +148,18 @@ function Creed() {
       />
       <div className="border-b border-lb-ink/15">
         {pillars.map((p, i) => (
-          <Reveal key={p.n} className="grid grid-cols-[3.4rem_1fr] gap-x-4 gap-y-[0.4rem] border-t border-lb-ink/15 py-[1.6rem] lg:grid-cols-[4.5rem_1fr_1.15fr] lg:items-baseline lg:gap-x-8 lg:py-[2.1rem]" delay={i * 90}>
-            <span className="row-span-2 font-lb-display text-[1.4rem] italic text-lb-bronze-deep lg:row-span-1">{p.n}</span>
-            <h3 className="font-lb-display text-[clamp(1.2rem,3.6vw,1.5rem)] font-medium" id={i === 0 ? 'creed-title' : undefined}>
+          <Reveal
+            key={p.n}
+            className="grid grid-cols-[3.4rem_1fr] gap-x-4 gap-y-[0.4rem] border-t border-lb-ink/15 py-[1.6rem] lg:grid-cols-[4.5rem_1fr_1.15fr] lg:items-baseline lg:gap-x-8 lg:py-[2.1rem]"
+            delay={i * 90}
+          >
+            <span className="row-span-2 font-lb-display text-[1.4rem] italic text-lb-bronze-deep lg:row-span-1">
+              {p.n}
+            </span>
+            <h3
+              className="font-lb-display text-[clamp(1.2rem,3.6vw,1.5rem)] font-medium"
+              id={i === 0 ? 'creed-title' : undefined}
+            >
               {p.title}
             </h3>
             <p className="max-w-[34rem] text-[0.95rem] text-lb-ink-soft">{p.text}</p>
@@ -147,7 +172,11 @@ function Creed() {
 
 function ServicesPreview() {
   return (
-    <section className={`${section} ${container}`} id="servicos-home" aria-labelledby="servicos-home-title">
+    <section
+      className={`${section} ${container}`}
+      id="servicos-home"
+      aria-labelledby="servicos-home-title"
+    >
       <div className="grid gap-4 md:grid-cols-[1fr_auto] md:items-end">
         <SectionTitle
           eyebrow="Serviços"
@@ -159,14 +188,21 @@ function ServicesPreview() {
           lead="Do primeiro diagnóstico ao pacote completo: quatro caminhos para chegar ao que combina com você. Valores sob consulta — cada projeto é único."
         />
         <Reveal delay={120} className="mb-[clamp(2.25rem,5vw,3.5rem)]">
-          <Link to="/lash-beauty/servicos" className="inline-flex items-center gap-[0.55rem] text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-lb-bronze-deep transition-all hover:gap-[0.85rem]">
+          <Link
+            to="/lash-beauty/servicos"
+            className="inline-flex items-center gap-[0.55rem] text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-lb-bronze-deep transition-all hover:gap-[0.85rem]"
+          >
             Conhecer os serviços <IconArrow width={16} height={16} />
           </Link>
         </Reveal>
       </div>
       <div className="grid gap-x-[clamp(1rem,3vw,2rem)] gap-y-[clamp(1.5rem,4vw,2.5rem)] md:grid-cols-2 lg:grid-cols-12">
         {services.map((s, i) => (
-          <Reveal key={s.id} delay={(i % 2) * 90} className={i === 0 || i === 3 ? 'lg:col-span-7' : 'lg:col-span-5'}>
+          <Reveal
+            key={s.id}
+            delay={(i % 2) * 90}
+            className={i === 0 || i === 3 ? 'lg:col-span-7' : 'lg:col-span-5'}
+          >
             <ServiceCard service={s} index={i} wide={i === 0 || i === 3} />
           </Reveal>
         ))}
@@ -177,24 +213,34 @@ function ServicesPreview() {
 
 function AboutPreview() {
   return (
-    <section className={`${section} ${container}`} id="sobre-home" aria-labelledby="about-home-title">
+    <section
+      className={`${section} ${container}`}
+      id="sobre-home"
+      aria-labelledby="about-home-title"
+    >
       <div className="grid gap-[clamp(2.25rem,6vw,4rem)] md:grid-cols-[5fr_6fr] md:items-center">
         <Reveal className="relative z-0 before:absolute before:inset-0 before:-z-10 before:-translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-['']">
           <div className="aspect-[4/5] overflow-hidden rounded-[10px] bg-lb-beige">
             <Placeholder src={images.equipe} alt="Equipe do studio em atendimento" />
           </div>
-          <p className="absolute -bottom-[1.4rem] -right-[0.35rem] select-none font-lb-display text-[clamp(3.2rem,12vw,5rem)] italic leading-none text-lb-nude opacity-90 [-webkit-text-stroke:1px_#6e5233]" aria-hidden="true">
+          <p
+            className="absolute -bottom-[1.4rem] -right-[0.35rem] select-none font-lb-display text-[clamp(3.2rem,12vw,5rem)] italic leading-none text-lb-nude opacity-90 [-webkit-text-stroke:1px_#6e5233]"
+            aria-hidden="true"
+          >
             Studio
           </p>
         </Reveal>
         <Reveal delay={120} className="grid content-start gap-4">
           <p className={eyebrow}>Sobre</p>
-          <h2 id="about-home-title" className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep">
+          <h2
+            id="about-home-title"
+            className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep"
+          >
             Uma equipe dedicada, o cuidado por trás do <em>Studio</em>.
           </h2>
           <p className="max-w-[36rem] text-lb-ink-soft">
-            Cada atendimento é um encontro: você chega, é ouvido e sai com um plano desenhado para
-            o seu caso — e só para ele. É esse cuidado, do primeiro contato à entrega, que define o
+            Cada atendimento é um encontro: você chega, é ouvido e sai com um plano desenhado para o
+            seu caso — e só para ele. É esse cuidado, do primeiro contato à entrega, que define o
             trabalho do Studio.
           </p>
           <Button to="/lash-beauty/sobre" variant="ghost" className="mt-3 justify-self-start">
@@ -238,7 +284,10 @@ function ContactPreview() {
       <div className="grid gap-[clamp(2.25rem,6vw,4rem)] md:grid-cols-2 md:items-start">
         <Reveal className="grid content-start gap-4">
           <p className={eyebrow}>Contato</p>
-          <h2 id="contact-home-title" className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep">
+          <h2
+            id="contact-home-title"
+            className="font-lb-display text-[clamp(1.9rem,5.4vw,3rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance [&_em]:italic [&_em]:text-lb-bronze-deep"
+          >
             Vamos planejar o seu <em>próximo projeto</em>?
           </h2>
           <p className="max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft">
@@ -260,7 +309,12 @@ function ContactPreview() {
               <IconWa width={18} height={18} className="text-lb-bronze" /> WhatsApp
             </dt>
             <dd className="text-[1.05rem]">
-              <a className="border-b border-lb-ink/15 no-underline transition-colors hover:border-lb-bronze hover:text-lb-bronze-deep" href={waLink()} target="_blank" rel="noopener noreferrer">
+              <a
+                className="border-b border-lb-ink/15 no-underline transition-colors hover:border-lb-bronze hover:text-lb-bronze-deep"
+                href={waLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {contact.whatsappDisplay}
               </a>
             </dd>
@@ -270,7 +324,12 @@ function ContactPreview() {
               <IconIg width={18} height={18} className="text-lb-bronze" /> Instagram
             </dt>
             <dd className="text-[1.05rem]">
-              <a className="border-b border-lb-ink/15 no-underline transition-colors hover:border-lb-bronze hover:text-lb-bronze-deep" href={contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+              <a
+                className="border-b border-lb-ink/15 no-underline transition-colors hover:border-lb-bronze hover:text-lb-bronze-deep"
+                href={contact.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {contact.instagramHandle}
               </a>
             </dd>
@@ -282,9 +341,14 @@ function ContactPreview() {
             <dd>
               <ul className="mt-[0.35rem] grid gap-[0.4rem]">
                 {weeklyHours.map((row) => (
-                  <li key={row.label} className="flex justify-between gap-4 text-[0.9rem] text-lb-ink-soft">
+                  <li
+                    key={row.label}
+                    className="flex justify-between gap-4 text-[0.9rem] text-lb-ink-soft"
+                  >
                     <span>{row.label}</span>
-                    <strong className="font-medium tabular-nums text-lb-ink">{formatHoursRange(row)}</strong>
+                    <strong className="font-medium tabular-nums text-lb-ink">
+                      {formatHoursRange(row)}
+                    </strong>
                   </li>
                 ))}
               </ul>
@@ -296,7 +360,9 @@ function ContactPreview() {
             </dt>
             <dd className="text-[1.05rem]">
               {brand.city}
-              <span className="mt-[0.3rem] block text-[0.8rem] text-lb-ink-soft">Endereço informado no momento do agendamento</span>
+              <span className="mt-[0.3rem] block text-[0.8rem] text-lb-ink-soft">
+                Endereço informado no momento do agendamento
+              </span>
             </dd>
           </div>
         </Reveal>

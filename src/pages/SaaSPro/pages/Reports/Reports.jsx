@@ -3,5 +3,5 @@ export default function Reports() {
     <div className="reports-page">
       <p>Página de Relatórios em desenvolvimento...</p>
     </div>
-  );
+  )
 }

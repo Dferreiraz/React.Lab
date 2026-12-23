@@ -42,14 +42,24 @@ export default function Gallery() {
           lead="Cada projeto é conduzido de forma individual. Explore os trabalhos por categoria e toque para ver de perto."
         />
         <Reveal delay={100}>
-          <p className="flex max-w-[34rem] items-baseline gap-[0.6rem] text-[0.82rem] text-lb-ink-soft" role="note">
-            <span className="h-[7px] w-[7px] flex-none -translate-y-px rounded-full bg-lb-bronze" aria-hidden="true" />
-            Fotos ilustrativas de referência — o portfólio oficial com os registros reais está chegando.
+          <p
+            className="flex max-w-[34rem] items-baseline gap-[0.6rem] text-[0.82rem] text-lb-ink-soft"
+            role="note"
+          >
+            <span
+              className="h-[7px] w-[7px] flex-none -translate-y-px rounded-full bg-lb-bronze"
+              aria-hidden="true"
+            />
+            Fotos ilustrativas de referência — o portfólio oficial com os registros reais está
+            chegando.
           </p>
         </Reveal>
       </div>
 
-      <Reveal className="mb-6 mt-5 flex gap-2 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" delay={60}>
+      <Reveal
+        className="mb-6 mt-5 flex gap-2 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        delay={60}
+      >
         <p className="sr-only">Filtrar fotos por técnica</p>
         {galleryCategories.map((cat) => (
           <button
@@ -69,7 +79,10 @@ export default function Gallery() {
       </Reveal>
 
       {/* key={filter} remontar o grid dá um fade sutil a cada troca de filtro */}
-      <ul className="grid grid-cols-2 gap-[0.65rem] md:grid-cols-3 md:gap-[0.9rem] lg:grid-cols-4 lg:gap-[1.1rem] lg:[grid-auto-flow:dense]" key={filter}>
+      <ul
+        className="grid grid-cols-2 gap-[0.65rem] md:grid-cols-3 md:gap-[0.9rem] lg:grid-cols-4 lg:gap-[1.1rem] lg:[grid-auto-flow:dense]"
+        key={filter}
+      >
         {visible.map((item, i) => (
           <li
             key={item.id}
@@ -91,7 +104,9 @@ export default function Gallery() {
               >
                 <span className="gallery-item-label">{item.label}</span>
                 {item.illustrative && (
-                  <span className="flex-none text-[0.62rem] uppercase tracking-[0.12em] text-lb-nude">ilustrativa</span>
+                  <span className="flex-none text-[0.62rem] uppercase tracking-[0.12em] text-lb-nude">
+                    ilustrativa
+                  </span>
                 )}
               </span>
             </button>

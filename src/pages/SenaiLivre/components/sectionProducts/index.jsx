@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Card } from "../utils/card"
-import axios from "axios"
+import { Card } from '../utils/card'
+import axios from 'axios'
 
 export const SectionProducts = () => {
   const [products, setProducts] = useState([])
@@ -9,8 +9,9 @@ export const SectionProducts = () => {
 
   useEffect(() => {
     let active = true
-    axios.get("https://fakestoreapi.com/products", { timeout: 10000 })
-      .then(res => {
+    axios
+      .get('https://fakestoreapi.com/products', { timeout: 10000 })
+      .then((res) => {
         if (!active) return
         setProducts(res.data)
         setStatus('success')
@@ -18,7 +19,9 @@ export const SectionProducts = () => {
       .catch(() => {
         if (active) setStatus('error')
       })
-    return () => { active = false }
+    return () => {
+      active = false
+    }
   }, [attempt])
 
   return (
@@ -41,7 +44,10 @@ export const SectionProducts = () => {
             </p>
             <button
               type="button"
-              onClick={() => { setStatus('loading'); setAttempt((a) => a + 1) }}
+              onClick={() => {
+                setStatus('loading')
+                setAttempt((a) => a + 1)
+              }}
               className="rounded-[10px] bg-[#e30613] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#b30510]"
             >
               Tentar novamente

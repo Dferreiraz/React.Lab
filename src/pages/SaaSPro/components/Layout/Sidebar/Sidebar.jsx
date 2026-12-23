@@ -1,4 +1,4 @@
-import { useApp } from '../../../context/appContext';
+import { useApp } from '../../../context/appContext'
 
 const menuItems = [
   { id: 'dashboard', label: 'Dashboard', icon: 'bx-home-alt-2' },
@@ -6,11 +6,11 @@ const menuItems = [
   { id: 'servicos', label: 'Serviços', icon: 'bx-briefcase-alt' },
   { id: 'ganhos', label: 'Ganhos', icon: 'bx-dollar' },
   { id: 'relatorios', label: 'Relatórios', icon: 'bx-bar-chart-alt-2' },
-  { id: 'configuracoes', label: 'Configurações', icon: 'bx-cog' }
-];
+  { id: 'configuracoes', label: 'Configurações', icon: 'bx-cog' },
+]
 
 export default function Sidebar() {
-  const { currentPage, navigate } = useApp();
+  const { currentPage, navigate } = useApp()
 
   return (
     <aside className="fixed left-0 top-0 bottom-0 w-[260px] bg-white shadow-[0_2px_4px_rgba(171,190,209,0.2)] flex flex-col z-[100] transition-transform duration-300 max-[768px]:-translate-x-full">
@@ -54,5 +54,5 @@ export default function Sidebar() {
         </div>
       </div>
     </aside>
-  );
+  )
 }

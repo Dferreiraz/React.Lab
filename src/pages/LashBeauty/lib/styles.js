@@ -3,8 +3,7 @@
 
 export const cx = (...classes) => classes.filter(Boolean).join(' ')
 
-export const container =
-  'mx-auto w-full max-w-[72.5rem] px-[clamp(1.25rem,4.5vw,2.5rem)]'
+export const container = 'mx-auto w-full max-w-[72.5rem] px-[clamp(1.25rem,4.5vw,2.5rem)]'
 
 export const section = 'py-[clamp(4.25rem,9vw,8rem)]'
 
@@ -29,8 +28,7 @@ export const chipDark = 'border-lb-cream/15 text-lb-nude'
 
 export const field = 'grid gap-2'
 
-export const fieldLabel =
-  'text-[0.78rem] font-semibold uppercase tracking-[0.1em] text-lb-ink-soft'
+export const fieldLabel = 'text-[0.78rem] font-semibold uppercase tracking-[0.1em] text-lb-ink-soft'
 
 export const input =
   'min-h-[3.25rem] w-full rounded-[5px] border border-lb-ink/15 bg-lb-paper px-4 py-3 text-base text-lb-ink transition focus:border-lb-bronze focus:outline-none focus:ring-[3px] focus:ring-lb-bronze/20 aria-[invalid=true]:border-lb-error'
@@ -45,5 +43,4 @@ export const pageHero =
 export const pageTitle =
   'mt-4 max-w-[22ch] font-lb-display text-[clamp(2rem,7.4vw,3.4rem)] font-medium leading-[1.14] [&_em]:italic [&_em]:text-lb-bronze-deep'
 
-export const pageLead =
-  'mt-4 max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft'
+export const pageLead = 'mt-4 max-w-[38rem] text-[clamp(1rem,2.6vw,1.125rem)] text-lb-ink-soft'

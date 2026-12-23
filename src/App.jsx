@@ -19,17 +19,17 @@ function App() {
     <ErrorBoundary>
       <Suspense fallback={<p className="p-10 text-center text-[#94a3b8]">Carregando…</p>}>
         <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/viajare" element={<Viajare />} />
-        <Route path="/nexcent" element={<Nexcent />} />
-        <Route path="/agency-web" element={<AgencyWeb />} />
-        <Route path="/senai-livre" element={<SenaiLivre />} />
-        <Route path="/consulta-cep" element={<ConsultaCep />} />
-        <Route path="/sorriso-odonto" element={<SorrisoOdonto />} />
-        <Route path="/saas-pro" element={<SaaSPro />} />
-        <Route path="/techsolutions" element={<TechSolutions />} />
-        <Route path="/cosmo-trip" element={<CosmoTrip />} />
-        <Route path="/lash-beauty/*" element={<LashBeauty />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/viajare" element={<Viajare />} />
+          <Route path="/nexcent" element={<Nexcent />} />
+          <Route path="/agency-web" element={<AgencyWeb />} />
+          <Route path="/senai-livre" element={<SenaiLivre />} />
+          <Route path="/consulta-cep" element={<ConsultaCep />} />
+          <Route path="/sorriso-odonto" element={<SorrisoOdonto />} />
+          <Route path="/saas-pro" element={<SaaSPro />} />
+          <Route path="/techsolutions" element={<TechSolutions />} />
+          <Route path="/cosmo-trip" element={<CosmoTrip />} />
+          <Route path="/lash-beauty/*" element={<LashBeauty />} />
         </Routes>
       </Suspense>
     </ErrorBoundary>

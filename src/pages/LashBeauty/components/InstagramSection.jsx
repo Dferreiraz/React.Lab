@@ -28,7 +28,9 @@ export default function InstagramSection() {
           <Button href={contact.instagramUrl} variant="ghost">
             <IconIg /> Ver Instagram
           </Button>
-          <p className="font-lb-display text-[1.15rem] italic text-lb-bronze-deep">{contact.instagramHandle}</p>
+          <p className="font-lb-display text-[1.15rem] italic text-lb-bronze-deep">
+            {contact.instagramHandle}
+          </p>
         </Reveal>
       </div>
 

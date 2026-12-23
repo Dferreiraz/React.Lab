@@ -3,13 +3,13 @@ const variantClasses = {
   secondary: 'bg-[#3B7CF6] text-white enabled:hover:bg-[#3367d6]',
   ghost: 'bg-transparent text-[#717171] enabled:hover:bg-[#F3F4F6] enabled:hover:text-[#263238]',
   danger: 'bg-[#f44336] text-white enabled:hover:bg-[#e53935]',
-};
+}
 
 const sizeClasses = {
   small: 'px-4 py-2 text-sm',
   medium: 'px-6 py-3 text-base',
   large: 'px-8 py-4 text-[1.125rem]',
-};
+}
 
 export default function Button({
   children,
@@ -19,7 +19,7 @@ export default function Button({
   type = 'button',
   className = '',
   icon,
-  disabled = false
+  disabled = false,
 }) {
   return (
     <button
@@ -31,5 +31,5 @@ export default function Button({
       {icon && <i className={`bx ${icon}`}></i>}
       {children}
     </button>
-  );
+  )
 }

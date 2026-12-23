@@ -1,26 +1,26 @@
-import { useState, useEffect } from 'react';
-import { X, Smartphone } from 'lucide-react';
+import { useState, useEffect } from 'react'
+import { X, Smartphone } from 'lucide-react'
 
 export default function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false)
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 30);
-    };
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+      setIsScrolled(window.scrollY > 30)
+    }
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
 
   // Travar o scroll do body quando o menu mobile estiver aberto
   useEffect(() => {
     if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden'
     } else {
-      document.body.style.overflow = '';
+      document.body.style.overflow = ''
     }
-  }, [isMobileMenuOpen]);
+  }, [isMobileMenuOpen])
 
   useEffect(() => {
     if (!isMobileMenuOpen) return undefined
@@ -34,17 +34,20 @@ export default function Header() {
     { name: 'Serviços', href: '#servicos' },
     { name: 'Sobre', href: '#sobre' },
     { name: 'Contato', href: '#contato' },
-  ];
+  ]
 
   return (
-    <header 
+    <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/97 backdrop-blur-md border-b border-border ${
         isScrolled ? 'shadow-md' : ''
       }`}
     >
       <nav className="flex items-center justify-between px-6 max-w-[1200px] mx-auto h-16">
         {/* Logo */}
-        <a href="#top" className="font-heading text-lg font-bold text-primary tracking-tight whitespace-nowrap flex-shrink-0">
+        <a
+          href="#top"
+          className="font-heading text-lg font-bold text-primary tracking-tight whitespace-nowrap flex-shrink-0"
+        >
           Tech<span className="text-accent">Solutions</span>
         </a>
 
@@ -52,8 +55,8 @@ export default function Header() {
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <li key={link.name}>
-              <a 
-                href={link.href} 
+              <a
+                href={link.href}
                 className="text-[14px] font-medium text-text-muted hover:text-primary transition-colors relative group"
               >
                 {link.name}
@@ -62,9 +65,9 @@ export default function Header() {
             </li>
           ))}
           <li>
-            <a 
+            <a
               href="#contato"
-  className="bg-primary text-white px-5 py-2.5 rounded-md text-[13.5px] font-semibold hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2"
+              className="bg-primary text-white px-5 py-2.5 rounded-md text-[13.5px] font-semibold hover:bg-primary-dark hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2"
             >
               <Smartphone size={16} />
               SOLICITAR ORÇAMENTO
@@ -73,32 +76,39 @@ export default function Header() {
         </ul>
 
         {/* Mobile Hamburger */}
-        <button 
+        <button
           className="md:hidden flex flex-col gap-1.5 cursor-pointer p-1.5 z-[1001]"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label={isMobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
           aria-expanded={isMobileMenuOpen}
           aria-controls="tech-mobile-menu"
         >
-          <span className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-          <span className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'opacity-0' : ''}`} />
-          <span className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+          <span
+            className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`}
+          />
+          <span
+            className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'opacity-0' : ''}`}
+          />
+          <span
+            className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? '-rotate-45 -translate-y-2' : ''}`}
+          />
         </button>
       </nav>
 
       {/* Mobile Menu Overlay */}
-      <div id="tech-mobile-menu" className={`fixed inset-0 bg-white z-[1000] flex flex-col items-center justify-center gap-0 p-6 pt-24 transition-transform duration-300 md:hidden ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`} aria-hidden={!isMobileMenuOpen}>
-        <button 
-          className="absolute top-6 right-6 p-2"
-          onClick={() => setIsMobileMenuOpen(false)}
-        >
+      <div
+        id="tech-mobile-menu"
+        className={`fixed inset-0 bg-white z-[1000] flex flex-col items-center justify-center gap-0 p-6 pt-24 transition-transform duration-300 md:hidden ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}
+        aria-hidden={!isMobileMenuOpen}
+      >
+        <button className="absolute top-6 right-6 p-2" onClick={() => setIsMobileMenuOpen(false)}>
           <X size={28} className="text-text" />
         </button>
         <ul className="flex flex-col w-full text-center">
           {navLinks.map((link) => (
             <li key={link.name} className="w-full border-b border-border">
-              <a 
-                href={link.href} 
+              <a
+                href={link.href}
                 className="block py-4 text-lg font-medium text-text hover:text-primary"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -107,9 +117,9 @@ export default function Header() {
             </li>
           ))}
           <li className="mt-4">
-            <a 
+            <a
               href="#contato"
-  className="block w-full bg-primary text-white text-center py-3.5 rounded-md text-base font-semibold"
+              className="block w-full bg-primary text-white text-center py-3.5 rounded-md text-base font-semibold"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               SOLICITAR ORÇAMENTO
@@ -118,5 +128,5 @@ export default function Header() {
         </ul>
       </div>
     </header>
-  );
+  )
 }

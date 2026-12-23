@@ -9,45 +9,49 @@ const experiences = [
   {
     id: 1,
     title: 'Praia e Relaxamento',
-    description: 'Destinos paradisíacos com águas cristalinas e areias brancas para você relaxar e recarregar as energias.',
+    description:
+      'Destinos paradisíacos com águas cristalinas e areias brancas para você relaxar e recarregar as energias.',
     image: experiencia1,
-    type: 'praia'
+    type: 'praia',
   },
   {
     id: 2,
     title: 'Aventura',
-    description: 'Trilhas, escaladas, rafting e muito mais para os amantes de adrenalina e natureza.',
+    description:
+      'Trilhas, escaladas, rafting e muito mais para os amantes de adrenalina e natureza.',
     image: experiencia2,
-    type: 'aventura'
+    type: 'aventura',
   },
   {
     id: 3,
     title: 'Natureza',
     description: 'Conecte-se com a natureza em destinos preservados e cenários de tirar o fôlego.',
     image: experiencia3,
-    type: 'natureza'
+    type: 'natureza',
   },
   {
     id: 4,
     title: 'Cultura',
-    description: 'Descubra histórias, museus, gastronomia local e tradições únicas ao redor do mundo.',
+    description:
+      'Descubra histórias, museus, gastronomia local e tradições únicas ao redor do mundo.',
     image: experiencia4,
-    type: 'cultura'
+    type: 'cultura',
   },
   {
     id: 5,
     title: 'Família',
-    description: 'Roteiros pensados para toda a família, com diversão e conforto para todas as idades.',
+    description:
+      'Roteiros pensados para toda a família, com diversão e conforto para todas as idades.',
     image: experiencia5,
-    type: 'familia'
+    type: 'familia',
   },
   {
     id: 6,
     title: 'Lua de Mel',
     description: 'Destinos românticos e experiências exclusivas para celebrar o amor.',
     image: experiencia6,
-    type: 'romantica'
-  }
+    type: 'romantica',
+  },
 ]
 
 export default experiences

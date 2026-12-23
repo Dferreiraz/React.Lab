@@ -2,7 +2,7 @@ const stats = [
   { number: '15+', label: 'Anos de Experiência' },
   { number: '10k+', label: 'Pacientes Atendidos' },
   { number: '25+', label: 'Especialistas' },
-  { number: '98%', label: 'Satisfação' }
+  { number: '98%', label: 'Satisfação' },
 ]
 
 export const StatsBanner = () => {
@@ -12,8 +12,12 @@ export const StatsBanner = () => {
         <div className="grid grid-cols-1 gap-10 text-center min-[576px]:grid-cols-2 min-[992px]:grid-cols-4">
           {stats.map((stat, index) => (
             <div key={index}>
-              <div className="text-5xl font-bold mb-2 text-white font-so-heading leading-none">{stat.number}</div>
-              <div className="text-sm opacity-90 max-w-[200px] mx-auto leading-[1.4]">{stat.label}</div>
+              <div className="text-5xl font-bold mb-2 text-white font-so-heading leading-none">
+                {stat.number}
+              </div>
+              <div className="text-sm opacity-90 max-w-[200px] mx-auto leading-[1.4]">
+                {stat.label}
+              </div>
             </div>
           ))}
         </div>

@@ -64,36 +64,36 @@ Além do desenvolvimento individual de cada aplicação, o laboratório busca tr
 
 O laboratório reúne aplicações com diferentes propósitos, permitindo explorar conceitos e funcionalidades específicas do desenvolvimento Front-End.
 
-| Projeto | Descrição | Conceitos principais |
-|---|---|---|
-| **Viajare** ✈️ | Landing page para uma agência de turismo. | Layout responsivo, componentes e identidade visual. |
-| **Nexcent** 💼 | Landing page para uma solução empresarial/SaaS. | Componentização, seções reutilizáveis e CSS. |
-| **AgencyWeb** 🏢 | Site institucional para uma agência de tecnologia. | Estrutura de páginas, navegação e apresentação de serviços. |
-| **SenaiLivre** 🛒 | Projeto de e-commerce. | Interfaces comerciais, organização de produtos e componentes. |
-| **Consulta de CEP** 📍 | Aplicação para consulta de endereços por CEP. | Consumo de API, requisições HTTP e tratamento de dados. |
-| **Sorriso Odonto** 🦷 | Website para uma clínica odontológica. | Design responsivo, componentes e apresentação institucional. |
-| **SaaS Pro** 📊 | Dashboard administrativo. | Organização de interfaces, visualização de informações e estado. |
-| **TechSolutions** 🔧 | Site institucional para uma empresa de assistência técnica. | Componentização, layouts e apresentação de serviços. |
-| **CosmoTrip** 🚀 | Landing page de uma agência de turismo espacial. | Componentização, FAQ acessível, Tailwind CSS e otimização de assets. |
-| **LashBeauty** 💼 | Template de studio profissional com páginas institucionais e agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
+| Projeto                | Descrição                                                                              | Conceitos principais                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Viajare** ✈️         | Landing page para uma agência de turismo.                                              | Layout responsivo, componentes e identidade visual.                     |
+| **Nexcent** 💼         | Landing page para uma solução empresarial/SaaS.                                        | Componentização, seções reutilizáveis e CSS.                            |
+| **AgencyWeb** 🏢       | Site institucional para uma agência de tecnologia.                                     | Estrutura de páginas, navegação e apresentação de serviços.             |
+| **SenaiLivre** 🛒      | Projeto de e-commerce.                                                                 | Interfaces comerciais, organização de produtos e componentes.           |
+| **Consulta de CEP** 📍 | Aplicação para consulta de endereços por CEP.                                          | Consumo de API, requisições HTTP e tratamento de dados.                 |
+| **Sorriso Odonto** 🦷  | Website para uma clínica odontológica.                                                 | Design responsivo, componentes e apresentação institucional.            |
+| **SaaS Pro** 📊        | Dashboard administrativo.                                                              | Organização de interfaces, visualização de informações e estado.        |
+| **TechSolutions** 🔧   | Site institucional para uma empresa de assistência técnica.                            | Componentização, layouts e apresentação de serviços.                    |
+| **CosmoTrip** 🚀       | Landing page de uma agência de turismo espacial.                                       | Componentização, FAQ acessível, Tailwind CSS e otimização de assets.    |
+| **LashBeauty** 💼      | Template de studio profissional com páginas institucionais e agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
 
 Cada aplicação possui suas próprias necessidades de interface e organização. A integração no laboratório busca preservar essas características sem comprometer a consistência estrutural do projeto principal.
 
 ## 📸 Demonstração
 
-| Projeto | Rota | Desktop | Mobile |
-|---|---|---|---|
-| Home (Hub) | / | <img src="docs/screenshots/home.png" width="360"> | <img src="docs/screenshots/home-mobile.png" width="150"> |
-| Viajare | /viajare | <img src="docs/screenshots/viajare.png" width="360"> | <img src="docs/screenshots/viajare-mobile.png" width="150"> |
-| Nexcent | /nexcent | <img src="docs/screenshots/nexcent.png" width="360"> | <img src="docs/screenshots/nexcent-mobile.png" width="150"> |
-| AgencyWeb | /agency-web | <img src="docs/screenshots/agency-web.png" width="360"> | <img src="docs/screenshots/agency-web-mobile.png" width="150"> |
-| SenaiLivre | /senai-livre | <img src="docs/screenshots/senai-livre.png" width="360"> | <img src="docs/screenshots/senai-livre-mobile.png" width="150"> |
-| Consulta de CEP | /consulta-cep | <img src="docs/screenshots/consulta-cep.png" width="360"> | <img src="docs/screenshots/consulta-cep-mobile.png" width="150"> |
-| Sorriso Odonto | /sorriso-odonto | <img src="docs/screenshots/sorriso-odonto.png" width="360"> | <img src="docs/screenshots/sorriso-odonto-mobile.png" width="150"> |
-| SaaS Pro | /saas-pro | <img src="docs/screenshots/saas-pro.png" width="360"> | <img src="docs/screenshots/saas-pro-mobile.png" width="150"> |
-| TechSolutions | /techsolutions | <img src="docs/screenshots/techsolutions.png" width="360"> | <img src="docs/screenshots/techsolutions-mobile.png" width="150"> |
-| CosmoTrip | /cosmo-trip | <img src="docs/screenshots/cosmo-trip.png" width="360"> | <img src="docs/screenshots/cosmo-trip-mobile.png" width="150"> |
-| LashBeauty | /lash-beauty | <img src="docs/screenshots/lash-beauty.png" width="360"> | <img src="docs/screenshots/lash-beauty-mobile.png" width="150"> |
+| Projeto         | Rota            | Desktop                                                     | Mobile                                                             |
+| --------------- | --------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+| Home (Hub)      | /               | <img src="docs/screenshots/home.png" width="360">           | <img src="docs/screenshots/home-mobile.png" width="150">           |
+| Viajare         | /viajare        | <img src="docs/screenshots/viajare.png" width="360">        | <img src="docs/screenshots/viajare-mobile.png" width="150">        |
+| Nexcent         | /nexcent        | <img src="docs/screenshots/nexcent.png" width="360">        | <img src="docs/screenshots/nexcent-mobile.png" width="150">        |
+| AgencyWeb       | /agency-web     | <img src="docs/screenshots/agency-web.png" width="360">     | <img src="docs/screenshots/agency-web-mobile.png" width="150">     |
+| SenaiLivre      | /senai-livre    | <img src="docs/screenshots/senai-livre.png" width="360">    | <img src="docs/screenshots/senai-livre-mobile.png" width="150">    |
+| Consulta de CEP | /consulta-cep   | <img src="docs/screenshots/consulta-cep.png" width="360">   | <img src="docs/screenshots/consulta-cep-mobile.png" width="150">   |
+| Sorriso Odonto  | /sorriso-odonto | <img src="docs/screenshots/sorriso-odonto.png" width="360"> | <img src="docs/screenshots/sorriso-odonto-mobile.png" width="150"> |
+| SaaS Pro        | /saas-pro       | <img src="docs/screenshots/saas-pro.png" width="360">       | <img src="docs/screenshots/saas-pro-mobile.png" width="150">       |
+| TechSolutions   | /techsolutions  | <img src="docs/screenshots/techsolutions.png" width="360">  | <img src="docs/screenshots/techsolutions-mobile.png" width="150">  |
+| CosmoTrip       | /cosmo-trip     | <img src="docs/screenshots/cosmo-trip.png" width="360">     | <img src="docs/screenshots/cosmo-trip-mobile.png" width="150">     |
+| LashBeauty      | /lash-beauty    | <img src="docs/screenshots/lash-beauty.png" width="360">    | <img src="docs/screenshots/lash-beauty-mobile.png" width="150">    |
 
 ---
 
@@ -243,27 +243,27 @@ Acesse o endereço indicado pelo terminal para visualizar o laboratório e naveg
 React.Lab/
 +-- .github/workflows/ci.yml
 +-- public/
-�   +-- favicon.svg
+�   +-- favicon.svg
 +-- docs/
-�   +-- projects.md           # resumo de cada demo
-�   +-- screenshots/          # capturas desktop/mobile dos 11 demos
+�   +-- projects.md           # resumo de cada demo
+�   +-- screenshots/          # capturas desktop/mobile dos 11 demos
 +-- src/
-�   +-- components/           # Header, Footer, ProjectCard, SkipLink, ErrorBoundary
-�   +-- pages/
-�   �   +-- Home/             # hub dos projetos
-�   �   +-- AgencyWeb/
-�   �   +-- ConsultaCep/
-�   �   +-- CosmoTrip/
-�   �   +-- LashBeauty/
-�   �   +-- Nexcent/
-�   �   +-- SaaSPro/
-�   �   +-- SenaiLivre/
-�   �   +-- SorrisoOdonto/
-�   �   +-- TechSolutions/
-�   �   +-- Viajare/
-�   +-- App.jsx               # rotas (todas com lazy loading)
-�   +-- main.jsx
-�   +-- index.css
+�   +-- components/           # Header, Footer, ProjectCard, SkipLink, ErrorBoundary
+�   +-- pages/
+�   �   +-- Home/             # hub dos projetos
+�   �   +-- AgencyWeb/
+�   �   +-- ConsultaCep/
+�   �   +-- CosmoTrip/
+�   �   +-- LashBeauty/
+�   �   +-- Nexcent/
+�   �   +-- SaaSPro/
+�   �   +-- SenaiLivre/
+�   �   +-- SorrisoOdonto/
+�   �   +-- TechSolutions/
+�   �   +-- Viajare/
+�   +-- App.jsx               # rotas (todas com lazy loading)
+�   +-- main.jsx
+�   +-- index.css
 +-- index.html
 +-- package.json
 +-- tailwind.config.js
@@ -271,7 +271,8 @@ React.Lab/
 +-- vercel.json               # rewrite SPA do deploy
 ```
 
-> Cada pasta em `src/pages/` � uma aplica��o autocontida, com componentes, dados e assets pr�prios.
+> Cada pasta em `src/pages/` � uma aplica��o autocontida, com componentes, dados e assets pr�prios.
+
 ---
 
 ## 🔮 Evolução do laboratório

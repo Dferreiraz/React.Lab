@@ -48,7 +48,13 @@ export function Reveal({ as: Tag = 'div', className = '', delay = 0, children, .
 }
 
 /** Cabeçalho padrão das seções: eyebrow + título (com <em>) + apoio. */
-export function SectionTitle({ eyebrow: eyebrowText, title, lead, as: Tag = 'h2', className = '' }) {
+export function SectionTitle({
+  eyebrow: eyebrowText,
+  title,
+  lead,
+  as: Tag = 'h2',
+  className = '',
+}) {
   return (
     <Reveal className={cx('mb-[clamp(2.25rem,5vw,3.5rem)] grid max-w-[46rem] gap-4', className)}>
       {eyebrowText && <p className={eyebrow}>{eyebrowText}</p>}
@@ -61,8 +67,7 @@ export function SectionTitle({ eyebrow: eyebrowText, title, lead, as: Tag = 'h2'
 const buttonVariants = {
   solid:
     'border-lb-ink bg-lb-ink text-lb-cream hover:border-lb-bronze-deep hover:bg-lb-bronze-deep hover:text-lb-cream',
-  ghost:
-    'border-lb-ink bg-transparent text-lb-ink hover:bg-lb-ink hover:text-lb-cream',
+  ghost: 'border-lb-ink bg-transparent text-lb-ink hover:bg-lb-ink hover:text-lb-cream',
   light:
     'border-lb-cream bg-lb-cream text-lb-ink hover:border-lb-nude hover:bg-lb-nude hover:text-lb-ink',
   'light-ghost':
@@ -118,7 +123,10 @@ export function BookingCTA({
   text = 'Escolha o melhor dia, envie sua mensagem e o Studio confirma seu horário pelo WhatsApp — simples assim.',
 }) {
   return (
-    <section className="relative overflow-hidden bg-lb-ink text-lb-cream" aria-labelledby="cta-band-title">
+    <section
+      className="relative overflow-hidden bg-lb-ink text-lb-cream"
+      aria-labelledby="cta-band-title"
+    >
       <IconLash
         className="absolute right-[-2rem] top-1/2 hidden h-auto w-80 -translate-y-1/2 -rotate-[8deg] text-lb-bronze opacity-[0.22] md:block"
         width={180}

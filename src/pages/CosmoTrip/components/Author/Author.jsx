@@ -10,7 +10,7 @@ function Author() {
         Desenvolvido por Davi Ferreira
       </a>
     </footer>
-  );
+  )
 }
 
-export default Author;
+export default Author
