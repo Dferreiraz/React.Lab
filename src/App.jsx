@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Home from './pages/Home/Home.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
+import BackToHubButton from './components/BackToHubButton.jsx'
 
 const Viajare = lazy(() => import('./pages/Viajare/Viajare.jsx'))
 const Nexcent = lazy(() => import('./pages/Nexcent/Nexcent.jsx'))
@@ -17,6 +18,7 @@ const LashBeauty = lazy(() => import('./pages/LashBeauty/LashBeauty.jsx'))
 function App() {
   return (
     <ErrorBoundary>
+      <BackToHubButton />
       <Suspense fallback={<p className="p-10 text-center text-[#94a3b8]">Carregando…</p>}>
         <Routes>
           <Route path="/" element={<Home />} />
