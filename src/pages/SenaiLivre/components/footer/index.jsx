@@ -1,3 +1,5 @@
+import { ArrowUpRight } from 'lucide-react'
+
 export const Footer = () => {
   return (
     <footer className="bg-[#e30616] px-[35px] py-[15px] flex justify-center max-[768px]:p-5">
@@ -9,7 +11,7 @@ export const Footer = () => {
           rel="noopener noreferrer"
           className="text-base font-semibold text-white no-underline transition-opacity duration-300 ease-in-out hover:opacity-80 hover:underline"
         >
-          Documentação da Fake Store API ↗
+          Documentação da Fake Store API <ArrowUpRight size={16} className="inline-block" aria-hidden="true" />
         </a>
       </nav>
     </footer>

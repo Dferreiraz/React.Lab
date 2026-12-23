@@ -1,5 +1,6 @@
 import axios from 'axios'
 import { useState } from 'react'
+import { Search } from 'lucide-react'
 
 const Card = () => {
   const [cep, setCep] = useState("")
@@ -44,8 +45,9 @@ const Card = () => {
 
   return (
     <div className="bg-black/30 p-[30px] rounded-2xl shadow-[0_0_25px_rgba(0,0,0,0.3)] w-[90%] max-w-[400px] text-center">
-      <h1 className="mb-5 text-[1.8rem] font-bold">🔍 Consulta de CEP</h1>
+      <h1 className="mb-5 flex items-center justify-center gap-2 text-[1.8rem] font-bold"><Search size={28} aria-hidden="true" /> Consulta de CEP</h1>
       <form onSubmit={buscarCEP} className="flex flex-col gap-3">
+        <label htmlFor="input_cep" className="sr-only">Digite o CEP</label>
         <input
           type="text"
           id="input_cep"

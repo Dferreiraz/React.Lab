@@ -5,7 +5,7 @@ import service4 from '../../assets/images/service-4.svg';
 
 export function Services() {
   return (
-    <section className="grid grid-cols-[repeat(4,max-content)] justify-center gap-[25px] px-5 py-[30px] border-b-[0.7px] border-[#C4C4C4] max-w-[1200px] mx-auto max-[884px]:grid-cols-[repeat(2,max-content)] max-[884px]:gap-y-[50px] max-[884px]:gap-x-[90px] max-[480px]:grid-cols-1 max-[480px]:justify-items-center">
+    <section id="servicos" className="grid grid-cols-[repeat(4,max-content)] justify-center gap-[25px] px-5 py-[30px] border-b-[0.7px] border-[#C4C4C4] max-w-[1200px] mx-auto max-[884px]:grid-cols-[repeat(2,max-content)] max-[884px]:gap-y-[50px] max-[884px]:gap-x-[90px] max-[480px]:grid-cols-1 max-[480px]:justify-items-center">
       <div className="flex items-center gap-[15px] max-[480px]:justify-center">
         <img src={service1} alt="Imagem sobre página" />
         <div>

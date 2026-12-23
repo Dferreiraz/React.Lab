@@ -7,7 +7,7 @@ import aboutService3 from '../../assets/images/about-service-3.webp';
 
 export function Details() {
   return (
-    <section className="flex flex-col gap-20 items-center px-5 py-20">
+    <section id="sobre" className="flex flex-col gap-20 items-center px-5 py-20">
       <div className="flex flex-col gap-[30px] text-center">
         <h2 className="text-[30px] font-['Poppins',sans-serif] font-semibold max-[884px]:max-w-[458px] max-[480px]:max-w-[360px] max-[480px]:text-[25px]">Design, tecnologia e estratégia em um só lugar.</h2>
         <p className="font-['Poppins',sans-serif] text-base text-[#969696] max-w-[665px] w-full mx-auto max-[884px]:max-w-[450px] max-[480px]:max-w-[360px]">Da concepção ao lançamento, cuidamos de cada etapa do seu produto digital com método e atenção aos detalhes.</p>

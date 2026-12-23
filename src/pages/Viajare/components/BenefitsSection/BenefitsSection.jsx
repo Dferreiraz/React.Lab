@@ -1,7 +1,9 @@
+import { Target, Trophy, Gem } from 'lucide-react'
+
 function BenefitsSection() {
   const benefits = [
     {
-      icon: '🎯',
+      icon: <Target size={32} aria-hidden="true" />,
       title: 'Atendimento Personalizado',
       description: 'Cada viagem é única. Criamos roteiros sob medida para atender suas expectativas e desejos.'
     },
@@ -11,12 +13,12 @@ function BenefitsSection() {
       description: 'Estamos com você antes, durante e depois da viagem. Suporte completo em qualquer horário.'
     },
     {
-      icon: '🏆',
+      icon: <Trophy size={32} aria-hidden="true" />,
       title: 'Experiência Comprovada',
       description: 'Mais de 10 anos criando memórias inesquecíveis para milhares de viajantes.'
     },
     {
-      icon: '💎',
+      icon: <Gem size={32} aria-hidden="true" />,
       title: 'Parcerias Exclusivas',
       description: 'Acesso a hotéis, passeios e experiências exclusivas que você não encontra em outros lugares.'
     }

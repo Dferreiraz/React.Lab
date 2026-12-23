@@ -1,3 +1,5 @@
+import finalCtaImg from '../../assets/final-cta.webp'
+
 function FinalCta() {
   const handleWhatsAppClick = () => {
     const message = encodeURIComponent('Olá! Gostaria de saber mais sobre os pacotes de viagem.')
@@ -8,7 +10,7 @@ function FinalCta() {
   return (
     <section
       className="py-32 px-8 text-center text-white bg-[#1a5f57] bg-center bg-cover bg-fixed"
-      style={{ backgroundImage: "linear-gradient(rgba(26, 95, 87, 0.9), rgba(26, 95, 87, 0.9)), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=80')" }}
+      style={{ backgroundImage: `linear-gradient(rgba(26, 95, 87, 0.9), rgba(26, 95, 87, 0.9)), url('${finalCtaImg}')` }}
     >
       <div className="max-w-[800px] mx-auto">
         <h2 className="font-vj-serif text-[clamp(2rem,4vw,3rem)] font-bold mb-6">Seu próximo destino pode começar hoje.</h2>

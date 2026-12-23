@@ -21,15 +21,15 @@ export const Clients = () => {
     <section className="py-20">
       <div className="max-w-[1200px] mx-auto px-5">
         <div className="max-w-[600px] mx-auto mb-10 text-center">
-          <h2 className="text-[36px] mb-[10px] text-[#4D4D4D] font-semibold leading-[1.2]">Our Clients</h2>
-          <p>We have been working with some Fortune 500+ clients</p>
+          <h2 className="text-[36px] mb-[10px] text-[#4D4D4D] font-semibold leading-[1.2]">Nossos clientes</h2>
+          <p>Já trabalhamos com empresas de diversos portes</p>
         </div>
         <div className="flex justify-between items-center flex-wrap gap-5">
           {clients.map((logo, index) => (
             <img
               key={index}
               src={logo}
-              alt={`Client Logo ${index + 1}`}
+              alt={`Logo do cliente ${index + 1}`}
               className="max-h-10 object-contain"
             />
           ))}

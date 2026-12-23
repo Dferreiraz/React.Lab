@@ -1,4 +1,4 @@
-import { useApp } from '../../../context/AppContext';
+import { useApp } from '../../../context/appContext';
 
 export default function Topbar({ title }) {
   const { darkMode, toggleDarkMode } = useApp();

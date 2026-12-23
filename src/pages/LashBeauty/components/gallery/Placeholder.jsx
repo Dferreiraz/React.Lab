@@ -1,10 +1,23 @@
 import { cx } from '../../lib/styles'
 
 /**
- * Placeholder de imagem — ocupa o lugar da foto real até que ela
- * seja enviada, mantendo as dimensões do container.
+ * Mídia do projeto: renderiza a imagem real quando `src` é informado
+ * (com proporção preservada via object-cover/contain) e mantém um
+ * placeholder textual para quando a foto ainda não existe.
  */
-export default function Placeholder({ description, className = '' }) {
+export default function Placeholder({ src, alt, description, className = '', fit = 'cover' }) {
+  if (src) {
+    const fitClass = fit === 'contain' ? 'object-contain' : 'object-cover'
+    return (
+      <img
+        src={src}
+        alt={alt || description || ''}
+        loading="lazy"
+        className={cx('h-full w-full', fitClass, className)}
+      />
+    )
+  }
+
   return (
     <div
       className={cx(

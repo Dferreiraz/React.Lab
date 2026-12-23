@@ -8,16 +8,16 @@ export const Header = () => {
           <img src={logo} alt="Nexcent Logo" />
         </div>
         <nav>
-          <a href="#home" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Home</a>
-          <a href="#service" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Service</a>
-          <a href="#feature" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Feature</a>
-          <a href="#product" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Product</a>
-          <a href="#testimonial" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Testimonial</a>
-          <a href="#faq" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">FAQ</a>
+          <a href="#home" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Início</a>
+          <a href="#servicos" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Serviços</a>
+          <a href="#produto" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Recursos</a>
+          <a href="#produto" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Produto</a>
+          <a href="#depoimentos" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">Depoimentos</a>
+          <a href="#contato" className="mx-[15px] text-[#263238] font-medium transition-all duration-300 hover:text-[#4CAF50]">FAQ</a>
         </nav>
         <div className="flex items-center gap-[10px]">
-          <a href="#login" className="text-[#4CAF50] font-medium px-7 py-[14px]">Login</a>
-          <a href="#signup" className="inline-block px-7 py-[14px] rounded-[4px] text-base font-medium cursor-pointer border-none text-center bg-[#4CAF50] text-white hover:bg-[#3e8e41]">Sign up</a>
+          <a href="#contato" className="text-[#4CAF50] font-medium px-7 py-[14px]">Entrar</a>
+          <a href="#contato" className="inline-block px-7 py-[14px] rounded-[4px] text-base font-medium cursor-pointer border-none text-center bg-[#4CAF50] text-white hover:bg-[#3e8e41]">Cadastre-se</a>
         </div>
       </div>
     </header>

@@ -12,8 +12,9 @@ export const brand = {
 }
 
 export const contact = {
-  whatsappNumber: '5511997190338',
-  whatsappDisplay: '+55 11 99719-0338',
+  // Dados de exemplo do template: substitua pelos reais.
+  whatsappNumber: '5500000000000',
+  whatsappDisplay: '(00) 00000-0000',
   instagramHandle: '@studio',
   instagramUrl: 'https://www.instagram.com/',
 }

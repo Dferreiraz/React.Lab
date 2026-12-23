@@ -10,10 +10,12 @@ import { CTA } from './components/CTA/CTA.jsx';
 import { Footer } from './components/Footer/Footer.jsx';
 import rafiki from './assets/images/rafiki.svg';
 import pana from './assets/images/pana.svg';
+import SkipLink from '../../components/SkipLink';
 
 function Nexcent() {
   return (
     <div id="top" className="w-full min-h-screen font-['Inter',sans-serif] text-[#717171] bg-white leading-[1.6]">
+      <SkipLink target="home" />
       <Header />
       <Hero />
       <Clients />

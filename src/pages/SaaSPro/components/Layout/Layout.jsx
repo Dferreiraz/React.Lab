@@ -18,7 +18,7 @@ export default function Layout({ children }) {
     <div className="flex min-h-screen">
       <Sidebar />
       <Topbar title={title} />
-      <main className="ml-[260px] mt-16 flex-1 px-8 py-6 bg-[#F9FAFB] min-h-[calc(100vh-64px)] max-[768px]:ml-0 max-[768px]:p-4">
+      <main id="conteudo-saaspro" tabIndex={-1} className="ml-[260px] mt-16 flex-1 px-8 py-6 bg-[#F9FAFB] min-h-[calc(100vh-64px)] max-[768px]:ml-0 max-[768px]:p-4">
         {children}
       </main>
     </div>

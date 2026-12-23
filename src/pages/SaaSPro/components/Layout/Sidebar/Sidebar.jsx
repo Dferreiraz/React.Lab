@@ -1,4 +1,4 @@
-import { useApp } from '../../../context/AppContext';
+import { useApp } from '../../../context/appContext';
 
 const menuItems = [
   { id: 'dashboard', label: 'Dashboard', icon: 'bx-home-alt-2' },

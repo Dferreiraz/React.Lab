@@ -237,49 +237,41 @@ Acesse o endereço indicado pelo terminal para visualizar o laboratório e naveg
 
 ---
 
-## 📂 Estrutura do projeto
-
-A estrutura abaixo é uma representação conceitual de uma possível organização modular do laboratório. Os diretórios e arquivos reais devem corresponder à implementação atual do repositório.
+## ?? Estrutura do projeto
 
 ```text
 React.Lab/
-│
-├── public/
-│
-├── src/
-│   ├── assets/
-│   │
-│   ├── components/
-│   │
-│   ├── layouts/
-│   │
-│   ├── pages/
-│   │
-│   ├── projects/
-│   │   ├── viajare/
-│   │   ├── nexcent/
-│   │   ├── agency-web/
-│   │   ├── senai-livre/
-│   │   ├── consulta-cep/
-│   │   ├── sorriso-odonto/
-│   │   ├── saas-pro/
-│   │   └── tech-solutions/
-│   │
-│   ├── routes/
-│   │
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
-├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-└── README.md
++-- .github/workflows/ci.yml
++-- public/
+�   +-- favicon.svg
++-- docs/
+�   +-- projects.md           # resumo de cada demo
+�   +-- screenshots/          # capturas desktop/mobile dos 11 demos
++-- src/
+�   +-- components/           # Header, Footer, ProjectCard, SkipLink, ErrorBoundary
+�   +-- pages/
+�   �   +-- Home/             # hub dos projetos
+�   �   +-- AgencyWeb/
+�   �   +-- ConsultaCep/
+�   �   +-- CosmoTrip/
+�   �   +-- LashBeauty/
+�   �   +-- Nexcent/
+�   �   +-- SaaSPro/
+�   �   +-- SenaiLivre/
+�   �   +-- SorrisoOdonto/
+�   �   +-- TechSolutions/
+�   �   +-- Viajare/
+�   +-- App.jsx               # rotas (todas com lazy loading)
+�   +-- main.jsx
+�   +-- index.css
++-- index.html
++-- package.json
++-- tailwind.config.js
++-- vite.config.js
++-- vercel.json               # rewrite SPA do deploy
 ```
 
-> A estrutura é ilustrativa e não pressupõe que todos esses diretórios ou arquivos já existam no repositório. A organização efetiva pode variar de acordo com a arquitetura implementada.
-
+> Cada pasta em `src/pages/` � uma aplica��o autocontida, com componentes, dados e assets pr�prios.
 ---
 
 ## 🔮 Evolução do laboratório

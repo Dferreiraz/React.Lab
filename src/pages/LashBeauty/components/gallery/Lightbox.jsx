@@ -71,7 +71,9 @@ export default function Lightbox({ items, index, onNavigate, onClose }) {
     >
       <figure key={item.id} className="grid max-h-full w-[min(100%,56rem)] animate-lb-fig gap-3 motion-reduce:animate-none">
         <Placeholder
-          description={item.src}
+          src={item.src}
+          alt={item.alt}
+          fit="contain"
           className="aspect-[16/10] max-h-[calc(100vh-11rem)] rounded-[5px]"
         />
         <figcaption className="flex items-center justify-between gap-4 text-[0.85rem] text-lb-cream/85">

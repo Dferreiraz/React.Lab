@@ -15,10 +15,10 @@ export function Footer() {
       <div className="flex flex-col items-start gap-[15px] font-['Poppins',sans-serif] max-[884px]:items-center max-[884px]:text-center">
         <h2 className="text-[18px] font-medium">About us</h2>
         <ul>
-          <li><a href="" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Sobre nós</a></li>
-          <li><a href="" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Portfolio</a></li>
-          <li><a href="" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Careers</a></li>
-          <li><a href="" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Contact us</a></li>
+          <li><a href="#sobre" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Sobre nós</a></li>
+          <li><a href="#servicos" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Portfolio</a></li>
+          <li><a href="#contato" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Careers</a></li>
+          <li><a href="#contato" className="no-underline text-[#515151] text-sm transition-all duration-300 hover:text-[#1090CB]">Contact us</a></li>
         </ul>
       </div>
       <div className="flex flex-col items-start gap-[15px] font-['Poppins',sans-serif] max-[884px]:items-center max-[884px]:text-center">

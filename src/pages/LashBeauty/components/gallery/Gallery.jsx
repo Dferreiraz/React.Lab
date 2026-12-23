@@ -84,7 +84,7 @@ export default function Gallery() {
               onClick={() => open(i)}
               aria-label={`Ampliar foto: ${item.label}`}
             >
-              <Placeholder description={item.src} />
+              <Placeholder src={item.src} alt={item.alt} />
               <span
                 className="absolute inset-x-0 bottom-0 flex translate-y-2 items-center justify-between gap-[0.6rem] bg-gradient-to-t from-lb-ink/70 to-transparent px-[0.85rem] pb-[0.7rem] pt-[1.6rem] text-[0.78rem] font-medium tracking-[0.02em] text-lb-cream opacity-0 transition-all duration-[320ms] group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 [@media(hover:none)]:translate-y-0 [@media(hover:none)]:opacity-100"
                 aria-hidden="true"

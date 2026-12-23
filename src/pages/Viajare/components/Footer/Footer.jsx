@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Camera, ThumbsUp, Play, MessageCircle } from 'lucide-react'
 
 function Footer() {
   const [email, setEmail] = useState('')
@@ -22,9 +23,9 @@ function Footer() {
             Curadoria de experiências premium para viajantes exigentes. Transformamos sonhos em viagens inesquecíveis desde 2014.
           </p>
           <div className="flex gap-4">
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Instagram">📷</a>
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Facebook">📘</a>
-            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="YouTube">🎬</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Instagram"><Camera size={18} aria-hidden="true" /></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="Facebook"><ThumbsUp size={18} aria-hidden="true" /></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/30 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-[#1a5f57] hover:border-[#1a5f57]" aria-label="YouTube"><Play size={18} aria-hidden="true" /></a>
           </div>
         </div>
 
@@ -68,7 +69,7 @@ function Footer() {
       </div>
 
       <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="fixed bottom-8 right-8 w-[60px] h-[60px] bg-[#25d366] rounded-full flex items-center justify-center text-white text-2xl shadow-[0_8px_30px_rgba(0,0,0,0.12)] z-[999] transition-all duration-300 hover:scale-110 hover:shadow-[0_8px_30px_rgba(37,211,102,0.4)]" aria-label="Falar no WhatsApp">
-        💬
+        <MessageCircle size={26} aria-hidden="true" />
       </a>
     </footer>
   )

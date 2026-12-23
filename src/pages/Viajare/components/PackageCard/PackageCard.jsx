@@ -1,3 +1,5 @@
+import { Users } from 'lucide-react'
+
 function PackageCard({ package: pkg, onOpen }) {
   const handleClick = () => {
     onOpen(pkg)
@@ -14,7 +16,7 @@ function PackageCard({ package: pkg, onOpen }) {
         <h3 className="font-vj-serif text-[1.75rem] font-bold mb-4 text-[#1a1a1a]">{pkg.title}</h3>
         <div className="flex gap-8 mb-6 pb-6 border-b border-[#e0e0e0] max-[480px]:flex-col max-[480px]:gap-4">
           <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]"> {pkg.duration} </span>
-          <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]">👥 2 pessoas</span>
+          <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]"><Users size={16} aria-hidden="true" /> 2 pessoas</span>
         </div>
         <p className="text-[#4a4a4a] leading-[1.7] mb-6">{pkg.shortDescription}</p>
         <div className="flex justify-between items-center max-[480px]:flex-col max-[480px]:gap-4 max-[480px]:items-start">

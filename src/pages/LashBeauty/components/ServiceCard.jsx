@@ -20,7 +20,7 @@ export default function ServiceCard({ service, index = 0 }) {
         aria-hidden="true"
         tabIndex={-1}
       >
-        <Placeholder description={service.image} />
+        <Placeholder src={service.image} alt={service.alt} />
         <span className="absolute left-[0.85rem] top-[0.65rem] font-lb-display text-[1.35rem] italic text-lb-cream [text-shadow:0_2px_14px_rgba(28,23,19,0.5)]">
           {number}
         </span>

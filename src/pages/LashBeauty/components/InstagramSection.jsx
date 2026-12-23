@@ -42,7 +42,7 @@ export default function InstagramSection() {
               rel="noopener noreferrer"
               aria-label={`Abrir Instagram do Studio — prévia: ${item.label}`}
             >
-              <Placeholder description={item.src} />
+              <Placeholder src={item.src} alt={item.alt} />
               <span
                 className="absolute inset-0 grid place-items-center bg-lb-ink/40 text-lb-cream opacity-0 transition-opacity duration-[320ms] group-hover:opacity-100 group-focus-visible:opacity-100"
                 aria-hidden="true"

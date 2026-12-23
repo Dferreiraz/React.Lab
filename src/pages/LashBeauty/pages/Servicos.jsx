@@ -64,7 +64,7 @@ export default function Servicos() {
               aria-labelledby={`svc-${s.slug}`}
             >
               <div className={`relative aspect-[4/3] overflow-hidden rounded-[10px] bg-lb-beige lg:aspect-[4/4.4] ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
-                <Placeholder description={s.image} />
+                <Placeholder src={s.image} alt={s.alt} />
                 <span className="absolute left-4 top-3 font-lb-display text-[1.6rem] italic text-lb-cream [text-shadow:0_2px_14px_rgba(28,23,19,0.5)]" aria-hidden="true">
                   {String(i + 1).padStart(2, '0')}
                 </span>

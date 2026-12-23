@@ -72,7 +72,7 @@ function Hero() {
 
         <Reveal className="relative z-0 order-1 before:absolute before:inset-0 before:-z-10 before:translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-[''] lg:order-2" delay={140}>
           <div className="aspect-[4/5] max-h-[72vh] overflow-hidden rounded-[10px] bg-lb-beige lg:aspect-[3/3.6] lg:max-h-[76vh]">
-            <Placeholder description={images.hero} />
+            <Placeholder src={images.hero} alt="Ambiente do studio com iluminação natural" />
           </div>
           <p className={cx(chip, chipDark, 'absolute bottom-[0.9rem] left-[0.9rem] border-transparent bg-lb-ink/80')}>
             <IconLash width={20} height={20} /> Atendimento sob medida
@@ -181,7 +181,7 @@ function AboutPreview() {
       <div className="grid gap-[clamp(2.25rem,6vw,4rem)] md:grid-cols-[5fr_6fr] md:items-center">
         <Reveal className="relative z-0 before:absolute before:inset-0 before:-z-10 before:-translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-['']">
           <div className="aspect-[4/5] overflow-hidden rounded-[10px] bg-lb-beige">
-            <Placeholder description={images.equipe} />
+            <Placeholder src={images.equipe} alt="Equipe do studio em atendimento" />
           </div>
           <p className="absolute -bottom-[1.4rem] -right-[0.35rem] select-none font-lb-display text-[clamp(3.2rem,12vw,5rem)] italic leading-none text-lb-nude opacity-90 [-webkit-text-stroke:1px_#6e5233]" aria-hidden="true">
             Studio

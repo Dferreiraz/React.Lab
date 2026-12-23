@@ -9,12 +9,14 @@ import TestimonialSlider from './components/TestimonialSlider/TestimonialSlider'
 import FinalCta from './components/FinalCta/FinalCta'
 import ContactForm from './components/ContactForm/ContactForm.jsx'
 import Footer from './components/Footer/Footer.jsx'
+import SkipLink from '../../components/SkipLink'
 
 function Viajare() {
     return (
         <div id="inicio" className="viajare-app font-vj-sans">
+            <SkipLink target="conteudo-viajare" />
             <Header />
-            <main>
+            <main id="conteudo-viajare" tabIndex={-1}>
                 <Hero />
                 <ExperienceGrid />
                 <DestinationGrid />

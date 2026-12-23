@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Calendar, Users } from 'lucide-react'
 
 function PackageModal({ package: pkg, onClose }) {
   useEffect(() => {
@@ -36,8 +37,8 @@ function PackageModal({ package: pkg, onClose }) {
         <div className="p-10">
           <h3 className="font-vj-serif text-2xl font-bold mb-4">{pkg.title}</h3>
           <div className="flex gap-8 mb-6 pb-6 border-b border-[#e0e0e0]">
-            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]">📅 {pkg.duration}</span>
-            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]">👥 2 pessoas</span>
+            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]"><Calendar size={16} aria-hidden="true" /> {pkg.duration}</span>
+            <span className="flex items-center gap-2 text-[#4a4a4a] text-[0.95rem]"><Users size={16} aria-hidden="true" /> 2 pessoas</span>
           </div>
           <p className="text-[#4a4a4a] leading-[1.8] mb-8">{pkg.fullDescription}</p>
           <p className="font-vj-serif text-2xl text-[#1a5f57] font-bold mb-6">{pkg.price}</p>

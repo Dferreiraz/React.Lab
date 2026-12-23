@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import testimonials from '../../data/testiomonials'
+import testimonials from '../../data/testimonials'
 
 function TestimonialSlider() {
   const [currentTestimonial, setCurrentTestimonial] = useState(0)

@@ -1,4 +1,5 @@
-import { AppProvider, useApp } from './context/AppContext.jsx'
+import { AppProvider } from './context/AppContext.jsx'
+import { useApp } from './context/appContext.js'
 import Layout from './components/Layout/Layout.jsx'
 import Dashboard from './pages/Dashboard/Dashboard.jsx'
 import Calendar from './pages/Calendar/Calendar.jsx'
@@ -8,6 +9,7 @@ import Reports from './pages/Reports/Reports.jsx'
 import Settings from './pages/Settings/Settings.jsx'
 import Modal from './components/UI/Modal/Modal.jsx'
 import ToastContainer from './components/UI/Toast/ToastContainer.jsx'
+import SkipLink from '../../components/SkipLink'
 
 function AppContent() {
   const { currentPage, isModalOpen, closeModal, toasts } = useApp()
@@ -27,6 +29,7 @@ function AppContent() {
   return (
     // O WRAPPER MÁGICO QUE ISOLA TUDO
     <div className="saaspro-app w-full min-h-screen font-['Inter',sans-serif] bg-[#F9FAFB] text-[#263238] leading-[1.6]">
+      <SkipLink target="conteudo-saaspro" />
       <Layout>
         {renderPage()}
       </Layout>

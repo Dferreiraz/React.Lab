@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import heroImg from '../../assets/hero.webp'
 
 function Hero() {
   const [searchData, setSearchData] = useState({
@@ -24,7 +25,7 @@ function Hero() {
     <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden max-[1024px]:min-h-[550px] max-[768px]:h-auto max-[768px]:min-h-screen max-[768px]:pt-24 max-[768px]:pb-12 max-[768px]:flex-col max-[768px]:justify-center max-[480px]:pt-20 max-[480px]:pb-8">
       <div
         className="absolute inset-0 -z-10 bg-center bg-cover"
-        style={{ backgroundImage: "linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80')" }}
+        style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url('${heroImg}')` }}
       ></div>
       <div className="text-center text-white max-w-[900px] px-8 z-[1] max-[1024px]:px-6 max-[768px]:px-6 max-[768px]:mb-10 max-[480px]:px-4 max-[480px]:mb-8">
         <h1 className="font-vj-serif text-[clamp(2.5rem,5vw,4rem)] font-bold leading-[1.2] mb-6 animate-vj-fade-up max-[768px]:text-[clamp(1.75rem,6vw,2.5rem)] max-[768px]:mb-4 max-[480px]:text-[1.6rem]">Viaje para lugares que você sempre sonhou conhecer.</h1>
@@ -39,8 +40,9 @@ function Hero() {
       <div className="relative z-10 -mt-16 px-8 max-[1024px]:-mt-8 max-[1024px]:px-6 max-[768px]:mt-0 max-[768px]:px-6 max-[768px]:w-full max-[480px]:px-4">
         <form className="max-w-[1000px] mx-auto bg-white p-8 rounded-lg shadow-[0_8px_30px_rgba(0,0,0,0.12)] grid grid-cols-[2fr_1fr_1.5fr_auto] gap-6 items-end max-[1024px]:grid-cols-2 max-[1024px]:gap-5 max-[1024px]:p-6 max-[768px]:grid-cols-1 max-[768px]:p-6 max-[768px]:gap-5 max-[480px]:p-5 max-[480px]:gap-4" onSubmit={handleSearch}>
           <div className="flex flex-col gap-2 max-[768px]:w-full">
-            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]">Destino</label>
+            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]" htmlFor="hero-destination">Destino</label>
             <input
+              id="hero-destination"
               type="text"
               className="py-3 border-none border-b border-[#e0e0e0] text-base text-[#1a1a1a] transition-all duration-300 bg-transparent focus:outline-none focus:border-b-[#1a5f57] max-[480px]:text-[0.95rem]"
               placeholder="Para onde você quer ir?"
@@ -50,8 +52,9 @@ function Hero() {
             />
           </div>
           <div className="flex flex-col gap-2 max-[768px]:w-full">
-            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]">Data</label>
+            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]" htmlFor="hero-date">Data</label>
             <input
+              id="hero-date"
               type="date"
               className="py-3 border-none border-b border-[#e0e0e0] text-base text-[#1a1a1a] transition-all duration-300 bg-transparent focus:outline-none focus:border-b-[#1a5f57] max-[480px]:text-[0.95rem]"
               name="date"
@@ -60,8 +63,9 @@ function Hero() {
             />
           </div>
           <div className="flex flex-col gap-2 max-[768px]:w-full max-[1024px]:col-span-full">
-            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]">Tipo de viagem</label>
+            <label className="text-sm font-semibold text-[#4a4a4a] uppercase tracking-[0.5px] max-[480px]:text-[0.8rem]" htmlFor="hero-type">Tipo de viagem</label>
             <select
+              id="hero-type"
               className="py-3 border-none border-b border-[#e0e0e0] text-base text-[#1a1a1a] transition-all duration-300 bg-transparent focus:outline-none focus:border-b-[#1a5f57] max-[480px]:text-[0.95rem]"
               name="type"
               value={searchData.type}

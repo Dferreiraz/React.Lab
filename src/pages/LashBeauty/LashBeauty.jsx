@@ -50,7 +50,7 @@ export default function LashBeauty() {
     <>
       <ScrollToTop />
       <SkipLink />
-      <div className="relative min-h-screen bg-lb-cream font-lb-body text-[1rem] leading-[1.7] text-lb-ink after:pointer-events-none after:fixed after:inset-0 after:z-[900] after:bg-lb-grain after:opacity-5 after:content-['']">
+      <div className="relative min-h-screen overflow-x-hidden bg-lb-cream font-lb-body text-[1rem] leading-[1.7] text-lb-ink after:pointer-events-none after:fixed after:inset-0 after:z-[900] after:bg-lb-grain after:opacity-5 after:content-['']">
         <Header />
         <main id="conteudo">
           <Routes>

@@ -8,12 +8,14 @@ import FAQ from './components/FAQ/FAQ.jsx'
 import Reserve from './components/Reserve/Reserve.jsx'
 import Footer from './components/Footer/Footer.jsx'
 import Author from './components/Author/Author.jsx'
+import SkipLink from '../../components/SkipLink'
 
 function CosmoTrip() {
   return (
     <div className="cosmotrip-app bg-ct-black text-white font-ct-body min-h-screen w-full">
+      <SkipLink target="conteudo-cosmo" />
       <Header />
-      <main>
+      <main id="conteudo-cosmo" tabIndex={-1}>
         <Hero />
         <Statistics />
         <Destinations />

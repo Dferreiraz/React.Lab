@@ -61,7 +61,7 @@ export default function Sobre() {
         <div className="grid gap-[clamp(2.25rem,6vw,4.5rem)] lg:grid-cols-[5fr_6fr] lg:items-center">
           <Reveal className="relative z-0 before:absolute before:inset-0 before:-z-10 before:translate-x-[13px] before:translate-y-[13px] before:rounded-[10px] before:border before:border-lb-sand before:content-['']">
             <div className="aspect-[4/5] overflow-hidden rounded-[10px] bg-lb-beige">
-              <Placeholder description={images.equipe} />
+              <Placeholder src={images.equipe} alt="Equipe do studio em atendimento" />
             </div>
             <p className="absolute -bottom-[1.4rem] -right-[0.35rem] select-none font-lb-display text-[clamp(3.2rem,12vw,5rem)] italic leading-none text-lb-nude opacity-90 [-webkit-text-stroke:1px_#6e5233]" aria-hidden="true">
               Studio

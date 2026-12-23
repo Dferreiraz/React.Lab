@@ -22,6 +22,13 @@ export default function Header() {
     }
   }, [isMobileMenuOpen]);
 
+  useEffect(() => {
+    if (!isMobileMenuOpen) return undefined
+    const onKey = (e) => e.key === 'Escape' && setIsMobileMenuOpen(false)
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [isMobileMenuOpen])
+
   const navLinks = [
     { name: 'Início', href: '#top' },
     { name: 'Serviços', href: '#servicos' },
@@ -69,7 +76,9 @@ export default function Header() {
         <button 
           className="md:hidden flex flex-col gap-1.5 cursor-pointer p-1.5 z-[1001]"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label="Toggle menu"
+          aria-label={isMobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
+          aria-expanded={isMobileMenuOpen}
+          aria-controls="tech-mobile-menu"
         >
           <span className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`} />
           <span className={`block w-6 h-0.5 bg-text rounded-full transition-all duration-300 ${isMobileMenuOpen ? 'opacity-0' : ''}`} />
@@ -78,7 +87,7 @@ export default function Header() {
       </nav>
 
       {/* Mobile Menu Overlay */}
-      <div className={`fixed inset-0 bg-white z-[1000] flex flex-col items-center justify-center gap-0 p-6 pt-24 transition-transform duration-300 md:hidden ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+      <div id="tech-mobile-menu" className={`fixed inset-0 bg-white z-[1000] flex flex-col items-center justify-center gap-0 p-6 pt-24 transition-transform duration-300 md:hidden ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`} aria-hidden={!isMobileMenuOpen}>
         <button 
           className="absolute top-6 right-6 p-2"
           onClick={() => setIsMobileMenuOpen(false)}
