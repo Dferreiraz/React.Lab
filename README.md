@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black" alt="React 18">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black" alt="React 19">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/React_Router-DOM-CA4245?style=flat&logo=reactrouter&logoColor=white" alt="React Router DOM">
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
@@ -17,7 +17,9 @@
 
 <p align="center">
   • <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="#-deploy">Deploy</a> •
   <a href="#-projetos">Projetos</a> •
+  <a href="#-demonstração">Demonstração</a> •
   <a href="#-como-executar-o-projeto">Como executar</a> •
   <br>
   • <a href="#-tecnologias">Tecnologias</a> •
@@ -37,6 +39,10 @@ O projeto funciona como um hub centralizado de aplicações web, reunindo difere
 A proposta é evoluir os fundamentos do desenvolvimento web por meio de aplicações práticas, explorando diferentes layouts, funcionalidades e abordagens de organização de código.
 
 Além do desenvolvimento individual de cada aplicação, o laboratório busca trabalhar com **isolamento de estilos**, garantindo que projetos com identidades visuais distintas possam coexistir sem interferir uns nos outros.
+
+## 🚀 Deploy
+
+> 🔗 **Deploy:** https://laboratorioreact.vercel.app/
 
 ### 🎯 Objetivos do projeto
 
@@ -58,18 +64,36 @@ Além do desenvolvimento individual de cada aplicação, o laboratório busca tr
 
 O laboratório reúne aplicações com diferentes propósitos, permitindo explorar conceitos e funcionalidades específicas do desenvolvimento Front-End.
 
-| Projeto | Descrição | Conceitos principais |
-|---|---|---|
-| **Viajare** ✈️ | Landing page para uma agência de turismo. | Layout responsivo, componentes e identidade visual. |
-| **Nexcent** 💼 | Landing page para uma solução empresarial/SaaS. | Componentização, seções reutilizáveis e CSS. |
-| **AgencyWeb** 🏢 | Site institucional para uma agência de tecnologia. | Estrutura de páginas, navegação e apresentação de serviços. |
-| **SenaiLivre** 🛒 | Projeto de e-commerce. | Interfaces comerciais, organização de produtos e componentes. |
-| **Consulta de CEP** 📍 | Aplicação para consulta de endereços por CEP. | Consumo de API, requisições HTTP e tratamento de dados. |
-| **Sorriso Odonto** 🦷 | Website para uma clínica odontológica. | Design responsivo, componentes e apresentação institucional. |
-| **SaaS Pro** 📊 | Dashboard administrativo. | Organização de interfaces, visualização de informações e estado. |
-| **TechSolutions** 🔧 | Site institucional para uma empresa de assistência técnica. | Componentização, layouts e apresentação de serviços. |
+| Projeto                | Descrição                                                                              | Conceitos principais                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Viajare** ✈️         | Landing page para uma agência de turismo.                                              | Layout responsivo, componentes e identidade visual.                     |
+| **Nexcent** 💼         | Landing page para uma solução empresarial/SaaS.                                        | Componentização, seções reutilizáveis e CSS.                            |
+| **AgencyWeb** 🏢       | Site institucional para uma agência de tecnologia.                                     | Estrutura de páginas, navegação e apresentação de serviços.             |
+| **SenaiLivre** 🛒      | Projeto de e-commerce.                                                                 | Interfaces comerciais, organização de produtos e componentes.           |
+| **Consulta de CEP** 📍 | Aplicação para consulta de endereços por CEP.                                          | Consumo de API, requisições HTTP e tratamento de dados.                 |
+| **Sorriso Odonto** 🦷  | Website para uma clínica odontológica.                                                 | Design responsivo, componentes e apresentação institucional.            |
+| **SaaS Pro** 📊        | Dashboard administrativo.                                                              | Organização de interfaces, visualização de informações e estado.        |
+| **TechSolutions** 🔧   | Site institucional para uma empresa de assistência técnica.                            | Componentização, layouts e apresentação de serviços.                    |
+| **CosmoTrip** 🚀       | Landing page de uma agência de turismo espacial.                                       | Componentização, FAQ acessível, Tailwind CSS e otimização de assets.    |
+| **LashBeauty** 💼      | Template de studio profissional com páginas institucionais e agendamento via WhatsApp. | React Router, acessibilidade, Tailwind CSS e componentes reutilizáveis. |
 
 Cada aplicação possui suas próprias necessidades de interface e organização. A integração no laboratório busca preservar essas características sem comprometer a consistência estrutural do projeto principal.
+
+## 📸 Demonstração
+
+| Projeto         | Rota            | Desktop                                                     | Mobile                                                             |
+| --------------- | --------------- | ----------------------------------------------------------- | ------------------------------------------------------------------ |
+| Home (Hub)      | /               | <img src="docs/screenshots/home.png" width="360">           | <img src="docs/screenshots/home-mobile.png" width="150">           |
+| Viajare         | /viajare        | <img src="docs/screenshots/viajare.png" width="360">        | <img src="docs/screenshots/viajare-mobile.png" width="150">        |
+| Nexcent         | /nexcent        | <img src="docs/screenshots/nexcent.png" width="360">        | <img src="docs/screenshots/nexcent-mobile.png" width="150">        |
+| AgencyWeb       | /agency-web     | <img src="docs/screenshots/agency-web.png" width="360">     | <img src="docs/screenshots/agency-web-mobile.png" width="150">     |
+| SenaiLivre      | /senai-livre    | <img src="docs/screenshots/senai-livre.png" width="360">    | <img src="docs/screenshots/senai-livre-mobile.png" width="150">    |
+| Consulta de CEP | /consulta-cep   | <img src="docs/screenshots/consulta-cep.png" width="360">   | <img src="docs/screenshots/consulta-cep-mobile.png" width="150">   |
+| Sorriso Odonto  | /sorriso-odonto | <img src="docs/screenshots/sorriso-odonto.png" width="360"> | <img src="docs/screenshots/sorriso-odonto-mobile.png" width="150"> |
+| SaaS Pro        | /saas-pro       | <img src="docs/screenshots/saas-pro.png" width="360">       | <img src="docs/screenshots/saas-pro-mobile.png" width="150">       |
+| TechSolutions   | /techsolutions  | <img src="docs/screenshots/techsolutions.png" width="360">  | <img src="docs/screenshots/techsolutions-mobile.png" width="150">  |
+| CosmoTrip       | /cosmo-trip     | <img src="docs/screenshots/cosmo-trip.png" width="360">     | <img src="docs/screenshots/cosmo-trip-mobile.png" width="150">     |
+| LashBeauty      | /lash-beauty    | <img src="docs/screenshots/lash-beauty.png" width="360">    | <img src="docs/screenshots/lash-beauty-mobile.png" width="150">    |
 
 ---
 
@@ -118,13 +142,13 @@ As tecnologias utilizadas no laboratório permitem desenvolver interfaces modern
 
 ### Front-End
 
-- **React 18** — Biblioteca para construção de interfaces baseadas em componentes.
+- **React 19** — Biblioteca para construção de interfaces baseadas em componentes.
 - **Vite** — Ferramenta de desenvolvimento e build para aplicações web.
 - **React Router DOM** — Gerenciamento de rotas e navegação.
 - **JavaScript ES6+** — Lógica de programação e funcionalidades das aplicações.
 - **HTML5** — Estruturação semântica das páginas.
 - **CSS3** — Estilização, layouts e responsividade.
-- **Tailwind CSS** — Framework utilitário de CSS utilizado em projetos específicos.
+- **Tailwind CSS** — Framework utilitário de CSS utilizado em todos os projetos do laboratório.
 
 ### Estilização e arquitetura
 
@@ -147,20 +171,18 @@ As tecnologias utilizadas no laboratório permitem desenvolver interfaces modern
 
 Um dos principais desafios do React.Lab é integrar aplicações com diferentes estruturas visuais em um mesmo ambiente, reduzindo conflitos entre estilos e preservando a identidade de cada projeto.
 
-### 🎨 Isolamento de CSS
+### 🎨 Estilização com Tailwind CSS
 
-Para minimizar interferências entre as aplicações, o laboratório adota uma abordagem de isolamento baseada em escopos específicos.
+Todos os demos foram migrados para **Tailwind CSS**, com utilitários aplicados diretamente nos componentes JSX. Cada aplicação preserva sua identidade visual por meio de sua própria paleta, tipografia e valores específicos, sem depender de folhas de estilo globais.
 
 **Estratégias utilizadas:**
 
-- **Wrappers exclusivos:** cada aplicação pode utilizar uma classe raiz, como `.viajare-app` ou `.nexcent-app`, para delimitar seus estilos.
-- **Variáveis CSS escopadas:** cores, tipografia e outros valores visuais podem ser definidos dentro do escopo de cada aplicação.
-- **Organização dos estilos:** os arquivos CSS são estruturados para reduzir a dependência de seletores globais.
-- **Tailwind CSS:** quando utilizado, sua configuração pode ser ajustada para atender às necessidades específicas da aplicação.
+- **Utilitários por componente:** cada demo define seus estilos com classes utilitárias do Tailwind.
+- **Temas preservados:** cores, fontes, animações e espaçamentos de cada aplicação são mantidos via valores arbitrários e tokens no `tailwind.config.js`.
+- **Configuração centralizada:** o `tailwind.config.js` concentra o conteúdo escaneado e os tokens compartilhados.
+- **CSS global mínimo:** restam apenas as diretivas do Tailwind e os estilos base em `src/index.css`.
 
-O objetivo é permitir que projetos com temas claros, escuros ou identidades visuais diferentes coexistam com menos conflitos.
-
-> O isolamento depende da implementação dos seletores, dos estilos globais, dos componentes compartilhados e da configuração de cada ferramenta. Wrappers e configurações específicas ajudam a reduzir conflitos, mas não garantem isolamento absoluto por si só.
+> A migração foi feita projeto por projeto, preservando a identidade visual de cada demo e mantendo a estrutura de rotas e componentes.
 
 ### 🧩 Estrutura modular
 
@@ -215,48 +237,41 @@ Acesse o endereço indicado pelo terminal para visualizar o laboratório e naveg
 
 ---
 
-## 📂 Estrutura do projeto
-
-A estrutura abaixo é uma representação conceitual de uma possível organização modular do laboratório. Os diretórios e arquivos reais devem corresponder à implementação atual do repositório.
+## ?? Estrutura do projeto
 
 ```text
 React.Lab/
-│
-├── public/
-│
-├── src/
-│   ├── assets/
-│   │
-│   ├── components/
-│   │
-│   ├── layouts/
-│   │
-│   ├── pages/
-│   │
-│   ├── projects/
-│   │   ├── viajare/
-│   │   ├── nexcent/
-│   │   ├── agency-web/
-│   │   ├── senai-livre/
-│   │   ├── consulta-cep/
-│   │   ├── sorriso-odonto/
-│   │   ├── saas-pro/
-│   │   └── tech-solutions/
-│   │
-│   ├── routes/
-│   │
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
-├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-└── README.md
++-- .github/workflows/ci.yml
++-- public/
+�   +-- favicon.svg
++-- docs/
+�   +-- projects.md           # resumo de cada demo
+�   +-- screenshots/          # capturas desktop/mobile dos 11 demos
++-- src/
+�   +-- components/           # Header, Footer, ProjectCard, SkipLink, ErrorBoundary
+�   +-- pages/
+�   �   +-- Home/             # hub dos projetos
+�   �   +-- AgencyWeb/
+�   �   +-- ConsultaCep/
+�   �   +-- CosmoTrip/
+�   �   +-- LashBeauty/
+�   �   +-- Nexcent/
+�   �   +-- SaaSPro/
+�   �   +-- SenaiLivre/
+�   �   +-- SorrisoOdonto/
+�   �   +-- TechSolutions/
+�   �   +-- Viajare/
+�   +-- App.jsx               # rotas (todas com lazy loading)
+�   +-- main.jsx
+�   +-- index.css
++-- index.html
++-- package.json
++-- tailwind.config.js
++-- vite.config.js
++-- vercel.json               # rewrite SPA do deploy
 ```
 
-> A estrutura é ilustrativa e não pressupõe que todos esses diretórios ou arquivos já existam no repositório. A organização efetiva pode variar de acordo com a arquitetura implementada.
+> Cada pasta em `src/pages/` � uma aplica��o autocontida, com componentes, dados e assets pr�prios.
 
 ---
 

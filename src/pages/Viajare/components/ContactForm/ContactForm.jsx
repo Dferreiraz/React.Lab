@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import './style.css'
 
 function ContactForm() {
   const [formData, setFormData] = useState({
@@ -7,18 +6,18 @@ function ContactForm() {
     email: '',
     phone: '',
     destination: '',
-    message: ''
+    message: '',
   })
-  const [formStatus, setFormStatus] = useState({
+  const [, setFormStatus] = useState({
     submitted: false,
-    error: false
+    error: false,
   })
 
   const handleInputChange = (e) => {
     const { name, value } = e.target
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
-      [name]: value
+      [name]: value,
     }))
   }
 
@@ -39,7 +38,7 @@ function ContactForm() {
       email: '',
       phone: '',
       destination: '',
-      message: ''
+      message: '',
     })
     setTimeout(() => {
       setFormStatus({ submitted: false, error: false })
@@ -47,43 +46,54 @@ function ContactForm() {
   }
 
   return (
-    <section className="contact-section" id="contato">
-      <div className="contact-header">
+    <section
+      className="py-24 px-8 max-w-[800px] mx-auto max-[768px]:py-16 max-[768px]:px-6"
+      id="contato"
+    >
+      <div className="text-center mb-12">
         <p className="section-label">Entre em Contato</p>
-        <h2 className="section-title">Vamos planejar sua próxima aventura</h2>
+        <h2 className="section-title text-[1.5em] font-bold">
+          Vamos planejar sua próxima aventura
+        </h2>
       </div>
-      <form className="contact-form" onSubmit={handleSubmit}>
-        <div className="contact-form-group">
-          <label className="contact-form-label" htmlFor="contact-name">Nome completo</label>
-          <input 
-            type="text" 
-            className="contact-form-input" 
+      <form className="grid gap-6" onSubmit={handleSubmit}>
+        <div className="flex flex-col gap-2">
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-name">
+            Nome completo
+          </label>
+          <input
+            type="text"
+            className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
             id="contact-name"
             name="name"
             value={formData.name}
             onChange={handleInputChange}
-            required 
+            required
             placeholder="Seu nome"
           />
         </div>
-        <div className="contact-form-group">
-          <label className="contact-form-label" htmlFor="contact-email">E-mail</label>
-          <input 
-            type="email" 
-            className="contact-form-input" 
+        <div className="flex flex-col gap-2">
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-email">
+            E-mail
+          </label>
+          <input
+            type="email"
+            className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
             id="contact-email"
             name="email"
             value={formData.email}
             onChange={handleInputChange}
-            required 
+            required
             placeholder="seu@email.com"
           />
         </div>
-        <div className="contact-form-group">
-          <label className="contact-form-label" htmlFor="contact-phone">Telefone</label>
-          <input 
-            type="tel" 
-            className="contact-form-input" 
+        <div className="flex flex-col gap-2">
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-phone">
+            Telefone
+          </label>
+          <input
+            type="tel"
+            className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
             id="contact-phone"
             name="phone"
             value={formData.phone}
@@ -91,11 +101,16 @@ function ContactForm() {
             placeholder="(00) 00000-0000"
           />
         </div>
-        <div className="contact-form-group">
-          <label className="contact-form-label" htmlFor="contact-destination">Destino de interesse</label>
-          <input 
-            type="text" 
-            className="contact-form-input" 
+        <div className="flex flex-col gap-2">
+          <label
+            className="font-semibold text-[#1a1a1a] text-[0.95rem]"
+            htmlFor="contact-destination"
+          >
+            Destino de interesse
+          </label>
+          <input
+            type="text"
+            className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)]"
             id="contact-destination"
             name="destination"
             value={formData.destination}
@@ -103,19 +118,24 @@ function ContactForm() {
             placeholder="Para onde você quer viajar?"
           />
         </div>
-        <div className="contact-form-group">
-          <label className="contact-form-label" htmlFor="contact-message">Mensagem</label>
-          <textarea 
-            className="contact-form-textarea" 
+        <div className="flex flex-col gap-2">
+          <label className="font-semibold text-[#1a1a1a] text-[0.95rem]" htmlFor="contact-message">
+            Mensagem
+          </label>
+          <textarea
+            className="p-4 border border-[#e0e0e0] rounded-[4px] text-base transition-all duration-300 bg-white text-[#1a1a1a] focus:outline-none focus:border-[#1a5f57] focus:shadow-[0_0_0_3px_rgba(26,95,87,0.1)] resize-y min-h-[150px]"
             id="contact-message"
             name="message"
             value={formData.message}
             onChange={handleInputChange}
-            required 
+            required
             placeholder="Conte-nos mais sobre sua viagem dos sonhos..."
           />
         </div>
-        <button type="submit" className="contact-form-submit">
+        <button
+          type="submit"
+          className="bg-[#1a5f57] text-white p-5 rounded-[4px] font-bold text-[1.125rem] transition-all duration-300 mt-4 border-none cursor-pointer hover:bg-[#134a44] hover:-translate-y-0.5"
+        >
           Enviar mensagem
         </button>
       </form>

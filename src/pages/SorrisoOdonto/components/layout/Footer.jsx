@@ -1,64 +1,191 @@
-import React from 'react';
-import './Footer.css';
-
 export function Footer() {
   return (
-    <footer className="footer">
-      <div className="container footer-container">
-        <div className="footer-brand">
-          <div className="logo">
-            <div className="logo-icon"></div>
-            <span className="logo-text text-white">Sorriso Odonto</span>
+    <footer className="bg-[#0F172A] text-white pt-16">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 w-full grid grid-cols-1 gap-10 pb-12 md:grid-cols-[2fr_1fr_1fr_1fr]">
+        <div>
+          <div className="flex items-center gap-2 font-bold font-so-heading text-2xl text-[#1D4ED8]">
+            <div className="w-8 h-8 bg-[#0D9488] rounded-full inline-flex items-center justify-center"></div>
+            <span className="text-white">Sorriso Odonto</span>
           </div>
-          <p className="footer-desc">
-            Cuidados odontológicos completos para você e sua família, com atendimento humanizado, profissionais qualificados e foco na saúde e no seu sorriso.
+          <p className="mt-4 text-[#64748B] text-[0.95rem] max-w-[400px]">
+            Cuidados odontológicos completos para você e sua família, com atendimento humanizado,
+            profissionais qualificados e foco na saúde e no seu sorriso.
           </p>
-          <div className="footer-legal">
+          <div className="mt-6 text-xs text-[#64748B] flex flex-col gap-2">
             <p>Clínica Odontológica Especializada</p>
           </div>
         </div>
-        
-        <div className="footer-links-group">
-          <h4 className="footer-title">Especialidades</h4>
-          <ul className="footer-links">
-            <li><a href="#">Clínica Geral</a></li>
-            <li><a href="#">Ortodontia</a></li>
-            <li><a href="#">Implantodontia</a></li>
-            <li><a href="#">Endodontia</a></li>
-            <li><a href="#">Odontopediatria</a></li>
-            <li><a href="#">Periodontia</a></li>
-            <li><a href="#" className="link-highlight">Ver todas</a></li>
+
+        <div>
+          <h4 className="text-white text-[1.125rem] mb-6 font-so-heading font-semibold leading-[1.2]">
+            Especialidades
+          </h4>
+          <ul className="flex flex-col gap-3">
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Clínica Geral
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Ortodontia
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Implantodontia
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Endodontia
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Odontopediatria
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Periodontia
+              </a>
+            </li>
+            <li>
+              <a href="#servicos" className="!text-[#0D9488] font-medium text-[0.95rem]">
+                Ver todas
+              </a>
+            </li>
           </ul>
         </div>
 
-        <div className="footer-links-group">
-          <h4 className="footer-title">Serviços</h4>
-          <ul className="footer-links">
-            <li><a href="#">Avaliação odontológica</a></li>
-            <li><a href="#">Limpeza e prevenção</a></li>
-            <li><a href="#">Clareamento dental</a></li>
-            <li><a href="#">Restauração</a></li>
-            <li><a href="#">Tratamento de canal</a></li>
-            <li><a href="#">Implantes dentários</a></li>
+        <div>
+          <h4 className="text-white text-[1.125rem] mb-6 font-so-heading font-semibold leading-[1.2]">
+            Serviços
+          </h4>
+          <ul className="flex flex-col gap-3">
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Avaliação odontológica
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Limpeza e prevenção
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Clareamento dental
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Restauração
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Tratamento de canal
+              </a>
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Implantes dentários
+              </a>
+            </li>
           </ul>
         </div>
 
-        <div className="footer-links-group">
-          <h4 className="footer-title">Sobre Nós</h4>
-          <ul className="footer-links">
-            <li><a href="#">Sobre nós</a></li>
-            <li><a href="#">Trabalhe conosco</a></li>
-            <li><a href="#">Para empresas</a></li>
-            <li><a href="#">Central de ajuda</a></li>
-            <li><a href="#">Linha Ética de Cuidado</a></li>
+        <div>
+          <h4 className="text-white text-[1.125rem] mb-6 font-so-heading font-semibold leading-[1.2]">
+            Sobre Nós
+          </h4>
+          <ul className="flex flex-col gap-3">
+            <li>
+              <a
+                href="#sobre"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Sobre nós
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contato"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Trabalhe conosco
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contato"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Para empresas
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contato"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Central de ajuda
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contato"
+                className="text-[#64748B] text-[0.95rem] transition-colors duration-150 hover:text-[#0D9488]"
+              >
+                Linha Ética de Cuidado
+              </a>
+            </li>
           </ul>
         </div>
       </div>
-      <div className="footer-bottom">
-        <div className="container">
+      <div className="bg-black/20 py-4 text-center text-sm text-[#64748B]">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 w-full">
           <p>&copy; {new Date().getFullYear()} Sorriso Odonto. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
-  );
+  )
 }
